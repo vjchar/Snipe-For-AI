@@ -2,3 +2,8 @@ __pycache__/
 *.pyc
 *.blend1
 *.bundle
+
+# Obsidian per-user state
+documentation/.obsidian/workspace*.json
+documentation/.obsidian/cache
+documentation/.trash/
