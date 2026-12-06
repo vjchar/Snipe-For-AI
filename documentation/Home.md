@@ -8,6 +8,7 @@ Project documentation vault. Open the `documentation/` folder in Obsidian ("Open
 - [[CINEMATIC_BIBLE]]
 
 ## Characters (Phase 02)
+- [[PHASE02_HANDOFF]] (resume here)
 - [[CHARACTER_BIBLE]]
 - [[CHARACTER_ROSTER]]
 - [[CHARACTER_STATUS]] (generated)
