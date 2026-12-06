@@ -36,3 +36,16 @@ Not measured: in-engine frame time, memory and draw calls. Those need a Studio p
 - Neon and emissive: keep PointLights under ~40 per streamed region. Use Neon material plus Bloom instead of real lights.
 - Per-frame scripts: one RenderStepped connection for the gate (client), nothing on the server per frame. Disconnect on cleanup.
 - Particles (later phase): ≤ 200 live particles per effect, and rates follow the gate energy value.
+
+## Character budgets (Phase 02)
+- Export triangles per character include glow meshes:
+  - starter 5,000 (Common);
+  - standard 8,000;
+  - hero 15,000 (Legendary);
+  - mythic 20,000 (reviewed separately).
+- LOD1 is 50% of LOD0 and LOD2 is 22%. Swap distances are a Phase 03 runtime decision; suggested 40 and 90 studs.
+- Draw calls: about 15 MeshParts plus up to about 8 Glow parts per character, sharing one 256 px atlas set.
+  - Showcase scenes can afford all of that.
+  - Crowds (capture fields) should use LOD2 and merge Glow parts.
+- Current per-character numbers: `CHARACTER_STATUS.md` (generated). No in-engine measurements yet; nothing has been
+  imported.

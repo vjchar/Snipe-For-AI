@@ -4,14 +4,25 @@
 Done (in Blender, in this repo): Nexus Prime and Forgotten Network built procedurally, modular kit, gate with 7 animation states, outpost and arena animations, 8 cinematic timelines, previews for 01 and 05, FBX export with collision proxies and manifests, validation, a Rojo runtime skeleton (assembler, gate controller and animator, cinematic player, lighting), and docs.
 Not done: Studio import, publishing, playtesting, in-engine performance capture.
 
-## Phase 02: Studio integration and vertical-slice traversal
+## Phase 02: Premium AI characters (done in Blender, this repo)
+Done: character toolkit; 8 characters modeled, rendered and exported; NEXUS Stage II prototype and Stage III concept;
+20-entry registry; mutations and atlases; rig prep and clearance check; cinematics A–E timelines (A and E rendered);
+Luau types, registry and assembler; docs.
+Not done:
+- Studio import, uploads and asset IDs.
+- Hand-optimised low-poly meshes.
+- Stages IV–V geometry.
+- 12 remaining roster models.
+- Cinematics B–D renders.
+
+## Phase 02b: Studio integration and vertical-slice traversal (worlds + characters)
 - Import all modules (ASSET_PIPELINE.md §4), verify scale and collision, and tune materials and lighting in Studio.
 - Runtime scripts for the reactor, elevators, doors and outpost restore from `*_pivots.json`.
 - Playtest the walk times, the arrival cinematic, and the gate in Studio. Capture MicroProfiler numbers into PERFORMANCE_BUDGET.md.
 - Teleport between places (Nexus Prime ↔ Forgotten Network) via TeleportService.
 
 ## Phase 03: Core loop v1 (Discover → Capture)
-- Sniping, AI spawning on `AISPAWN` / `AIROUTE` markers, capture at `CAPTURE`. First AI characters (parody personas) as R15 rigs.
+- Sniping, AI spawning on `AISPAWN` / `AIROUTE` markers, capture at `CAPTURE`. Characters from the Phase 02 registry (R15 rigs, assembled by CharacterAssembler); author the animation set in ANIMATION_BIBLE.md.
 - Server-authoritative remotes, DataStore profile with session locking.
 
 ## Phase 04: Train / Squad / Battle

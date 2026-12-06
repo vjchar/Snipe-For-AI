@@ -1,0 +1,420 @@
+{
+ "cinematics": [
+  {
+   "id": "CHAR_A_NEXUS_INTRO",
+   "letter": "A",
+   "character": "nexus",
+   "stage": 1,
+   "fps": 24,
+   "frames": 168,
+   "lens": 35,
+   "title": "NEXUS - Adaptive Commander",
+   "space": "character-local (origin at the character's feet, faces -Z)",
+   "keys": [
+    {
+     "frame": 0,
+     "position": [
+      0.7,
+      0.84,
+      -3.85
+     ],
+     "target": [
+      0.0,
+      0.7,
+      -0.0
+     ]
+    },
+    {
+     "frame": 48,
+     "position": [
+      3.15,
+      2.45,
+      -6.3
+     ],
+     "target": [
+      0.0,
+      3.15,
+      -0.0
+     ]
+    },
+    {
+     "frame": 110,
+     "position": [
+      -3.85,
+      5.25,
+      -7.7
+     ],
+     "target": [
+      0.0,
+      5.04,
+      -0.0
+     ]
+    },
+    {
+     "frame": 168,
+     "position": [
+      2.45,
+      4.34,
+      -13.3
+     ],
+     "target": [
+      0.0,
+      3.85,
+      -0.0
+     ]
+    }
+   ],
+   "events": [
+    {
+     "frame": 0,
+     "event": "stage_dark"
+    },
+    {
+     "frame": 20,
+     "event": "reactor_ignite"
+    },
+    {
+     "frame": 60,
+     "event": "visor_on"
+    },
+    {
+     "frame": 100,
+     "event": "neural_modules_orbit"
+    },
+    {
+     "frame": 140,
+     "event": "title_card"
+    }
+   ],
+   "storyboard": [
+    "Low on the feet in darkness; floor ring lights",
+    "Rise past the knees as the reactor ignites",
+    "Sweep across the chest to the helmet as the visor powers on",
+    "Pull back to full hero frame, title card"
+   ],
+   "preview": "assets/previews/cinematics/characters/CHAR_A_NEXUS_INTRO.mp4"
+  },
+  {
+   "id": "CHAR_B_CLARION_INTRO",
+   "letter": "B",
+   "character": "clarion",
+   "stage": 1,
+   "fps": 24,
+   "frames": 168,
+   "lens": 35,
+   "title": "CLARION - Tactical Guardian",
+   "space": "character-local (origin at the character's feet, faces -Z)",
+   "keys": [
+    {
+     "frame": 0,
+     "position": [
+      6.66,
+      4.07,
+      -2.22
+     ],
+     "target": [
+      0.74,
+      3.7,
+      -0.0
+     ]
+    },
+    {
+     "frame": 70,
+     "position": [
+      2.22,
+      5.92,
+      -8.88
+     ],
+     "target": [
+      0.0,
+      5.55,
+      -0.0
+     ]
+    },
+    {
+     "frame": 168,
+     "position": [
+      -2.22,
+      4.44,
+      -14.06
+     ],
+     "target": [
+      0.0,
+      4.07,
+      -0.0
+     ]
+    }
+   ],
+   "events": [
+    {
+     "frame": 10,
+     "event": "shields_orbit_in"
+    },
+    {
+     "frame": 70,
+     "event": "lens_ignite"
+    },
+    {
+     "frame": 130,
+     "event": "shields_lock"
+    },
+    {
+     "frame": 150,
+     "event": "title_card"
+    }
+   ],
+   "storyboard": [
+    "Shields drift in from frame edges",
+    "Close on the amber lens",
+    "Shields lock beside forearms; hero frame"
+   ],
+   "preview": null
+  },
+  {
+   "id": "CHAR_C_GEMINIX_INTRO",
+   "letter": "C",
+   "character": "geminix",
+   "stage": 1,
+   "fps": 24,
+   "frames": 168,
+   "lens": 35,
+   "title": "GEMINIX - Dual Intelligence",
+   "space": "character-local (origin at the character's feet, faces -Z)",
+   "keys": [
+    {
+     "frame": 0,
+     "position": [
+      -8.52,
+      6.39,
+      -5.68
+     ],
+     "target": [
+      0.0,
+      6.39,
+      -0.0
+     ]
+    },
+    {
+     "frame": 84,
+     "position": [
+      8.52,
+      6.39,
+      -5.68
+     ],
+     "target": [
+      0.0,
+      6.39,
+      -0.0
+     ]
+    },
+    {
+     "frame": 168,
+     "position": [
+      0.0,
+      4.26,
+      -13.49
+     ],
+     "target": [
+      0.0,
+      3.905,
+      -0.0
+     ]
+    }
+   ],
+   "events": [
+    {
+     "frame": 0,
+     "event": "left_half_lit"
+    },
+    {
+     "frame": 84,
+     "event": "right_half_lit"
+    },
+    {
+     "frame": 120,
+     "event": "orbits_counter_rotate"
+    },
+    {
+     "frame": 150,
+     "event": "title_card"
+    }
+   ],
+   "storyboard": [
+    "Cobalt half lit alone",
+    "Camera crosses the seam; violet half lights",
+    "Both halves; orbits spin; hero frame"
+   ],
+   "preview": null
+  },
+  {
+   "id": "CHAR_D_DREAMFORGE_INTRO",
+   "letter": "D",
+   "character": "dreamforge",
+   "stage": 1,
+   "fps": 24,
+   "frames": 216,
+   "lens": 30,
+   "title": "DREAMFORGE - Reality Architect",
+   "space": "character-local (origin at the character's feet, faces -Z)",
+   "keys": [
+    {
+     "frame": 0,
+     "position": [
+      0.0,
+      6.08,
+      9.12
+     ],
+     "target": [
+      0.0,
+      6.08,
+      -0.0
+     ]
+    },
+    {
+     "frame": 90,
+     "position": [
+      9.88,
+      7.6,
+      -2.28
+     ],
+     "target": [
+      0.0,
+      5.7,
+      -0.0
+     ]
+    },
+    {
+     "frame": 216,
+     "position": [
+      0.0,
+      3.8,
+      -16.72
+     ],
+     "target": [
+      0.0,
+      4.56,
+      -0.0
+     ]
+    }
+   ],
+   "events": [
+    {
+     "frame": 0,
+     "event": "aperture_spin"
+    },
+    {
+     "frame": 60,
+     "event": "shards_assemble"
+    },
+    {
+     "frame": 120,
+     "event": "hands_float_in"
+    },
+    {
+     "frame": 190,
+     "event": "title_card"
+    }
+   ],
+   "storyboard": [
+    "Through the aperture ring from behind",
+    "Orbit as shards assemble",
+    "Front reveal, hovering, title"
+   ],
+   "preview": null
+  },
+  {
+   "id": "CHAR_E_NEXUS_EVOLUTION",
+   "letter": "E",
+   "character": "nexus",
+   "stage": 2,
+   "fps": 24,
+   "frames": 240,
+   "lens": 35,
+   "title": "NEXUS -> NEXUS ASCENDANT",
+   "space": "character-local (origin at the character's feet, faces -Z)",
+   "keys": [
+    {
+     "frame": 0,
+     "position": [
+      3.5,
+      3.85,
+      -11.2
+     ],
+     "target": [
+      0.0,
+      3.85,
+      -0.0
+     ]
+    },
+    {
+     "frame": 100,
+     "position": [
+      -4.2,
+      4.9,
+      -9.8
+     ],
+     "target": [
+      0.0,
+      4.34,
+      -0.0
+     ]
+    },
+    {
+     "frame": 140,
+     "position": [
+      -1.4,
+      5.04,
+      -7.7
+     ],
+     "target": [
+      0.0,
+      4.9,
+      -0.0
+     ]
+    },
+    {
+     "frame": 240,
+     "position": [
+      2.1,
+      4.34,
+      -15.4
+     ],
+     "target": [
+      0.0,
+      4.06,
+      -0.0
+     ]
+    }
+   ],
+   "events": [
+    {
+     "frame": 30,
+     "event": "charge_reactor"
+    },
+    {
+     "frame": 100,
+     "event": "evolution_flash"
+    },
+    {
+     "frame": 118,
+     "event": "swap_stage_2"
+    },
+    {
+     "frame": 150,
+     "event": "wings_deploy"
+    },
+    {
+     "frame": 215,
+     "event": "title_card"
+    }
+   ],
+   "storyboard": [
+    "Stage I orbit, reactor charges",
+    "White flash envelops the body",
+    "Stage II revealed: fins, rings, wings",
+    "Hero pull-back, title"
+   ],
+   "preview": "assets/previews/cinematics/characters/CHAR_E_NEXUS_EVOLUTION.mp4"
+  }
+ ]
+}

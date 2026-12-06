@@ -51,3 +51,31 @@ Upload, publishing, asset IDs and playtesting are all still to do. No asset IDs 
 FBX carries no animation for Roblox environment meshes. Every `ANIM_` object is re-animated at runtime from data:
 - The gate: `GateSpec` with `GateAnimator` and `GateController`.
 - The reactor rings, elevators, doors and outpost restore are listed in `<World>_pivots.json`. Their runtime scripts are Phase 02 work (the Blender keyframes are the reference).
+
+## 5. Characters (Phase 02)
+1. **Build.** `python3 tools/blender/characters/build_character.py <id> --render all --rig --export`.
+   - It writes:
+     - `assets/blender/characters/<id>/<id>.blend` (layered collections, R15 test armature, showcase stage).
+     - Previews in `assets/previews/characters/<id>/`.
+     - The rig check `assets/manifests/characters/<ID>_rigcheck.json`.
+     - The export.
+   - `--stage n` builds an evolution stage. `--mutation golden` re-materials the source.
+2. **Export.** This is automatic with `--export`:
+   - Per R15 bone, `<ID>_<Bone>.fbx` (SurfaceAppearance mesh) and `<ID>_<Bone>_Glow.fbx` (Neon).
+   - LOD1/LOD2 FBX files.
+   - 4×4 swatch atlases per mutation in `assets/exports/textures/characters/<ID>/`.
+   - The manifest `assets/manifests/characters/<ID>.json`. It holds parts with centres and sizes, the R15 joints with
+     parents, attachments, collision boxes, materials per mutation, and status flags. `asset_id` stays `null` until a
+     human uploads.
+3. **Validate.** `python3 tools/validation/validate_characters.py` regenerates `CHARACTER_STATUS.md`.
+4. **Registry and Luau.**
+   - `python3 tools/blender/characters/roster.py`.
+   - Then `python3 tools/roblox/gen_luau.py`, which writes `CharacterRegistryData.luau` and `Character_<ID>.luau`.
+5. **Studio import.** Manual; not yet performed.
+   - Import each `<ID>_*.fbx` (LOD0) with the 3D Importer into `ReplicatedStorage.CharacterMeshes.<ID>`. Keep the
+     part names.
+   - Upload the three atlas PNGs and add a SurfaceAppearance (ColorMap / MetalnessMap / RoughnessMap) to each non-Glow
+     MeshPart.
+   - Set `_Glow` parts to Neon, using the role colour from the manifest.
+   - `CharacterAssembler.build(CharacterRegistry.model("nexus"))` then creates the Model with Motor6Ds and attachments.
+   - Record the uploaded MeshIds and TextureIds in the manifest by hand only after uploading. Never invent IDs.

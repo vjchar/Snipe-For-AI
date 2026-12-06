@@ -1,0 +1,48 @@
+{
+ "NEXUS": [
+  {
+   "result": "PASS",
+   "check": "budget 14986/15000 tris"
+  },
+  {
+   "result": "PASS",
+   "check": "every mesh <= 20k tris"
+  },
+  {
+   "result": "PASS",
+   "check": "part naming <ID>_<Bone>[_Glow]"
+  },
+  {
+   "result": "PASS",
+   "check": "part size < 2048 studs"
+  },
+  {
+   "result": "PASS",
+   "check": "FBX present (50 files)"
+  },
+  {
+   "result": "PASS",
+   "check": "atlases present (27)"
+  },
+  {
+   "result": "PASS",
+   "check": "required attachments"
+  },
+  {
+   "result": "PASS",
+   "check": "R15 joint set"
+  },
+  {
+   "result": "PASS",
+   "check": "15 collision boxes"
+  },
+  {
+   "result": "PASS",
+   "check": "no asset ids claimed"
+  },
+  {
+   "result": "PASS",
+   "check": "listed as modeled in registry"
+  }
+ ]
+}

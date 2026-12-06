@@ -281,9 +281,12 @@ def torso(c, st):
 
 
 def body(c, st):
+    skip = st.get("skip", ())
     torso(c, st)
-    legs(c, st)
-    arms(c, st)
+    if "legs" not in skip:
+        legs(c, st)
+    if "arms" not in skip:
+        arms(c, st)
     for fn in ("chest", "pauldron", "helmet", "reactor", "back", "extras"):
         f = st.get(fn)
         if f is None:

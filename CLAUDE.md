@@ -3,8 +3,10 @@
 Roblox game. Players hunt, snipe and capture AI characters (parody person-characters, never real company
 logos or branding), train them, and travel through the Grand Dimension Gate to conquer other dimensions.
 
-Phase 01 (this repo state) = world creation, environment modelling and cinematic foundation. **No gameplay
-systems** (sniping, capture, combat, roster, monetisation) exist yet — do not add them without a phase brief.
+Phase 01 = world creation, environment modelling and cinematic foundation. Phase 02 = premium AI character
+modelling, evolution architecture, character registry and character cinematics (8 characters built, 20 registered).
+**No gameplay systems** (sniping, capture, combat, training, raids, monetisation, animation library) exist yet —
+do not add them without a phase brief.
 
 ## Layout
 
@@ -16,6 +18,12 @@ systems** (sniping, capture, combat, roster, monetisation) exist yet — do not 
 | `tools/blender/render_cinematic.py` | Low-res cinematic preview → `assets/previews/cinematics/*.mp4` |
 | `tools/validation/validate_world.py` | Tri / size / naming / marker checks |
 | `tools/roblox/gen_luau.py` | Manifests → `src/shared/Generated/*.luau` |
+| `tools/blender/characters/sfa_char/` | Character toolkit: `geo`, `skeleton`, `humanoid`, `parts`, `mats`, `stage`, `previews`, `rig`, `export`, `design_<id>` |
+| `tools/blender/characters/build_character.py` | One character → `.blend`, previews, rig check, FBX/atlas export, manifest |
+| `tools/blender/characters/roster.py` | 20-character registry → `assets/manifests/characters/registry.json` |
+| `tools/blender/characters/render_character_cinematic.py` | Character cinematics A–E (timelines; renders A, E) |
+| `tools/validation/validate_characters.py` | Character export checks → `documentation/CHARACTER_STATUS.md` |
+| `src/shared/characters/` | Character `Types`, `CharacterRegistry`, `CharacterAssembler` (Definition vs OwnedCharacter) |
 | `assets/manifests/` | JSON source of truth consumed by the Roblox runtime |
 | `src/` | Rojo project (`default.project.json`): `shared`, `server`, `client` |
 | `documentation/` | World / art / pipeline / cinematic bibles, budget, roadmap, changelog |
@@ -30,18 +38,28 @@ python3 tools/blender/build_forgotten_network.py --render all --samples 16
 python3 tools/blender/export_roblox.py nexus
 python3 tools/blender/export_roblox.py forgotten
 python3 tools/blender/render_cinematic.py nexus 05
+python3 tools/blender/characters/build_character.py nexus --render all --samples 16 --rig --export
+python3 tools/blender/characters/build_character.py nexus --stage 2 --render all
+python3 tools/blender/characters/roster.py
+python3 tools/blender/characters/render_character_cinematic.py A E
+python3 tools/validation/validate_characters.py
 python3 tools/roblox/gen_luau.py
 ```
 
-Order matters: build → export (writes manifests) → gen_luau.
+Order matters: build → export (writes manifests) → roster → gen_luau. Characters: build_character → validate_characters.
 
 ## Rules
 
 - 1 Blender unit = 1 stud. Blender Z-up → Roblox `(x, z, -y)`. Use `sfa.markers.to_roblox`.
 - Object prefixes: `SM_` static, `ANIM_` animated, `PIVOT_`, `COL_`, `MK_<TYPE>_<Zone>_<Id>`, `CAM_`, `LGT_`, `FX_`, `REF_`.
-  The validator fails on anything else.
+  The world validator fails on anything else (characters use their own prefixes, below).
 - Per mesh: ≤ 20,000 tris and ≤ 2048 studs on every axis (backdrops are rebuilt in Roblox instead).
 - Builds must stay deterministic (`reset(seed)`), never hand-edit the generated `.blend` or `src/shared/Generated`.
+- Characters: `CH_<ID>_<Part>` source parts (props `bone`/`layer`/`stage`), `ATT_<ID>_<Name>` sockets, `RIG_<ID>`,
+  `PRES_*` showcase objects, exports `<ID>_<Bone>[_Glow][_LODn]`. Face +Y in Blender; left = -X; mirror with s=±1.
+- Character budgets (export, incl. glow): starter 5k, standard 8k, hero 15k, mythic 20k. Glow roles (energy/visor/holo)
+  stay separate meshes. Evolution parts go on the Evolution layer tagged `stage=n`; never edit base parts for a stage.
+- Real AI products are design inspirations only: never in runtime data, never logos/marks/colour identities.
 - `mk()` reserves the parameter names `kind` and `size`; pass other prop names.
 - Timeline markers bind cameras: always unbind them before setting `scene.camera` (see `render.still`).
 - Never fabricate Roblox asset IDs, and never claim anything was imported / published / playtested unless it was.

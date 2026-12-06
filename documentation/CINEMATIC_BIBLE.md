@@ -31,3 +31,19 @@ Previews are 480×270, Cycles CPU, rendered every 2nd frame and encoded at 12 fp
 | Restore controls | Camera type, subject and FOV, plus PlayerModule controls, are restored on end, skip, death or error (a pcall around playback). |
 
 Settings currently live in memory only. Persistence is a later DataStore task.
+
+## Character cinematics (Phase 02)
+- Timelines: `tools/blender/characters/render_character_cinematic.py` → `assets/manifests/character_cinematics.json`.
+- Camera keys are character-local. The origin is the character's feet and the character faces -Z in Roblox. The
+  runtime offsets them by the character's pivot.
+
+| Id | Character | Length | Beats | Preview |
+|---|---|---|---|---|
+| CHAR_A_NEXUS_INTRO | NEXUS | 7 s | dark floor → reactor ignites → visor on → hero pull-back + title | rendered mp4 + storyboard |
+| CHAR_B_CLARION_INTRO | CLARION | 7 s | shields drift in → amber lens → shields lock, hero | timeline only |
+| CHAR_C_GEMINIX_INTRO | GEMINIX | 7 s | cobalt half lit → cross the seam → violet half → orbits spin | timeline only |
+| CHAR_D_DREAMFORGE_INTRO | DREAMFORGE | 9 s | through the aperture → shards assemble → hands float in → front reveal | timeline only |
+| CHAR_E_NEXUS_EVOLUTION | NEXUS | 10 s | stage I orbit → reactor charge → white flash → stage II swap → wings, title | rendered mp4 + storyboard |
+
+Previews go to `assets/previews/cinematics/characters/`. They are 640×360 at 8 samples (Cycles CPU), so they are
+low-res blocking previews, not final quality.

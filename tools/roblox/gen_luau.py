@@ -8,6 +8,9 @@ assets/manifests/*_markers.json                -> src/shared/Generated/Markers_<
 assets/manifests/hq_placement.json             -> src/shared/Generated/HQPlacement.luau
 assets/manifests/world_registry.json           -> src/shared/Generated/WorldRegistryData.luau
 assets/manifests/*_streaming.json              -> src/shared/Generated/Streaming_<World>.luau
+assets/manifests/characters/registry.json     -> src/shared/Generated/CharacterRegistryData.luau
+assets/manifests/characters/<ID>.json          -> src/shared/Generated/Character_<ID>.luau (parts/joints/attachments/collision/materials)
+assets/manifests/character_cinematics.json     -> merged into Cinematics.luau
 """
 import glob
 import json
@@ -68,6 +71,10 @@ def main():
     for p in sorted(glob.glob(f"{MAN}/*_cinematics.json")):
         for c in load(p)["cinematics"]:
             cines[c["id"]] = c
+    cc = f"{MAN}/character_cinematics.json"
+    if os.path.exists(cc):
+        for c in load(cc)["cinematics"]:
+            cines[c["id"]] = c
     write("Cinematics", cines, "*_cinematics.json")
     for p in sorted(glob.glob(f"{MAN}/*_markers.json")):
         d = load(p)
@@ -77,6 +84,17 @@ def main():
         write(f"Streaming_{d['world']}", d, os.path.basename(p))
     write("HQPlacement", load(f"{MAN}/hq_placement.json"), "hq_placement.json")
     write("WorldRegistryData", load(f"{MAN}/world_registry.json"), "world_registry.json")
+    reg = f"{MAN}/characters/registry.json"
+    if os.path.exists(reg):
+        write("CharacterRegistryData", load(reg), "characters/registry.json")
+    for p in sorted(glob.glob(f"{MAN}/characters/*.json")):
+        b = os.path.basename(p)
+        if b in ("registry.json", "validation_report.json") or b.endswith("_rigcheck.json"):
+            continue
+        d = load(p)
+        keep = {k: d[k] for k in ("id", "tier", "height_studs", "rig_family", "stage", "parts", "joints", "attachments", "collision",
+                                   "textures", "materials", "status")}
+        write(f"Character_{d['id']}", keep, f"characters/{b}")
 
 
 main()

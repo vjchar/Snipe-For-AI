@@ -1,0 +1,1134 @@
+{
+ "version": 1,
+ "capacity": 9999,
+ "rarities": [
+  "common",
+  "uncommon",
+  "rare",
+  "epic",
+  "legendary",
+  "mythic",
+  "ascended",
+  "singularity"
+ ],
+ "factions": {
+  "neural_order": {
+   "name": "The Neural Order",
+   "palette": [
+    "pearl",
+    "silver",
+    "graphite"
+   ],
+   "accents": [
+    "emerald",
+    "cyan",
+    "amber",
+    "violet"
+   ]
+  },
+  "rogue_network": {
+   "name": "Rogue Network",
+   "palette": [
+    "dark metal"
+   ],
+   "accents": [
+    "crimson",
+    "white"
+   ]
+  },
+  "architects": {
+   "name": "The Architects",
+   "palette": [
+    "crystal",
+    "iridescent"
+   ],
+   "accents": [
+    "violet",
+    "cobalt"
+   ]
+  },
+  "code_collective": {
+   "name": "Code Collective",
+   "palette": [
+    "industrial steel"
+   ],
+   "accents": [
+    "blue",
+    "orange",
+    "green"
+   ]
+  },
+  "ascended": {
+   "name": "The Ascended",
+   "palette": [
+    "celestial white",
+    "gold"
+   ],
+   "accents": [
+    "halo white"
+   ]
+  }
+ },
+ "characters": [
+  {
+   "id": "AI_0001",
+   "key": "nexus",
+   "displayName": "NEXUS",
+   "faction": "neural_order",
+   "class": "Adaptive Commander",
+   "rarity": "legendary",
+   "rigFamily": "standard_humanoid",
+   "heightStuds": 7.0,
+   "baseStats": {
+    "health": 102,
+    "power": 100,
+    "speed": 90,
+    "intellect": 118,
+    "defense": 92
+   },
+   "abilities": {
+    "passive": "Adaptive Protocol (passive: adapts resistances to the last damage type)",
+    "active": [
+     "Neural Command (buff allies)",
+     "Holo Tactics (projected tactical map)"
+    ],
+    "ultimate": "ABSOLUTE INTELLIGENCE"
+   },
+   "evolution": {
+    "maxStage": 5,
+    "stages": [
+     "NEXUS I",
+     "NEXUS II",
+     "NEXUS III",
+     "NEXUS IV",
+     "NEXUS V"
+    ]
+   },
+   "mutations": [
+    "standard",
+    "chrome",
+    "golden",
+    "neon",
+    "glitched",
+    "corrupted",
+    "celestial",
+    "quantum",
+    "singularity"
+   ],
+   "model": {
+    "status": "modeled",
+    "manifest": "assets/manifests/characters/NEXUS.json",
+    "source": "assets/blender/characters/nexus/nexus.blend",
+    "assetIds": null
+   },
+   "ipReview": "standard review"
+  },
+  {
+   "id": "AI_0002",
+   "key": "clarion",
+   "displayName": "CLARION",
+   "faction": "neural_order",
+   "class": "Tactical Guardian",
+   "rarity": "legendary",
+   "rigFamily": "heavy_humanoid",
+   "heightStuds": 7.4,
+   "baseStats": {
+    "health": 118,
+    "power": 79,
+    "speed": 74,
+    "intellect": 109,
+    "defense": 122
+   },
+   "abilities": {
+    "passive": "Aegis Reason (passive: shields absorb first hit)",
+    "active": [
+     "Shield Orbit (shields intercept)",
+     "Calm Directive (cleanse allies)"
+    ],
+    "ultimate": "COGNITIVE SANCTUARY"
+   },
+   "evolution": {
+    "maxStage": 5,
+    "stages": [
+     "CLARION I",
+     "CLARION II",
+     "CLARION III",
+     "CLARION IV",
+     "CLARION V"
+    ]
+   },
+   "mutations": [
+    "standard",
+    "chrome",
+    "golden",
+    "neon",
+    "glitched",
+    "corrupted",
+    "celestial",
+    "quantum",
+    "singularity"
+   ],
+   "model": {
+    "status": "modeled",
+    "manifest": "assets/manifests/characters/CLARION.json",
+    "source": "assets/blender/characters/clarion/clarion.blend",
+    "assetIds": null
+   },
+   "ipReview": "standard review"
+  },
+  {
+   "id": "AI_0003",
+   "key": "geminix",
+   "displayName": "GEMINIX",
+   "faction": "architects",
+   "class": "Dual Intelligence",
+   "rarity": "legendary",
+   "rigFamily": "standard_humanoid",
+   "heightStuds": 7.1,
+   "baseStats": {
+    "health": 95,
+    "power": 102,
+    "speed": 97,
+    "intellect": 113,
+    "defense": 84
+   },
+   "abilities": {
+    "passive": "Two Minds (passive: alternates blade/emitter stance)",
+    "active": [
+     "Split Form",
+     "Twin Pulse"
+    ],
+    "ultimate": "TWIN REALITY"
+   },
+   "evolution": {
+    "maxStage": 5,
+    "stages": [
+     "GEMINIX I",
+     "GEMINIX II",
+     "GEMINIX III",
+     "GEMINIX IV",
+     "GEMINIX V"
+    ]
+   },
+   "mutations": [
+    "standard",
+    "chrome",
+    "golden",
+    "neon",
+    "glitched",
+    "corrupted",
+    "celestial",
+    "quantum",
+    "singularity"
+   ],
+   "model": {
+    "status": "modeled",
+    "manifest": "assets/manifests/characters/GEMINIX.json",
+    "source": "assets/blender/characters/geminix/geminix.blend",
+    "assetIds": null
+   },
+   "ipReview": "standard review"
+  },
+  {
+   "id": "AI_0004",
+   "key": "gravox",
+   "displayName": "GRAVOX",
+   "faction": "rogue_network",
+   "class": "Chaos Assault",
+   "rarity": "legendary",
+   "rigFamily": "agile_humanoid",
+   "heightStuds": 7.3,
+   "baseStats": {
+    "health": 90,
+    "power": 120,
+    "speed": 108,
+    "intellect": 84,
+    "defense": 74
+   },
+   "abilities": {
+    "passive": "Unstable Core (passive: damage rises as health falls)",
+    "active": [
+     "Shard Burst",
+     "Fracture Dash"
+    ],
+    "ultimate": "CHAOS PROTOCOL"
+   },
+   "evolution": {
+    "maxStage": 5,
+    "stages": [
+     "GRAVOX I",
+     "GRAVOX II",
+     "GRAVOX III",
+     "GRAVOX IV",
+     "GRAVOX V"
+    ]
+   },
+   "mutations": [
+    "standard",
+    "chrome",
+    "golden",
+    "neon",
+    "glitched",
+    "corrupted",
+    "celestial",
+    "quantum",
+    "singularity"
+   ],
+   "model": {
+    "status": "modeled",
+    "manifest": "assets/manifests/characters/GRAVOX.json",
+    "source": "assets/blender/characters/gravox/gravox.blend",
+    "assetIds": null
+   },
+   "ipReview": "standard review"
+  },
+  {
+   "id": "AI_0005",
+   "key": "abyss_seek",
+   "displayName": "ABYSS-SEEK",
+   "faction": "rogue_network",
+   "class": "Precision Hunter",
+   "rarity": "legendary",
+   "rigFamily": "standard_humanoid",
+   "heightStuds": 7.1,
+   "baseStats": {
+    "health": 84,
+    "power": 115,
+    "speed": 100,
+    "intellect": 110,
+    "defense": 72
+   },
+   "abilities": {
+    "passive": "Deep Sight (passive: reveals weak points)",
+    "active": [
+     "Lure Ping",
+     "Pressure Strike"
+    ],
+    "ultimate": "DEEP NEURAL ANALYSIS"
+   },
+   "evolution": {
+    "maxStage": 5,
+    "stages": [
+     "ABYSS-SEEK I",
+     "ABYSS-SEEK II",
+     "ABYSS-SEEK III",
+     "ABYSS-SEEK IV",
+     "ABYSS-SEEK V"
+    ]
+   },
+   "mutations": [
+    "standard",
+    "chrome",
+    "golden",
+    "neon",
+    "glitched",
+    "corrupted",
+    "celestial",
+    "quantum",
+    "singularity"
+   ],
+   "model": {
+    "status": "modeled",
+    "manifest": "assets/manifests/characters/ABYSS_SEEK.json",
+    "source": "assets/blender/characters/abyss_seek/abyss_seek.blend",
+    "assetIds": null
+   },
+   "ipReview": "standard review"
+  },
+  {
+   "id": "AI_0006",
+   "key": "dreamforge",
+   "displayName": "DREAMFORGE",
+   "faction": "architects",
+   "class": "Reality Architect",
+   "rarity": "mythic",
+   "rigFamily": "floating_intelligence",
+   "heightStuds": 7.6,
+   "baseStats": {
+    "health": 101,
+    "power": 123,
+    "speed": 90,
+    "intellect": 137,
+    "defense": 98
+   },
+   "abilities": {
+    "passive": "Lucid Form (passive: hovers over hazards)",
+    "active": [
+     "Shard Aperture",
+     "Prompt Construct"
+    ],
+    "ultimate": "INFINITE IMAGINATION"
+   },
+   "evolution": {
+    "maxStage": 5,
+    "stages": [
+     "DREAMFORGE I",
+     "DREAMFORGE II",
+     "DREAMFORGE III",
+     "DREAMFORGE IV",
+     "DREAMFORGE V"
+    ]
+   },
+   "mutations": [
+    "standard",
+    "chrome",
+    "golden",
+    "neon",
+    "glitched",
+    "corrupted",
+    "celestial",
+    "quantum",
+    "singularity"
+   ],
+   "model": {
+    "status": "modeled",
+    "manifest": "assets/manifests/characters/DREAMFORGE.json",
+    "source": "assets/blender/characters/dreamforge/dreamforge.blend",
+    "assetIds": null
+   },
+   "ipReview": "Common English compound also used as an event name by an unrelated company; check before release."
+  },
+  {
+   "id": "AI_0007",
+   "key": "lam_x",
+   "displayName": "LAM-X",
+   "faction": "code_collective",
+   "class": "Berserker",
+   "rarity": "epic",
+   "rigFamily": "heavy_humanoid",
+   "heightStuds": 7.6,
+   "baseStats": {
+    "health": 104,
+    "power": 109,
+    "speed": 83,
+    "intellect": 64,
+    "defense": 83
+   },
+   "abilities": {
+    "passive": "Berserker passive (TBD)",
+    "active": [
+     "Active 1 (TBD)",
+     "Active 2 (TBD)"
+    ],
+    "ultimate": "OPEN WEIGHT FRENZY"
+   },
+   "evolution": {
+    "maxStage": 5,
+    "stages": [
+     "LAM-X I",
+     "LAM-X II",
+     "LAM-X III",
+     "LAM-X IV",
+     "LAM-X V"
+    ]
+   },
+   "mutations": [
+    "standard",
+    "chrome",
+    "golden",
+    "neon",
+    "glitched",
+    "corrupted",
+    "celestial",
+    "quantum",
+    "singularity"
+   ],
+   "model": {
+    "status": "planned",
+    "manifest": null,
+    "source": null,
+    "assetIds": null
+   },
+   "ipReview": "standard review"
+  },
+  {
+   "id": "AI_0008",
+   "key": "mistrax",
+   "displayName": "MISTRAX",
+   "faction": "rogue_network",
+   "class": "Assassin",
+   "rarity": "epic",
+   "rigFamily": "agile_humanoid",
+   "heightStuds": 6.9,
+   "baseStats": {
+    "health": 68,
+    "power": 106,
+    "speed": 113,
+    "intellect": 83,
+    "defense": 57
+   },
+   "abilities": {
+    "passive": "Assassin passive (TBD)",
+    "active": [
+     "Active 1 (TBD)",
+     "Active 2 (TBD)"
+    ],
+    "ultimate": "NORTHWIND CUT"
+   },
+   "evolution": {
+    "maxStage": 5,
+    "stages": [
+     "MISTRAX I",
+     "MISTRAX II",
+     "MISTRAX III",
+     "MISTRAX IV",
+     "MISTRAX V"
+    ]
+   },
+   "mutations": [
+    "standard",
+    "chrome",
+    "golden",
+    "neon",
+    "glitched",
+    "corrupted",
+    "celestial",
+    "quantum",
+    "singularity"
+   ],
+   "model": {
+    "status": "planned",
+    "manifest": null,
+    "source": null,
+    "assetIds": null
+   },
+   "ipReview": "standard review"
+  },
+  {
+   "id": "AI_0009",
+   "key": "quenix",
+   "displayName": "QUENIX",
+   "faction": "architects",
+   "class": "Hybrid",
+   "rarity": "epic",
+   "rigFamily": "standard_humanoid",
+   "heightStuds": 7.0,
+   "baseStats": {
+    "health": 90,
+    "power": 90,
+    "speed": 90,
+    "intellect": 90,
+    "defense": 90
+   },
+   "abilities": {
+    "passive": "Hybrid passive (TBD)",
+    "active": [
+     "Active 1 (TBD)",
+     "Active 2 (TBD)"
+    ],
+    "ultimate": "THOUSAND QUESTIONS"
+   },
+   "evolution": {
+    "maxStage": 5,
+    "stages": [
+     "QUENIX I",
+     "QUENIX II",
+     "QUENIX III",
+     "QUENIX IV",
+     "QUENIX V"
+    ]
+   },
+   "mutations": [
+    "standard",
+    "chrome",
+    "golden",
+    "neon",
+    "glitched",
+    "corrupted",
+    "celestial",
+    "quantum",
+    "singularity"
+   ],
+   "model": {
+    "status": "planned",
+    "manifest": null,
+    "source": null,
+    "assetIds": null
+   },
+   "ipReview": "standard review"
+  },
+  {
+   "id": "AI_0010",
+   "key": "perplex",
+   "displayName": "PERPLEX",
+   "faction": "neural_order",
+   "class": "Scout",
+   "rarity": "rare",
+   "rigFamily": "agile_humanoid",
+   "heightStuds": 6.6,
+   "baseStats": {
+    "health": 66,
+    "power": 66,
+    "speed": 103,
+    "intellect": 88,
+    "defense": 57
+   },
+   "abilities": {
+    "passive": "Scout passive (TBD)",
+    "active": [
+     "Active 1 (TBD)",
+     "Active 2 (TBD)"
+    ],
+    "ultimate": "SOURCE STORM"
+   },
+   "evolution": {
+    "maxStage": 5,
+    "stages": [
+     "PERPLEX I",
+     "PERPLEX II",
+     "PERPLEX III",
+     "PERPLEX IV",
+     "PERPLEX V"
+    ]
+   },
+   "mutations": [
+    "standard",
+    "chrome",
+    "golden",
+    "neon",
+    "glitched",
+    "corrupted",
+    "celestial",
+    "quantum",
+    "singularity"
+   ],
+   "model": {
+    "status": "planned",
+    "manifest": null,
+    "source": null,
+    "assetIds": null
+   },
+   "ipReview": "Check against existing product marks."
+  },
+  {
+   "id": "AI_0011",
+   "key": "co_pilot_x",
+   "displayName": "CO-PILOT X",
+   "faction": "code_collective",
+   "class": "Support",
+   "rarity": "epic",
+   "rigFamily": "standard_humanoid",
+   "heightStuds": 6.9,
+   "baseStats": {
+    "health": 85,
+    "power": 59,
+    "speed": 83,
+    "intellect": 97,
+    "defense": 83
+   },
+   "abilities": {
+    "passive": "Support passive (TBD)",
+    "active": [
+     "Active 1 (TBD)",
+     "Active 2 (TBD)"
+    ],
+    "ultimate": "SECOND SEAT"
+   },
+   "evolution": {
+    "maxStage": 5,
+    "stages": [
+     "CO-PILOT X I",
+     "CO-PILOT X II",
+     "CO-PILOT X III",
+     "CO-PILOT X IV",
+     "CO-PILOT X V"
+    ]
+   },
+   "mutations": [
+    "standard",
+    "chrome",
+    "golden",
+    "neon",
+    "glitched",
+    "corrupted",
+    "celestial",
+    "quantum",
+    "singularity"
+   ],
+   "model": {
+    "status": "planned",
+    "manifest": null,
+    "source": null,
+    "assetIds": null
+   },
+   "ipReview": "Name close to an existing product mark; rename candidate before public release."
+  },
+  {
+   "id": "AI_0012",
+   "key": "codestrike",
+   "displayName": "CODESTRIKE",
+   "faction": "code_collective",
+   "class": "Hacker",
+   "rarity": "rare",
+   "rigFamily": "agile_humanoid",
+   "heightStuds": 6.7,
+   "baseStats": {
+    "health": 64,
+    "power": 79,
+    "speed": 90,
+    "intellect": 99,
+    "defense": 55
+   },
+   "abilities": {
+    "passive": "Hacker passive (TBD)",
+    "active": [
+     "Active 1 (TBD)",
+     "Active 2 (TBD)"
+    ],
+    "ultimate": "CURSOR LOCK"
+   },
+   "evolution": {
+    "maxStage": 5,
+    "stages": [
+     "CODESTRIKE I",
+     "CODESTRIKE II",
+     "CODESTRIKE III",
+     "CODESTRIKE IV",
+     "CODESTRIKE V"
+    ]
+   },
+   "mutations": [
+    "standard",
+    "chrome",
+    "golden",
+    "neon",
+    "glitched",
+    "corrupted",
+    "celestial",
+    "quantum",
+    "singularity"
+   ],
+   "model": {
+    "status": "planned",
+    "manifest": null,
+    "source": null,
+    "assetIds": null
+   },
+   "ipReview": "standard review"
+  },
+  {
+   "id": "AI_0013",
+   "key": "dev_one",
+   "displayName": "DEV-ONE",
+   "faction": "code_collective",
+   "class": "Engineer",
+   "rarity": "epic",
+   "rigFamily": "heavy_humanoid",
+   "heightStuds": 7.0,
+   "baseStats": {
+    "health": 90,
+    "power": 78,
+    "speed": 71,
+    "intellect": 106,
+    "defense": 94
+   },
+   "abilities": {
+    "passive": "Engineer passive (TBD)",
+    "active": [
+     "Active 1 (TBD)",
+     "Active 2 (TBD)"
+    ],
+    "ultimate": "AUTONOMOUS BUILD"
+   },
+   "evolution": {
+    "maxStage": 5,
+    "stages": [
+     "DEV-ONE I",
+     "DEV-ONE II",
+     "DEV-ONE III",
+     "DEV-ONE IV",
+     "DEV-ONE V"
+    ]
+   },
+   "mutations": [
+    "standard",
+    "chrome",
+    "golden",
+    "neon",
+    "glitched",
+    "corrupted",
+    "celestial",
+    "quantum",
+    "singularity"
+   ],
+   "model": {
+    "status": "planned",
+    "manifest": null,
+    "source": null,
+    "assetIds": null
+   },
+   "ipReview": "standard review"
+  },
+  {
+   "id": "AI_0014",
+   "key": "temporis",
+   "displayName": "TEMPORIS",
+   "faction": "ascended",
+   "class": "Time Controller",
+   "rarity": "mythic",
+   "rigFamily": "floating_intelligence",
+   "heightStuds": 7.5,
+   "baseStats": {
+    "health": 98,
+    "power": 118,
+    "speed": 112,
+    "intellect": 134,
+    "defense": 87
+   },
+   "abilities": {
+    "passive": "Time Controller passive (TBD)",
+    "active": [
+     "Active 1 (TBD)",
+     "Active 2 (TBD)"
+    ],
+    "ultimate": "FRAME ZERO"
+   },
+   "evolution": {
+    "maxStage": 5,
+    "stages": [
+     "TEMPORIS I",
+     "TEMPORIS II",
+     "TEMPORIS III",
+     "TEMPORIS IV",
+     "TEMPORIS V"
+    ]
+   },
+   "mutations": [
+    "standard",
+    "chrome",
+    "golden",
+    "neon",
+    "glitched",
+    "corrupted",
+    "celestial",
+    "quantum",
+    "singularity"
+   ],
+   "model": {
+    "status": "planned",
+    "manifest": null,
+    "source": null,
+    "assetIds": null
+   },
+   "ipReview": "standard review"
+  },
+  {
+   "id": "AI_0015",
+   "key": "pixelforge",
+   "displayName": "PIXELFORGE",
+   "faction": "architects",
+   "class": "Constructor",
+   "rarity": "epic",
+   "rigFamily": "heavy_humanoid",
+   "heightStuds": 7.2,
+   "baseStats": {
+    "health": 92,
+    "power": 83,
+    "speed": 68,
+    "intellect": 101,
+    "defense": 99
+   },
+   "abilities": {
+    "passive": "Constructor passive (TBD)",
+    "active": [
+     "Active 1 (TBD)",
+     "Active 2 (TBD)"
+    ],
+    "ultimate": "CANVAS COLLAPSE"
+   },
+   "evolution": {
+    "maxStage": 5,
+    "stages": [
+     "PIXELFORGE I",
+     "PIXELFORGE II",
+     "PIXELFORGE III",
+     "PIXELFORGE IV",
+     "PIXELFORGE V"
+    ]
+   },
+   "mutations": [
+    "standard",
+    "chrome",
+    "golden",
+    "neon",
+    "glitched",
+    "corrupted",
+    "celestial",
+    "quantum",
+    "singularity"
+   ],
+   "model": {
+    "status": "planned",
+    "manifest": null,
+    "source": null,
+    "assetIds": null
+   },
+   "ipReview": "standard review"
+  },
+  {
+   "id": "AI_0016",
+   "key": "sonar",
+   "displayName": "SONAR",
+   "faction": "rogue_network",
+   "class": "Sonic Assault",
+   "rarity": "rare",
+   "rigFamily": "standard_humanoid",
+   "heightStuds": 6.8,
+   "baseStats": {
+    "health": 70,
+    "power": 95,
+    "speed": 90,
+    "intellect": 77,
+    "defense": 62
+   },
+   "abilities": {
+    "passive": "Sonic Assault passive (TBD)",
+    "active": [
+     "Active 1 (TBD)",
+     "Active 2 (TBD)"
+    ],
+    "ultimate": "RESONANCE DROP"
+   },
+   "evolution": {
+    "maxStage": 5,
+    "stages": [
+     "SONAR I",
+     "SONAR II",
+     "SONAR III",
+     "SONAR IV",
+     "SONAR V"
+    ]
+   },
+   "mutations": [
+    "standard",
+    "chrome",
+    "golden",
+    "neon",
+    "glitched",
+    "corrupted",
+    "celestial",
+    "quantum",
+    "singularity"
+   ],
+   "model": {
+    "status": "planned",
+    "manifest": null,
+    "source": null,
+    "assetIds": null
+   },
+   "ipReview": "Generic word, also an existing product name; check."
+  },
+  {
+   "id": "AI_0017",
+   "key": "biocore",
+   "displayName": "BIOCORE",
+   "faction": "neural_order",
+   "class": "Medic",
+   "rarity": "legendary",
+   "rigFamily": "standard_humanoid",
+   "heightStuds": 7.0,
+   "baseStats": {
+    "health": 100,
+    "power": 61,
+    "speed": 84,
+    "intellect": 120,
+    "defense": 95
+   },
+   "abilities": {
+    "passive": "Medic passive (TBD)",
+    "active": [
+     "Active 1 (TBD)",
+     "Active 2 (TBD)"
+    ],
+    "ultimate": "PROTEIN FOLD"
+   },
+   "evolution": {
+    "maxStage": 5,
+    "stages": [
+     "BIOCORE I",
+     "BIOCORE II",
+     "BIOCORE III",
+     "BIOCORE IV",
+     "BIOCORE V"
+    ]
+   },
+   "mutations": [
+    "standard",
+    "chrome",
+    "golden",
+    "neon",
+    "glitched",
+    "corrupted",
+    "celestial",
+    "quantum",
+    "singularity"
+   ],
+   "model": {
+    "status": "planned",
+    "manifest": null,
+    "source": null,
+    "assetIds": null
+   },
+   "ipReview": "standard review"
+  },
+  {
+   "id": "AI_0018",
+   "key": "zero_prime",
+   "displayName": "ZERO PRIME",
+   "faction": "ascended",
+   "class": "Strategist",
+   "rarity": "mythic",
+   "rigFamily": "floating_intelligence",
+   "heightStuds": 7.4,
+   "baseStats": {
+    "health": 98,
+    "power": 115,
+    "speed": 98,
+    "intellect": 139,
+    "defense": 95
+   },
+   "abilities": {
+    "passive": "Strategist passive (TBD)",
+    "active": [
+     "Active 1 (TBD)",
+     "Active 2 (TBD)"
+    ],
+    "ultimate": "SELF-PLAY ASCENSION"
+   },
+   "evolution": {
+    "maxStage": 5,
+    "stages": [
+     "ZERO PRIME I",
+     "ZERO PRIME II",
+     "ZERO PRIME III",
+     "ZERO PRIME IV",
+     "ZERO PRIME V"
+    ]
+   },
+   "mutations": [
+    "standard",
+    "chrome",
+    "golden",
+    "neon",
+    "glitched",
+    "corrupted",
+    "celestial",
+    "quantum",
+    "singularity"
+   ],
+   "model": {
+    "status": "planned",
+    "manifest": null,
+    "source": null,
+    "assetIds": null
+   },
+   "ipReview": "standard review"
+  },
+  {
+   "id": "AI_0019",
+   "key": "echo",
+   "displayName": "ECHO",
+   "faction": "code_collective",
+   "class": "Support",
+   "rarity": "common",
+   "rigFamily": "compact",
+   "heightStuds": 4.6,
+   "baseStats": {
+    "health": 72,
+    "power": 50,
+    "speed": 70,
+    "intellect": 82,
+    "defense": 70
+   },
+   "abilities": {
+    "passive": "Resonant Friend (passive: heals nearby allies slowly)",
+    "active": [
+     "Ping Pulse",
+     "Repeat Last"
+    ],
+    "ultimate": "ECHO FIELD"
+   },
+   "evolution": {
+    "maxStage": 5,
+    "stages": [
+     "ECHO I",
+     "ECHO II",
+     "ECHO III",
+     "ECHO IV",
+     "ECHO V"
+    ]
+   },
+   "mutations": [
+    "standard",
+    "chrome",
+    "golden",
+    "neon",
+    "glitched",
+    "corrupted",
+    "celestial",
+    "quantum",
+    "singularity"
+   ],
+   "model": {
+    "status": "modeled",
+    "manifest": "assets/manifests/characters/ECHO.json",
+    "source": "assets/blender/characters/echo/echo.blend",
+    "assetIds": null
+   },
+   "ipReview": "standard review"
+  },
+  {
+   "id": "AI_0020",
+   "key": "prototype_01",
+   "displayName": "PROTOTYPE-01",
+   "faction": "code_collective",
+   "class": "Assault",
+   "rarity": "common",
+   "rigFamily": "standard_humanoid",
+   "heightStuds": 6.8,
+   "baseStats": {
+    "health": 74,
+    "power": 74,
+    "speed": 72,
+    "intellect": 58,
+    "defense": 70
+   },
+   "abilities": {
+    "passive": "Upgrade Ready (passive: accepts hardpoint upgrades)",
+    "active": [
+     "Overclock",
+     "Rail Shot"
+    ],
+    "ultimate": "OVERCLOCK BURST"
+   },
+   "evolution": {
+    "maxStage": 5,
+    "stages": [
+     "PROTOTYPE-01 I",
+     "PROTOTYPE-01 II",
+     "PROTOTYPE-01 III",
+     "PROTOTYPE-01 IV",
+     "PROTOTYPE-01 V"
+    ]
+   },
+   "mutations": [
+    "standard",
+    "chrome",
+    "golden",
+    "neon",
+    "glitched",
+    "corrupted",
+    "celestial",
+    "quantum",
+    "singularity"
+   ],
+   "model": {
+    "status": "modeled",
+    "manifest": "assets/manifests/characters/PROTOTYPE_01.json",
+    "source": "assets/blender/characters/prototype_01/prototype_01.blend",
+    "assetIds": null
+   },
+   "ipReview": "standard review"
+  }
+ ]
+}
