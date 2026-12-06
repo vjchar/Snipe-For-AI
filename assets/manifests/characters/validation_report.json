@@ -1,4 +1,280 @@
 {
+ "ABYSS_SEEK": [
+  {
+   "result": "PASS",
+   "check": "budget 14986/15000 tris"
+  },
+  {
+   "result": "PASS",
+   "check": "every mesh <= 20k tris"
+  },
+  {
+   "result": "PASS",
+   "check": "part naming <ID>_<Bone>[_Glow]"
+  },
+  {
+   "result": "PASS",
+   "check": "part size < 2048 studs"
+  },
+  {
+   "result": "PASS",
+   "check": "FBX present (47 files)"
+  },
+  {
+   "result": "PASS",
+   "check": "atlases present (27)"
+  },
+  {
+   "result": "PASS",
+   "check": "required attachments"
+  },
+  {
+   "result": "PASS",
+   "check": "R15 joint set"
+  },
+  {
+   "result": "PASS",
+   "check": "15 collision boxes"
+  },
+  {
+   "result": "PASS",
+   "check": "no asset ids claimed"
+  },
+  {
+   "result": "PASS",
+   "check": "listed as modeled in registry"
+  }
+ ],
+ "CLARION": [
+  {
+   "result": "PASS",
+   "check": "budget 14982/15000 tris"
+  },
+  {
+   "result": "PASS",
+   "check": "every mesh <= 20k tris"
+  },
+  {
+   "result": "PASS",
+   "check": "part naming <ID>_<Bone>[_Glow]"
+  },
+  {
+   "result": "PASS",
+   "check": "part size < 2048 studs"
+  },
+  {
+   "result": "PASS",
+   "check": "FBX present (51 files)"
+  },
+  {
+   "result": "PASS",
+   "check": "atlases present (27)"
+  },
+  {
+   "result": "PASS",
+   "check": "required attachments"
+  },
+  {
+   "result": "PASS",
+   "check": "R15 joint set"
+  },
+  {
+   "result": "PASS",
+   "check": "15 collision boxes"
+  },
+  {
+   "result": "PASS",
+   "check": "no asset ids claimed"
+  },
+  {
+   "result": "PASS",
+   "check": "listed as modeled in registry"
+  }
+ ],
+ "DREAMFORGE": [
+  {
+   "result": "PASS",
+   "check": "budget 9820/20000 tris"
+  },
+  {
+   "result": "PASS",
+   "check": "every mesh <= 20k tris"
+  },
+  {
+   "result": "PASS",
+   "check": "part naming <ID>_<Bone>[_Glow]"
+  },
+  {
+   "result": "PASS",
+   "check": "part size < 2048 studs"
+  },
+  {
+   "result": "PASS",
+   "check": "FBX present (34 files)"
+  },
+  {
+   "result": "PASS",
+   "check": "atlases present (27)"
+  },
+  {
+   "result": "PASS",
+   "check": "required attachments"
+  },
+  {
+   "result": "PASS",
+   "check": "R15 joint set"
+  },
+  {
+   "result": "PASS",
+   "check": "15 collision boxes"
+  },
+  {
+   "result": "PASS",
+   "check": "no asset ids claimed"
+  },
+  {
+   "result": "PASS",
+   "check": "listed as modeled in registry"
+  }
+ ],
+ "ECHO": [
+  {
+   "result": "PASS",
+   "check": "budget 4990/5000 tris"
+  },
+  {
+   "result": "PASS",
+   "check": "every mesh <= 20k tris"
+  },
+  {
+   "result": "PASS",
+   "check": "part naming <ID>_<Bone>[_Glow]"
+  },
+  {
+   "result": "PASS",
+   "check": "part size < 2048 studs"
+  },
+  {
+   "result": "PASS",
+   "check": "FBX present (47 files)"
+  },
+  {
+   "result": "PASS",
+   "check": "atlases present (27)"
+  },
+  {
+   "result": "PASS",
+   "check": "required attachments"
+  },
+  {
+   "result": "PASS",
+   "check": "R15 joint set"
+  },
+  {
+   "result": "PASS",
+   "check": "15 collision boxes"
+  },
+  {
+   "result": "PASS",
+   "check": "no asset ids claimed"
+  },
+  {
+   "result": "PASS",
+   "check": "listed as modeled in registry"
+  }
+ ],
+ "GEMINIX": [
+  {
+   "result": "PASS",
+   "check": "budget 14988/15000 tris"
+  },
+  {
+   "result": "PASS",
+   "check": "every mesh <= 20k tris"
+  },
+  {
+   "result": "PASS",
+   "check": "part naming <ID>_<Bone>[_Glow]"
+  },
+  {
+   "result": "PASS",
+   "check": "part size < 2048 studs"
+  },
+  {
+   "result": "PASS",
+   "check": "FBX present (49 files)"
+  },
+  {
+   "result": "PASS",
+   "check": "atlases present (27)"
+  },
+  {
+   "result": "PASS",
+   "check": "required attachments"
+  },
+  {
+   "result": "PASS",
+   "check": "R15 joint set"
+  },
+  {
+   "result": "PASS",
+   "check": "15 collision boxes"
+  },
+  {
+   "result": "PASS",
+   "check": "no asset ids claimed"
+  },
+  {
+   "result": "PASS",
+   "check": "listed as modeled in registry"
+  }
+ ],
+ "GRAVOX": [
+  {
+   "result": "PASS",
+   "check": "budget 14986/15000 tris"
+  },
+  {
+   "result": "PASS",
+   "check": "every mesh <= 20k tris"
+  },
+  {
+   "result": "PASS",
+   "check": "part naming <ID>_<Bone>[_Glow]"
+  },
+  {
+   "result": "PASS",
+   "check": "part size < 2048 studs"
+  },
+  {
+   "result": "PASS",
+   "check": "FBX present (47 files)"
+  },
+  {
+   "result": "PASS",
+   "check": "atlases present (27)"
+  },
+  {
+   "result": "PASS",
+   "check": "required attachments"
+  },
+  {
+   "result": "PASS",
+   "check": "R15 joint set"
+  },
+  {
+   "result": "PASS",
+   "check": "15 collision boxes"
+  },
+  {
+   "result": "PASS",
+   "check": "no asset ids claimed"
+  },
+  {
+   "result": "PASS",
+   "check": "listed as modeled in registry"
+  }
+ ],
  "NEXUS": [
   {
    "result": "PASS",
@@ -19,6 +295,52 @@
   {
    "result": "PASS",
    "check": "FBX present (50 files)"
+  },
+  {
+   "result": "PASS",
+   "check": "atlases present (27)"
+  },
+  {
+   "result": "PASS",
+   "check": "required attachments"
+  },
+  {
+   "result": "PASS",
+   "check": "R15 joint set"
+  },
+  {
+   "result": "PASS",
+   "check": "15 collision boxes"
+  },
+  {
+   "result": "PASS",
+   "check": "no asset ids claimed"
+  },
+  {
+   "result": "PASS",
+   "check": "listed as modeled in registry"
+  }
+ ],
+ "PROTOTYPE_01": [
+  {
+   "result": "PASS",
+   "check": "budget 4986/5000 tris"
+  },
+  {
+   "result": "PASS",
+   "check": "every mesh <= 20k tris"
+  },
+  {
+   "result": "PASS",
+   "check": "part naming <ID>_<Bone>[_Glow]"
+  },
+  {
+   "result": "PASS",
+   "check": "part size < 2048 studs"
+  },
+  {
+   "result": "PASS",
+   "check": "FBX present (47 files)"
   },
   {
    "result": "PASS",

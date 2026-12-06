@@ -3,12 +3,13 @@
 -- 1. Import the LOD0 FBX files from assets/exports/characters/<ID>/ (skip *_LOD1 / *_LOD2) into Workspace.
 -- 2. Look at the spot where you want the line-up (the characters appear in front of the camera).
 -- 3. Paste this whole file into View -> Command Bar and press Enter. Ctrl+Z undoes it. Safe to re-run.
--- Characters included: ECHO, ABYSS_SEEK, GRAVOX, NEXUS, CLARION, GEMINIX, DREAMFORGE
+-- Characters included: ECHO, PROTOTYPE_01, ABYSS_SEEK, GRAVOX, NEXUS, CLARION, GEMINIX, DREAMFORGE
 
 -- Optional: after uploading the atlas PNGs (assets/exports/textures/characters/<ID>/) paste their ids here and
 -- re-run; parts then get a SurfaceAppearance instead of a flat colour. Never put made-up ids here.
 local ATLAS: { [string]: { color: string, metalness: string, roughness: string } } = {
 	-- ECHO = { color = "rbxassetid://", metalness = "rbxassetid://", roughness = "rbxassetid://" },  -- ECHO_standard_color/metal/rough.png
+	-- PROTOTYPE_01 = { color = "rbxassetid://", metalness = "rbxassetid://", roughness = "rbxassetid://" },  -- PROTOTYPE_01_standard_color/metal/rough.png
 	-- ABYSS_SEEK = { color = "rbxassetid://", metalness = "rbxassetid://", roughness = "rbxassetid://" },  -- ABYSS_SEEK_standard_color/metal/rough.png
 	-- GRAVOX = { color = "rbxassetid://", metalness = "rbxassetid://", roughness = "rbxassetid://" },  -- GRAVOX_standard_color/metal/rough.png
 	-- NEXUS = { color = "rbxassetid://", metalness = "rbxassetid://", roughness = "rbxassetid://" },  -- NEXUS_standard_color/metal/rough.png
@@ -74,6 +75,63 @@ local CHARS = {
 			{ "RightGrip", "RightHand", { 1.28, 1.789, -0.124 } },
 			{ "Support_Pulse", "UpperTorso", { 0, 2.576, 0.805 } },
 			{ "Ultimate_Field", "HumanoidRootPart", { 0, 0.05, -0 } },
+		},
+	},
+	{
+		id = "PROTOTYPE_01", name = "PROTOTYPE-01", rarity = "common", height = 6.8,
+		parts = { -- name, bone, glow, center, fallback colour, material
+			{ "PROTOTYPE_01_Head", "Head", false, { 0, 6.309, -0.057 }, Color3.fromHex("#8A9099"), Enum.Material.Metal },
+			{ "PROTOTYPE_01_Head_Glow", "Head", true, { 0, 6.402, -0.392 }, Color3.fromHex("#8CFF6B"), Enum.Material.Neon },
+			{ "PROTOTYPE_01_LeftFoot", "LeftFoot", false, { -0.667, 0.241, -0.176 }, Color3.fromHex("#8A9099"), Enum.Material.Metal },
+			{ "PROTOTYPE_01_LeftHand", "LeftHand", false, { -2.464, 3.388, -0.291 }, Color3.fromHex("#8A9099"), Enum.Material.Metal },
+			{ "PROTOTYPE_01_LeftLowerArm", "LeftLowerArm", false, { -2.058, 4.127, -0.089 }, Color3.fromHex("#8A9099"), Enum.Material.Metal },
+			{ "PROTOTYPE_01_LeftLowerLeg", "LeftLowerLeg", false, { -0.628, 1.269, -0.041 }, Color3.fromHex("#8A9099"), Enum.Material.Metal },
+			{ "PROTOTYPE_01_LeftUpperArm", "LeftUpperArm", false, { -1.436, 5.081, -0.063 }, Color3.fromHex("#8A9099"), Enum.Material.Metal },
+			{ "PROTOTYPE_01_LeftUpperLeg", "LeftUpperLeg", false, { -0.605, 2.726, 0.001 }, Color3.fromHex("#8A9099"), Enum.Material.Metal },
+			{ "PROTOTYPE_01_LowerTorso", "LowerTorso", false, { 0, 3.351, 0.04 }, Color3.fromHex("#8A9099"), Enum.Material.Metal },
+			{ "PROTOTYPE_01_RightFoot", "RightFoot", false, { 0.667, 0.241, -0.176 }, Color3.fromHex("#8A9099"), Enum.Material.Metal },
+			{ "PROTOTYPE_01_RightHand", "RightHand", false, { 2.462, 3.386, -0.29 }, Color3.fromHex("#8A9099"), Enum.Material.Metal },
+			{ "PROTOTYPE_01_RightLowerArm", "RightLowerArm", false, { 2.058, 4.127, -0.089 }, Color3.fromHex("#8A9099"), Enum.Material.Metal },
+			{ "PROTOTYPE_01_RightLowerLeg", "RightLowerLeg", false, { 0.628, 1.269, -0.041 }, Color3.fromHex("#8A9099"), Enum.Material.Metal },
+			{ "PROTOTYPE_01_RightUpperArm", "RightUpperArm", false, { 1.425, 5.081, -0.063 }, Color3.fromHex("#8A9099"), Enum.Material.Metal },
+			{ "PROTOTYPE_01_RightUpperLeg", "RightUpperLeg", false, { 0.605, 2.727, 0.001 }, Color3.fromHex("#8A9099"), Enum.Material.Metal },
+			{ "PROTOTYPE_01_UpperTorso", "UpperTorso", false, { 0, 4.505, 0.004 }, Color3.fromHex("#8A9099"), Enum.Material.Metal },
+			{ "PROTOTYPE_01_UpperTorso_Glow", "UpperTorso", true, { 0, 4.93, -0.646 }, Color3.fromHex("#6BFF5A"), Enum.Material.Neon },
+		},
+		joints = { -- bone, parent, joint position, tail position
+			{ "HumanoidRootPart", nil, { 0, 2.584, -0 }, { 0, 3.4, -0 } },
+			{ "LowerTorso", "HumanoidRootPart", { 0, 3.4, -0 }, { 0, 3.978, -0 } },
+			{ "UpperTorso", "LowerTorso", { 0, 3.978, -0 }, { 0, 5.814, -0 } },
+			{ "Head", "UpperTorso", { 0, 5.814, -0 }, { 0, 6.8, -0 } },
+			{ "LeftUpperArm", "UpperTorso", { -1.156, 5.44, -0 }, { -1.802, 4.482, -0 } },
+			{ "LeftLowerArm", "LeftUpperArm", { -1.802, 4.482, -0 }, { -2.383, 3.621, -0.183 } },
+			{ "LeftHand", "LeftLowerArm", { -2.383, 3.621, -0.183 }, { -2.701, 3.149, -0.283 } },
+			{ "LeftUpperLeg", "LowerTorso", { -0.558, 3.264, -0 }, { -0.598, 1.938, -0.082 } },
+			{ "LeftLowerLeg", "LeftUpperLeg", { -0.598, 1.938, -0.082 }, { -0.639, 0.374, -0 } },
+			{ "LeftFoot", "LeftLowerLeg", { -0.639, 0.374, -0 }, { -0.707, 0.136, -0.734 } },
+			{ "RightUpperArm", "UpperTorso", { 1.156, 5.44, -0 }, { 1.802, 4.482, -0 } },
+			{ "RightLowerArm", "RightUpperArm", { 1.802, 4.482, -0 }, { 2.383, 3.621, -0.183 } },
+			{ "RightHand", "RightLowerArm", { 2.383, 3.621, -0.183 }, { 2.701, 3.149, -0.283 } },
+			{ "RightUpperLeg", "LowerTorso", { 0.558, 3.264, -0 }, { 0.598, 1.938, -0.082 } },
+			{ "RightLowerLeg", "RightUpperLeg", { 0.598, 1.938, -0.082 }, { 0.639, 0.374, -0 } },
+			{ "RightFoot", "RightLowerLeg", { 0.639, 0.374, -0 }, { 0.707, 0.136, -0.734 } },
+		},
+		attachments = {
+			{ "Back", "UpperTorso", { 0, 4.76, 0.816 } },
+			{ "Chest_Reactor", "UpperTorso", { 0, 4.76, -0.68 } },
+			{ "Ground", "HumanoidRootPart", { 0, 0.05, -0 } },
+			{ "Head_Top", "Head", { 0, 6.936, -0 } },
+			{ "LeftFoot", "LeftFoot", { -0.639, 0, 0 } },
+			{ "LeftGrip", "LeftHand", { -2.59, 3.314, -0.248 } },
+			{ "RightFoot", "RightFoot", { 0.639, 0, 0 } },
+			{ "RightGrip", "RightHand", { 2.59, 3.314, -0.248 } },
+			{ "Ultimate_Field", "HumanoidRootPart", { 0, 0.05, -0 } },
+			{ "Upgrade_Arm_R", "RightLowerArm", { 2.365, 4.051, -0.092 } },
+			{ "Upgrade_Back_L", "UpperTorso", { -0.408, 4.896, 0.85 } },
+			{ "Upgrade_Back_R", "UpperTorso", { 0.408, 4.896, 0.85 } },
+			{ "Upgrade_Head", "Head", { 0, 6.8, 0.136 } },
+			{ "Upgrade_Shoulder_L", "LeftUpperArm", { -1.36, 5.794, 0 } },
+			{ "Upgrade_Shoulder_R", "RightUpperArm", { 1.36, 5.794, 0 } },
 		},
 	},
 	{

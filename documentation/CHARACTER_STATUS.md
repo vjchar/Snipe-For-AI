@@ -4,4 +4,11 @@ Numbers are read from the export manifests. Nothing here has been uploaded to Ro
 
 | ID | Tier | Source tris | Export tris (LOD0) | Budget | MeshParts | LOD files | Attachments | Validation | Rig poses with new intersections |
 |---|---|---|---|---|---|---|---|---|---|
+| ABYSS_SEEK | hero | 28096 | 14986 | 15000 | 17 | 30 | 10 | ok | elbow_bend:2, knee_bend:1, crouch:2 |
+| CLARION | hero | 30124 | 14982 | 15000 | 21 | 30 | 11 | ok | elbow_bend:2, hip_forward:2, knee_bend:3, crouch:6 |
+| DREAMFORGE | mythic | 9820 | 9820 | 20000 | 16 | 18 | 11 | ok | none |
+| ECHO | starter | 24982 | 4990 | 5000 | 17 | 30 | 10 | ok | arms_raise_side:5, elbow_bend:2, knee_bend:1, crouch:2 |
+| GEMINIX | hero | 29284 | 14988 | 15000 | 19 | 30 | 13 | ok | elbow_bend:2, knee_bend:1, crouch:2 |
+| GRAVOX | hero | 23994 | 14986 | 15000 | 17 | 30 | 14 | ok | elbow_bend:2, knee_bend:1, crouch:2 |
 | NEXUS | hero | 30790 | 14986 | 15000 | 20 | 30 | 15 | ok | elbow_bend:2, knee_bend:1, crouch:2 |
+| PROTOTYPE_01 | starter | 23204 | 4986 | 5000 | 17 | 30 | 15 | ok | elbow_bend:2, knee_bend:1, crouch:2 |

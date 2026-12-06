@@ -43,13 +43,13 @@ characters in Blender. No gameplay.
 | I | Cinematic A render | **pending**: `render_character_cinematic.py A` not yet run |
 | J | NEXUS Stage II prototype | completed (renders in `previews/characters/nexus/s2`) |
 | K | Stage III concept + cinematic E | concept geometry done; **E render pending** |
-| L–Q | Other 7 characters | modeled. Full renders/exports done for CLARION, GEMINIX, GRAVOX; the batch was still running for ABYSS-SEEK, DREAMFORGE, ECHO, PROTOTYPE-01 at handoff. Check `assets/manifests/characters/*.json` |
+| L–Q | Other 7 characters | completed: modeled, full preview sets, rig check, exported; all 8 pass `validate_characters.py` (see CHARACTER_STATUS) |
 | R | All-characters comparison | script written (`render_lineup.py`), **not yet run** |
-| S | Validation | `validate_characters.py` written; NEXUS passes; **re-run once all exports exist** |
+| S | Validation | completed: all 8 pass |
 | T | Registry, Luau, docs | completed (re-run `gen_luau.py` after the last exports) |
 
 ## Next steps, in order
-1. Check which characters are missing an export manifest. Re-run those:
+1. (Done: all 8 exported.) To rebuild one character:
    ```bash
    python3 tools/blender/characters/build_character.py <id> --render all --samples 16 --rig --export
    ```
@@ -83,6 +83,8 @@ characters in Blender. No gameplay.
 - **GRAVOX.** Very dark overall. The slash visor was moved forward so it shows.
 - **DREAMFORGE.** Floating hands were enlarged (hand_scale 1.6). The aperture ring is the main read.
 - **ECHO / PROTOTYPE-01.** Read well. PROTOTYPE-01 pauldrons were lowered onto the shoulders.
+- **Starter exports (ECHO, PROTOTYPE-01).** Decimated about 80% to hit 5k. The inner graphite core pokes through
+  the thinned chest shells (blotchy patches). Fix: delete inner geometry hidden under the armour before decimating.
 - **Exports.** Uniformly decimated. A hand-tuned low-poly pass would look better in Roblox.
 
 ## Not done / out of scope
