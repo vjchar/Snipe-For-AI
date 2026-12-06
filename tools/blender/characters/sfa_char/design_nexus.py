@@ -168,7 +168,78 @@ def extras(c):
 STYLE = dict(p=P, chest=chest, pauldron=pauldron, helmet=helmet, reactor=reactor, back=back, extras=extras)
 
 
-def build():
+def build(stage=1):
     c = Char("NEXUS", H, PALETTE, "standard_humanoid", prop=dict(sh_w=0.172), style=STYLE)
     body(c, STYLE)
+    if stage > 1:
+        evolve(c, stage)
     return c
+
+
+META = dict(id="NEXUS", faction="neural_order", rarity="legendary", tier="hero", stage_tier="hero")
+
+
+# ============================================================================ evolution
+def evolve(c, stage):
+    """Physical evolution geometry (Evolution layer, tagged stage=n). Stage II = Ascendant Commander prototype,
+    Stage III = concept geometry (Neural Sovereign). Base parts are kept; evolution parts layer on top."""
+    J, h = c.J, c.h
+    if stage >= 2:
+        for s in (-1, 1):
+            sd = "L" if s < 0 else "R"
+            sh = J[sd + "_shoulder"]
+            bone = c.bone_side(s, "UpperArm")
+            # swept pauldron command fins (two per side)
+            for k, (up, back) in enumerate(((0.09, 0.03), (0.06, 0.07))):
+                o = sh + V((s * h(.05), -h(.01) - h(back) * 0.3, h(.035)))
+                pts = [o, o + V((s * h(.06), -h(back), h(up))), o + V((s * h(.11), -h(back) - h(.02), h(up) + h(.03))),
+                       o + V((s * h(.075), -h(.01), h(.01)))]
+                c.put(geo.blade(f"Evo2_Fin_{sd}{k}", pts, h(.008), c.m("trim"), bevel=h(.0015)), bone, "Evolution", stage=2)
+                c.put(geo.blade(f"Evo2_FinGlow_{sd}{k}", [pts[0] + V((0, 0, h(.004))), pts[1] + V((0, 0, h(.002))),
+                                                         pts[1].lerp(pts[2], 0.5)], h(.009), c.m("energy")), bone, "Evolution", stage=2)
+            # gauntlet power rings
+            el, wr = J[sd + "_elbow"], J[sd + "_wrist"]
+            d = (wr - el).normalized()
+            for k, t in enumerate((0.45, 0.7)):
+                c.put(geo.arc_ring(f"Evo2_Gaunt_{sd}{k}", el.lerp(wr, t), d, h(.034), h(.04), h(.008), 0, math.tau, 20,
+                                   c.m("energy" if k else "trim")), c.bone_side(s, "LowerArm"), "Evolution", stage=2)
+            # neural wing blades from the back reactor
+            B = V((s * h(.03), -h(.12), h(.74)))
+            for k, (ang, ln) in enumerate(((28, .28), (8, .34), (-12, .24))):
+                t = math.radians(ang)
+                tip = B + V((s * math.cos(t) * h(ln), -h(.09) - k * h(.015), math.sin(t) * h(ln) + h(.06)))
+                mid = B.lerp(tip, 0.55) + V((0, -h(.02), h(.03)))
+                c.put(geo.blade(f"Evo2_Wing_{sd}{k}", [B, mid, tip, B.lerp(tip, 0.7) + V((0, 0, -h(.035)))], h(.007), c.m("armor"),
+                                bevel=h(.0015)), "UpperTorso", "Evolution", stage=2)
+                c.put(geo.tube(f"Evo2_WingVein_{sd}{k}", [B + V((0, -h(.004), 0)), mid + V((0, -h(.006), -h(.008))), tip + V((0, -h(.004), -h(.006)))],
+                               h(.0035), 6, c.m("energy")), "UpperTorso", "Evolution", stage=2)
+        # crown antenna + reactor halo
+        top = J["top"]
+        c.put(geo.blade("Evo2_Crown", [top + V((0, h(.02), -h(.01))), top + V((0, -h(.02), h(.07))), top + V((0, -h(.05), h(.075))),
+                                       top + V((0, -h(.06), -h(.02)))], h(.008), c.m("trim"), bevel=h(.0015)), "Head", "Evolution", stage=2)
+        F = V((0, h(.097), h(.718)))
+        c.put(geo.arc_ring("Evo2_Reactor_Halo", F, FWD, h(.06), h(.066), h(.006), 0, math.tau, 4, c.m("energy"), p=1.0),
+              "UpperTorso", "Evolution", stage=2)
+        c.att("Evo2_Wing_Root", V((0, -h(.12), h(.74))), "UpperTorso", "Stage II wing VFX root")
+    if stage >= 3:
+        # Stage III concept: neural halo crown + six-module orbit ring
+        hd = J["head"] + V((0, -h(.03), h(.12)))
+        c.put(geo.arc_ring("Evo3_Halo", hd, V((0, 0.35, 1)), h(.085), h(.095), h(.006), 0, math.tau, 40, c.m("energy")),
+              "Head", "Evolution", stage=3)
+        c.put(geo.arc_ring("Evo3_HaloFrame", hd + V((0, 0, -h(.004))), V((0, 0.35, 1)), h(.096), h(.104), h(.008), 0, math.tau, 40,
+                           c.m("trim")), "Head", "Evolution", stage=3)
+        for i in range(6):
+            t = i / 6 * math.tau
+            p = V((math.cos(t) * h(.34), math.sin(t) * h(.34) - h(.05), h(.62) + math.sin(t * 2) * h(.03)))
+            c.put(geo.octa(f"Evo3_Orbit{i}", p, h(.02), h(.02), h(.036), c.m("crystal")), "UpperTorso", "Evolution", stage=3)
+            c.put(geo.octa(f"Evo3_OrbitCore{i}", p, h(.007), h(.007), h(.013), c.m("energy")), "UpperTorso", "Evolution", stage=3)
+
+
+EVOLUTION = {
+    1: dict(name="NEXUS", title="Adaptive Commander", status="modeled"),
+    2: dict(name="NEXUS ASCENDANT", title="Ascendant Commander", status="prototype_modeled",
+            adds=["pauldron command fins", "gauntlet power rings", "neural wing blades", "crown antenna", "reactor halo"]),
+    3: dict(name="NEXUS SOVEREIGN", title="Neural Sovereign", status="concept_geometry", adds=["neural halo crown", "six-module orbit"]),
+    4: dict(name="NEXUS OMNIARCH", title="Omniarch", status="documented"),
+    5: dict(name="NEXUS SINGULAR", title="Singular Intelligence", status="documented"),
+}
