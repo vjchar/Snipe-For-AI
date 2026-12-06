@@ -79,3 +79,22 @@ FBX carries no animation for Roblox environment meshes. Every `ANIM_` object is 
    - Set `_Glow` parts to Neon, using the role colour from the manifest.
    - `CharacterAssembler.build(CharacterRegistry.model("nexus"))` then creates the Model with Motor6Ds and attachments.
    - Record the uploaded MeshIds and TextureIds in the manifest by hand only after uploading. Never invent IDs.
+
+### Studio setup script for characters
+`python3 tools/roblox/gen_character_setup.py` writes `tools/roblox/StudioSetup_Characters.luau`. Re-run the
+generator whenever character exports change.
+
+1. In Studio, use **File → Import 3D** to import the LOD0 FBX files from `assets/exports/characters/<ID>/`. Select
+   the files without `_LOD1` / `_LOD2`. Several can be selected at once.
+2. Point the camera at an open spot.
+3. Paste the whole script into **View → Command Bar** and press Enter.
+
+The script then:
+- groups each character under `Workspace.SFA_Characters.<ID>` and places its parts;
+- sets glow parts to Neon;
+- builds the R15 Motor6D rig with an AnimationController, adds the attachments and a name label;
+- lines the characters up facing the camera.
+
+Without atlas ids, parts get a flat fallback colour. To use the real swatch colours, upload
+`<ID>_standard_color/metal/rough.png` (Asset Manager → Import), paste the ids into the script's `ATLAS` table, and
+run it again. The script is untested in Studio so far.
