@@ -1,0 +1,2386 @@
+{
+ "world": "NexusPrime",
+ "pivots": [
+  {
+   "name": "ANIM_Plaza_Elevator1_Car",
+   "parent": null,
+   "pivot_position": [
+    90.864,
+    0.2,
+    -36.711
+   ],
+   "has_keyframes": true
+  },
+  {
+   "name": "ANIM_Plaza_Elevator2_Car",
+   "parent": null,
+   "pivot_position": [
+    -90.864,
+    0.2,
+    36.711
+   ],
+   "has_keyframes": true
+  },
+  {
+   "name": "ANIM_Plaza_Maint1_ArmUpper",
+   "parent": "PIVOT_Plaza_Maint1_Arm",
+   "pivot_position": [
+    61.08,
+    2.0,
+    -22.231
+   ],
+   "has_keyframes": false
+  },
+  {
+   "name": "ANIM_Plaza_Maint1_ArmFore",
+   "parent": "ANIM_Plaza_Maint1_ArmUpper",
+   "pivot_position": [
+    61.08,
+    2.0,
+    -22.231
+   ],
+   "has_keyframes": false
+  },
+  {
+   "name": "ANIM_Plaza_Maint1_ArmTool",
+   "parent": "ANIM_Plaza_Maint1_ArmFore",
+   "pivot_position": [
+    62.846,
+    9.372,
+    -17.38
+   ],
+   "has_keyframes": false
+  },
+  {
+   "name": "ANIM_Plaza_Maint2_ArmUpper",
+   "parent": "PIVOT_Plaza_Maint2_Arm",
+   "pivot_position": [
+    -61.08,
+    2.0,
+    -22.231
+   ],
+   "has_keyframes": false
+  },
+  {
+   "name": "ANIM_Plaza_Maint2_ArmFore",
+   "parent": "ANIM_Plaza_Maint2_ArmUpper",
+   "pivot_position": [
+    -61.08,
+    2.0,
+    -22.231
+   ],
+   "has_keyframes": false
+  },
+  {
+   "name": "ANIM_Plaza_Maint2_ArmTool",
+   "parent": "ANIM_Plaza_Maint2_ArmFore",
+   "pivot_position": [
+    -59.314,
+    9.372,
+    -27.082
+   ],
+   "has_keyframes": false
+  },
+  {
+   "name": "ANIM_Plaza_Maint3_ArmUpper",
+   "parent": "PIVOT_Plaza_Maint3_Arm",
+   "pivot_position": [
+    -61.08,
+    2.0,
+    22.231
+   ],
+   "has_keyframes": false
+  },
+  {
+   "name": "ANIM_Plaza_Maint3_ArmFore",
+   "parent": "ANIM_Plaza_Maint3_ArmUpper",
+   "pivot_position": [
+    -61.08,
+    2.0,
+    22.231
+   ],
+   "has_keyframes": false
+  },
+  {
+   "name": "ANIM_Plaza_Maint3_ArmTool",
+   "parent": "ANIM_Plaza_Maint3_ArmFore",
+   "pivot_position": [
+    -62.846,
+    9.372,
+    17.38
+   ],
+   "has_keyframes": false
+  },
+  {
+   "name": "ANIM_Plaza_Maint4_ArmUpper",
+   "parent": "PIVOT_Plaza_Maint4_Arm",
+   "pivot_position": [
+    61.08,
+    2.0,
+    22.231
+   ],
+   "has_keyframes": false
+  },
+  {
+   "name": "ANIM_Plaza_Maint4_ArmFore",
+   "parent": "ANIM_Plaza_Maint4_ArmUpper",
+   "pivot_position": [
+    61.08,
+    2.0,
+    22.231
+   ],
+   "has_keyframes": false
+  },
+  {
+   "name": "ANIM_Plaza_Maint4_ArmTool",
+   "parent": "ANIM_Plaza_Maint4_ArmFore",
+   "pivot_position": [
+    59.314,
+    9.372,
+    27.082
+   ],
+   "has_keyframes": false
+  },
+  {
+   "name": "ANIM_Reactor_Ring1",
+   "parent": "PIVOT_Reactor_Ring1",
+   "pivot_position": [
+    0.0,
+    40.0,
+    -0.0
+   ],
+   "has_keyframes": true
+  },
+  {
+   "name": "ANIM_Reactor_Ring1_Node",
+   "parent": "ANIM_Reactor_Ring1",
+   "pivot_position": [
+    0.0,
+    40.0,
+    -0.0
+   ],
+   "has_keyframes": false
+  },
+  {
+   "name": "ANIM_Reactor_Ring1_Node.001",
+   "parent": "ANIM_Reactor_Ring1",
+   "pivot_position": [
+    0.0,
+    40.0,
+    -0.0
+   ],
+   "has_keyframes": false
+  },
+  {
+   "name": "ANIM_Reactor_Ring1_Node.002",
+   "parent": "ANIM_Reactor_Ring1",
+   "pivot_position": [
+    0.0,
+    40.0,
+    -0.0
+   ],
+   "has_keyframes": false
+  },
+  {
+   "name": "ANIM_Reactor_Ring1_Node.003",
+   "parent": "ANIM_Reactor_Ring1",
+   "pivot_position": [
+    0.0,
+    40.0,
+    -0.0
+   ],
+   "has_keyframes": false
+  },
+  {
+   "name": "ANIM_Reactor_Ring1_Node.004",
+   "parent": "ANIM_Reactor_Ring1",
+   "pivot_position": [
+    0.0,
+    40.0,
+    -0.0
+   ],
+   "has_keyframes": false
+  },
+  {
+   "name": "ANIM_Reactor_Ring1_Node.005",
+   "parent": "ANIM_Reactor_Ring1",
+   "pivot_position": [
+    0.0,
+    40.0,
+    -0.0
+   ],
+   "has_keyframes": false
+  },
+  {
+   "name": "ANIM_Reactor_Ring2",
+   "parent": "PIVOT_Reactor_Ring2",
+   "pivot_position": [
+    0.0,
+    46.0,
+    -0.0
+   ],
+   "has_keyframes": true
+  },
+  {
+   "name": "ANIM_Reactor_Ring2_Node",
+   "parent": "ANIM_Reactor_Ring2",
+   "pivot_position": [
+    0.0,
+    46.0,
+    -0.0
+   ],
+   "has_keyframes": false
+  },
+  {
+   "name": "ANIM_Reactor_Ring2_Node.001",
+   "parent": "ANIM_Reactor_Ring2",
+   "pivot_position": [
+    0.0,
+    46.0,
+    -0.0
+   ],
+   "has_keyframes": false
+  },
+  {
+   "name": "ANIM_Reactor_Ring2_Node.002",
+   "parent": "ANIM_Reactor_Ring2",
+   "pivot_position": [
+    0.0,
+    46.0,
+    -0.0
+   ],
+   "has_keyframes": false
+  },
+  {
+   "name": "ANIM_Reactor_Ring2_Node.003",
+   "parent": "ANIM_Reactor_Ring2",
+   "pivot_position": [
+    0.0,
+    46.0,
+    -0.0
+   ],
+   "has_keyframes": false
+  },
+  {
+   "name": "ANIM_Reactor_Ring2_Node.004",
+   "parent": "ANIM_Reactor_Ring2",
+   "pivot_position": [
+    0.0,
+    46.0,
+    -0.0
+   ],
+   "has_keyframes": false
+  },
+  {
+   "name": "ANIM_Reactor_Ring2_Node.005",
+   "parent": "ANIM_Reactor_Ring2",
+   "pivot_position": [
+    0.0,
+    46.0,
+    -0.0
+   ],
+   "has_keyframes": false
+  },
+  {
+   "name": "ANIM_Reactor_Ring3",
+   "parent": "PIVOT_Reactor_Ring3",
+   "pivot_position": [
+    0.0,
+    52.0,
+    -0.0
+   ],
+   "has_keyframes": true
+  },
+  {
+   "name": "ANIM_Reactor_Ring3_Node",
+   "parent": "ANIM_Reactor_Ring3",
+   "pivot_position": [
+    0.0,
+    52.0,
+    -0.0
+   ],
+   "has_keyframes": false
+  },
+  {
+   "name": "ANIM_Reactor_Ring3_Node.001",
+   "parent": "ANIM_Reactor_Ring3",
+   "pivot_position": [
+    0.0,
+    52.0,
+    -0.0
+   ],
+   "has_keyframes": false
+  },
+  {
+   "name": "ANIM_Reactor_Ring3_Node.002",
+   "parent": "ANIM_Reactor_Ring3",
+   "pivot_position": [
+    0.0,
+    52.0,
+    -0.0
+   ],
+   "has_keyframes": false
+  },
+  {
+   "name": "ANIM_Reactor_Ring3_Node.003",
+   "parent": "ANIM_Reactor_Ring3",
+   "pivot_position": [
+    0.0,
+    52.0,
+    -0.0
+   ],
+   "has_keyframes": false
+  },
+  {
+   "name": "ANIM_Reactor_Ring3_Node.004",
+   "parent": "ANIM_Reactor_Ring3",
+   "pivot_position": [
+    0.0,
+    52.0,
+    -0.0
+   ],
+   "has_keyframes": false
+  },
+  {
+   "name": "ANIM_Reactor_Ring3_Node.005",
+   "parent": "ANIM_Reactor_Ring3",
+   "pivot_position": [
+    0.0,
+    52.0,
+    -0.0
+   ],
+   "has_keyframes": false
+  },
+  {
+   "name": "ANIM_Cont_MainDoorL",
+   "parent": null,
+   "pivot_position": [
+    -370.0,
+    0.0,
+    7.5
+   ],
+   "has_keyframes": true
+  },
+  {
+   "name": "ANIM_Cont_MainDoorStripe-1",
+   "parent": "ANIM_Cont_MainDoorL",
+   "pivot_position": [
+    -370.0,
+    0.0,
+    7.5
+   ],
+   "has_keyframes": false
+  },
+  {
+   "name": "ANIM_Cont_MainDoorR",
+   "parent": null,
+   "pivot_position": [
+    -370.0,
+    0.0,
+    -7.5
+   ],
+   "has_keyframes": true
+  },
+  {
+   "name": "ANIM_Cont_MainDoorStripe1",
+   "parent": "ANIM_Cont_MainDoorR",
+   "pivot_position": [
+    -370.0,
+    0.0,
+    -7.5
+   ],
+   "has_keyframes": false
+  },
+  {
+   "name": "ANIM_S1_ConveyorChevron1",
+   "parent": null,
+   "pivot_position": [
+    -1043.5,
+    1.4,
+    80.0
+   ],
+   "has_keyframes": true
+  },
+  {
+   "name": "ANIM_S1_ConveyorChevron1.001",
+   "parent": null,
+   "pivot_position": [
+    -1019.5,
+    1.4,
+    80.0
+   ],
+   "has_keyframes": true
+  },
+  {
+   "name": "ANIM_S1_ConveyorChevron1.002",
+   "parent": null,
+   "pivot_position": [
+    -995.5,
+    1.4,
+    80.0
+   ],
+   "has_keyframes": true
+  },
+  {
+   "name": "ANIM_S1_ConveyorChevron1.003",
+   "parent": null,
+   "pivot_position": [
+    -971.5,
+    1.4,
+    80.0
+   ],
+   "has_keyframes": true
+  },
+  {
+   "name": "ANIM_S1_ConveyorChevron1.004",
+   "parent": null,
+   "pivot_position": [
+    -947.5,
+    1.4,
+    80.0
+   ],
+   "has_keyframes": true
+  },
+  {
+   "name": "ANIM_S1_ConveyorChevron1.005",
+   "parent": null,
+   "pivot_position": [
+    -923.5,
+    1.4,
+    80.0
+   ],
+   "has_keyframes": true
+  },
+  {
+   "name": "ANIM_S1_ConveyorChevron1.006",
+   "parent": null,
+   "pivot_position": [
+    -899.5,
+    1.4,
+    80.0
+   ],
+   "has_keyframes": true
+  },
+  {
+   "name": "ANIM_S1_ConveyorChevron1.007",
+   "parent": null,
+   "pivot_position": [
+    -875.5,
+    1.4,
+    80.0
+   ],
+   "has_keyframes": true
+  },
+  {
+   "name": "ANIM_S1_ConveyorChevron1.008",
+   "parent": null,
+   "pivot_position": [
+    -851.5,
+    1.4,
+    80.0
+   ],
+   "has_keyframes": true
+  },
+  {
+   "name": "ANIM_S1_ConveyorChevron1.009",
+   "parent": null,
+   "pivot_position": [
+    -827.5,
+    1.4,
+    80.0
+   ],
+   "has_keyframes": true
+  },
+  {
+   "name": "ANIM_S1_ConveyorChevron1.010",
+   "parent": null,
+   "pivot_position": [
+    -803.5,
+    1.4,
+    80.0
+   ],
+   "has_keyframes": true
+  },
+  {
+   "name": "ANIM_S1_ConveyorChevron1.011",
+   "parent": null,
+   "pivot_position": [
+    -779.5,
+    1.4,
+    80.0
+   ],
+   "has_keyframes": true
+  },
+  {
+   "name": "ANIM_S1_ConveyorChevron1.012",
+   "parent": null,
+   "pivot_position": [
+    -755.5,
+    1.4,
+    80.0
+   ],
+   "has_keyframes": true
+  },
+  {
+   "name": "ANIM_S1_ConveyorChevron1.013",
+   "parent": null,
+   "pivot_position": [
+    -731.5,
+    1.4,
+    80.0
+   ],
+   "has_keyframes": true
+  },
+  {
+   "name": "ANIM_S1_ConveyorChevron1.014",
+   "parent": null,
+   "pivot_position": [
+    -707.5,
+    1.4,
+    80.0
+   ],
+   "has_keyframes": true
+  },
+  {
+   "name": "ANIM_S1_ConveyorChevron2",
+   "parent": null,
+   "pivot_position": [
+    -1043.5,
+    1.4,
+    -0.0
+   ],
+   "has_keyframes": true
+  },
+  {
+   "name": "ANIM_S1_ConveyorChevron2.001",
+   "parent": null,
+   "pivot_position": [
+    -1019.5,
+    1.4,
+    -0.0
+   ],
+   "has_keyframes": true
+  },
+  {
+   "name": "ANIM_S1_ConveyorChevron2.002",
+   "parent": null,
+   "pivot_position": [
+    -995.5,
+    1.4,
+    -0.0
+   ],
+   "has_keyframes": true
+  },
+  {
+   "name": "ANIM_S1_ConveyorChevron2.003",
+   "parent": null,
+   "pivot_position": [
+    -971.5,
+    1.4,
+    -0.0
+   ],
+   "has_keyframes": true
+  },
+  {
+   "name": "ANIM_S1_ConveyorChevron2.004",
+   "parent": null,
+   "pivot_position": [
+    -947.5,
+    1.4,
+    -0.0
+   ],
+   "has_keyframes": true
+  },
+  {
+   "name": "ANIM_S1_ConveyorChevron2.005",
+   "parent": null,
+   "pivot_position": [
+    -923.5,
+    1.4,
+    -0.0
+   ],
+   "has_keyframes": true
+  },
+  {
+   "name": "ANIM_S1_ConveyorChevron2.006",
+   "parent": null,
+   "pivot_position": [
+    -899.5,
+    1.4,
+    -0.0
+   ],
+   "has_keyframes": true
+  },
+  {
+   "name": "ANIM_S1_ConveyorChevron2.007",
+   "parent": null,
+   "pivot_position": [
+    -875.5,
+    1.4,
+    -0.0
+   ],
+   "has_keyframes": true
+  },
+  {
+   "name": "ANIM_S1_ConveyorChevron2.008",
+   "parent": null,
+   "pivot_position": [
+    -851.5,
+    1.4,
+    -0.0
+   ],
+   "has_keyframes": true
+  },
+  {
+   "name": "ANIM_S1_ConveyorChevron2.009",
+   "parent": null,
+   "pivot_position": [
+    -827.5,
+    1.4,
+    -0.0
+   ],
+   "has_keyframes": true
+  },
+  {
+   "name": "ANIM_S1_ConveyorChevron2.010",
+   "parent": null,
+   "pivot_position": [
+    -803.5,
+    1.4,
+    -0.0
+   ],
+   "has_keyframes": true
+  },
+  {
+   "name": "ANIM_S1_ConveyorChevron2.011",
+   "parent": null,
+   "pivot_position": [
+    -779.5,
+    1.4,
+    -0.0
+   ],
+   "has_keyframes": true
+  },
+  {
+   "name": "ANIM_S1_ConveyorChevron2.012",
+   "parent": null,
+   "pivot_position": [
+    -755.5,
+    1.4,
+    -0.0
+   ],
+   "has_keyframes": true
+  },
+  {
+   "name": "ANIM_S1_ConveyorChevron2.013",
+   "parent": null,
+   "pivot_position": [
+    -731.5,
+    1.4,
+    -0.0
+   ],
+   "has_keyframes": true
+  },
+  {
+   "name": "ANIM_S1_ConveyorChevron2.014",
+   "parent": null,
+   "pivot_position": [
+    -707.5,
+    1.4,
+    -0.0
+   ],
+   "has_keyframes": true
+  },
+  {
+   "name": "ANIM_S1_ConveyorChevron3",
+   "parent": null,
+   "pivot_position": [
+    -1043.5,
+    1.4,
+    -80.0
+   ],
+   "has_keyframes": true
+  },
+  {
+   "name": "ANIM_S1_ConveyorChevron3.001",
+   "parent": null,
+   "pivot_position": [
+    -1019.5,
+    1.4,
+    -80.0
+   ],
+   "has_keyframes": true
+  },
+  {
+   "name": "ANIM_S1_ConveyorChevron3.002",
+   "parent": null,
+   "pivot_position": [
+    -995.5,
+    1.4,
+    -80.0
+   ],
+   "has_keyframes": true
+  },
+  {
+   "name": "ANIM_S1_ConveyorChevron3.003",
+   "parent": null,
+   "pivot_position": [
+    -971.5,
+    1.4,
+    -80.0
+   ],
+   "has_keyframes": true
+  },
+  {
+   "name": "ANIM_S1_ConveyorChevron3.004",
+   "parent": null,
+   "pivot_position": [
+    -947.5,
+    1.4,
+    -80.0
+   ],
+   "has_keyframes": true
+  },
+  {
+   "name": "ANIM_S1_ConveyorChevron3.005",
+   "parent": null,
+   "pivot_position": [
+    -923.5,
+    1.4,
+    -80.0
+   ],
+   "has_keyframes": true
+  },
+  {
+   "name": "ANIM_S1_ConveyorChevron3.006",
+   "parent": null,
+   "pivot_position": [
+    -899.5,
+    1.4,
+    -80.0
+   ],
+   "has_keyframes": true
+  },
+  {
+   "name": "ANIM_S1_ConveyorChevron3.007",
+   "parent": null,
+   "pivot_position": [
+    -875.5,
+    1.4,
+    -80.0
+   ],
+   "has_keyframes": true
+  },
+  {
+   "name": "ANIM_S1_ConveyorChevron3.008",
+   "parent": null,
+   "pivot_position": [
+    -851.5,
+    1.4,
+    -80.0
+   ],
+   "has_keyframes": true
+  },
+  {
+   "name": "ANIM_S1_ConveyorChevron3.009",
+   "parent": null,
+   "pivot_position": [
+    -827.5,
+    1.4,
+    -80.0
+   ],
+   "has_keyframes": true
+  },
+  {
+   "name": "ANIM_S1_ConveyorChevron3.010",
+   "parent": null,
+   "pivot_position": [
+    -803.5,
+    1.4,
+    -80.0
+   ],
+   "has_keyframes": true
+  },
+  {
+   "name": "ANIM_S1_ConveyorChevron3.011",
+   "parent": null,
+   "pivot_position": [
+    -779.5,
+    1.4,
+    -80.0
+   ],
+   "has_keyframes": true
+  },
+  {
+   "name": "ANIM_S1_ConveyorChevron3.012",
+   "parent": null,
+   "pivot_position": [
+    -755.5,
+    1.4,
+    -80.0
+   ],
+   "has_keyframes": true
+  },
+  {
+   "name": "ANIM_S1_ConveyorChevron3.013",
+   "parent": null,
+   "pivot_position": [
+    -731.5,
+    1.4,
+    -80.0
+   ],
+   "has_keyframes": true
+  },
+  {
+   "name": "ANIM_S1_ConveyorChevron3.014",
+   "parent": null,
+   "pivot_position": [
+    -707.5,
+    1.4,
+    -80.0
+   ],
+   "has_keyframes": true
+  },
+  {
+   "name": "ANIM_S1_ScanBeam00",
+   "parent": null,
+   "pivot_position": [
+    -561.4,
+    0.0,
+    80.0
+   ],
+   "has_keyframes": true
+  },
+  {
+   "name": "ANIM_S1_ScanBeam01",
+   "parent": null,
+   "pivot_position": [
+    -561.4,
+    0.0,
+    -0.0
+   ],
+   "has_keyframes": true
+  },
+  {
+   "name": "ANIM_S1_ScanBeam02",
+   "parent": null,
+   "pivot_position": [
+    -561.4,
+    0.0,
+    -80.0
+   ],
+   "has_keyframes": true
+  },
+  {
+   "name": "ANIM_S1_ScanBeam10",
+   "parent": null,
+   "pivot_position": [
+    -671.4,
+    0.0,
+    80.0
+   ],
+   "has_keyframes": true
+  },
+  {
+   "name": "ANIM_S1_ScanBeam11",
+   "parent": null,
+   "pivot_position": [
+    -671.4,
+    0.0,
+    -0.0
+   ],
+   "has_keyframes": true
+  },
+  {
+   "name": "ANIM_S1_ScanBeam12",
+   "parent": null,
+   "pivot_position": [
+    -671.4,
+    0.0,
+    -80.0
+   ],
+   "has_keyframes": true
+  },
+  {
+   "name": "ANIM_S1_SecLamp0",
+   "parent": null,
+   "pivot_position": [
+    -490.0,
+    40.0,
+    135.0
+   ],
+   "has_keyframes": true
+  },
+  {
+   "name": "ANIM_S1_SecLamp1",
+   "parent": null,
+   "pivot_position": [
+    -490.0,
+    40.0,
+    -135.0
+   ],
+   "has_keyframes": true
+  },
+  {
+   "name": "ANIM_S1_SecLamp2",
+   "parent": null,
+   "pivot_position": [
+    -1050.0,
+    40.0,
+    135.0
+   ],
+   "has_keyframes": true
+  },
+  {
+   "name": "ANIM_S1_SecLamp3",
+   "parent": null,
+   "pivot_position": [
+    -1050.0,
+    40.0,
+    -135.0
+   ],
+   "has_keyframes": true
+  },
+  {
+   "name": "ANIM_S1_ChamberShutter1",
+   "parent": null,
+   "pivot_position": [
+    -1078.0,
+    1.0,
+    80.0
+   ],
+   "has_keyframes": true
+  },
+  {
+   "name": "ANIM_S1_ChamberShutter2",
+   "parent": null,
+   "pivot_position": [
+    -1078.0,
+    1.0,
+    -0.0
+   ],
+   "has_keyframes": true
+  },
+  {
+   "name": "ANIM_S1_ChamberShutter3",
+   "parent": null,
+   "pivot_position": [
+    -1078.0,
+    1.0,
+    -80.0
+   ],
+   "has_keyframes": true
+  },
+  {
+   "name": "ANIM_HQ_DoorL",
+   "parent": null,
+   "pivot_position": [
+    432.8,
+    0.0,
+    -94.5
+   ],
+   "has_keyframes": true
+  },
+  {
+   "name": "ANIM_HQ_DoorR",
+   "parent": null,
+   "pivot_position": [
+    427.2,
+    0.0,
+    -94.5
+   ],
+   "has_keyframes": true
+  },
+  {
+   "name": "ANIM_HQ_TrainingArm",
+   "parent": "PIVOT_HQ_TrainingMachine",
+   "pivot_position": [
+    384.0,
+    0.4,
+    -65.0
+   ],
+   "has_keyframes": false
+  },
+  {
+   "name": "ANIM_HQ_TrainingHub",
+   "parent": "PIVOT_HQ_TrainingMachine",
+   "pivot_position": [
+    384.0,
+    0.4,
+    -65.0
+   ],
+   "has_keyframes": false
+  },
+  {
+   "name": "ANIM_Academy_HoloOpponent0",
+   "parent": null,
+   "pivot_position": [
+    -304.34,
+    0.0,
+    332.34
+   ],
+   "has_keyframes": true
+  },
+  {
+   "name": "ANIM_Academy_HoloOpponent1",
+   "parent": null,
+   "pivot_position": [
+    -318.34,
+    0.0,
+    308.091
+   ],
+   "has_keyframes": true
+  },
+  {
+   "name": "ANIM_Academy_HoloOpponent2",
+   "parent": null,
+   "pivot_position": [
+    -346.34,
+    0.0,
+    308.091
+   ],
+   "has_keyframes": true
+  },
+  {
+   "name": "ANIM_Academy_HoloOpponent3",
+   "parent": null,
+   "pivot_position": [
+    -360.34,
+    0.0,
+    332.34
+   ],
+   "has_keyframes": true
+  },
+  {
+   "name": "ANIM_Academy_HoloOpponent4",
+   "parent": null,
+   "pivot_position": [
+    -346.34,
+    0.0,
+    356.589
+   ],
+   "has_keyframes": true
+  },
+  {
+   "name": "ANIM_Academy_HoloOpponent5",
+   "parent": null,
+   "pivot_position": [
+    -318.34,
+    0.0,
+    356.589
+   ],
+   "has_keyframes": true
+  },
+  {
+   "name": "ANIM_Arsenal_PedestalTop0",
+   "parent": null,
+   "pivot_position": [
+    -40.0,
+    3.0,
+    450.0
+   ],
+   "has_keyframes": true
+  },
+  {
+   "name": "ANIM_Arsenal_PedestalTop1",
+   "parent": null,
+   "pivot_position": [
+    -20.0,
+    3.0,
+    450.0
+   ],
+   "has_keyframes": true
+  },
+  {
+   "name": "ANIM_Arsenal_PedestalTop2",
+   "parent": null,
+   "pivot_position": [
+    -0.0,
+    3.0,
+    450.0
+   ],
+   "has_keyframes": true
+  },
+  {
+   "name": "ANIM_Arsenal_PedestalTop3",
+   "parent": null,
+   "pivot_position": [
+    20.0,
+    3.0,
+    450.0
+   ],
+   "has_keyframes": true
+  },
+  {
+   "name": "ANIM_Arsenal_PedestalTop4",
+   "parent": null,
+   "pivot_position": [
+    40.0,
+    3.0,
+    450.0
+   ],
+   "has_keyframes": true
+  },
+  {
+   "name": "ANIM_Evo_Platform",
+   "parent": null,
+   "pivot_position": [
+    332.34,
+    0.0,
+    332.34
+   ],
+   "has_keyframes": true
+  },
+  {
+   "name": "ANIM_Evo_Ring1",
+   "parent": "PIVOT_Evo_Ring1",
+   "pivot_position": [
+    332.34,
+    24.0,
+    332.34
+   ],
+   "has_keyframes": true
+  },
+  {
+   "name": "ANIM_Evo_Ring2",
+   "parent": "PIVOT_Evo_Ring2",
+   "pivot_position": [
+    332.34,
+    24.0,
+    332.34
+   ],
+   "has_keyframes": true
+  },
+  {
+   "name": "ANIM_Evo_Ring3",
+   "parent": "PIVOT_Evo_Ring3",
+   "pivot_position": [
+    332.34,
+    24.0,
+    332.34
+   ],
+   "has_keyframes": true
+  },
+  {
+   "name": "ANIM_Evo_Arm0",
+   "parent": "PIVOT_Evo_Arm0",
+   "pivot_position": [
+    353.553,
+    0.0,
+    311.127
+   ],
+   "has_keyframes": true
+  },
+  {
+   "name": "ANIM_Evo_Arm1",
+   "parent": "PIVOT_Evo_Arm1",
+   "pivot_position": [
+    311.127,
+    0.0,
+    311.127
+   ],
+   "has_keyframes": true
+  },
+  {
+   "name": "ANIM_Evo_Arm2",
+   "parent": "PIVOT_Evo_Arm2",
+   "pivot_position": [
+    311.127,
+    0.0,
+    353.553
+   ],
+   "has_keyframes": true
+  },
+  {
+   "name": "ANIM_Evo_Arm3",
+   "parent": "PIVOT_Evo_Arm3",
+   "pivot_position": [
+    353.553,
+    0.0,
+    353.553
+   ],
+   "has_keyframes": true
+  },
+  {
+   "name": "ANIM_Command_MultiverseMap",
+   "parent": null,
+   "pivot_position": [
+    332.34,
+    40.0,
+    -292.34
+   ],
+   "has_keyframes": true
+  },
+  {
+   "name": "ANIM_Gate_Generator0-1",
+   "parent": null,
+   "pivot_position": [
+    -96.995,
+    156.0,
+    -596.0
+   ],
+   "has_keyframes": false
+  },
+  {
+   "name": "ANIM_Gate_Generator01",
+   "parent": null,
+   "pivot_position": [
+    96.995,
+    156.0,
+    -596.0
+   ],
+   "has_keyframes": false
+  },
+  {
+   "name": "ANIM_Gate_Generator1-1",
+   "parent": null,
+   "pivot_position": [
+    0.0,
+    212.0,
+    -596.0
+   ],
+   "has_keyframes": false
+  },
+  {
+   "name": "ANIM_Gate_Generator11",
+   "parent": null,
+   "pivot_position": [
+    0.0,
+    212.0,
+    -596.0
+   ],
+   "has_keyframes": false
+  },
+  {
+   "name": "ANIM_Gate_Generator2-1",
+   "parent": null,
+   "pivot_position": [
+    96.995,
+    156.0,
+    -596.0
+   ],
+   "has_keyframes": false
+  },
+  {
+   "name": "ANIM_Gate_Generator21",
+   "parent": null,
+   "pivot_position": [
+    -96.995,
+    156.0,
+    -596.0
+   ],
+   "has_keyframes": false
+  },
+  {
+   "name": "ANIM_Gate_RingA",
+   "parent": "PIVOT_Gate_RingA",
+   "pivot_position": [
+    0.0,
+    100.0,
+    -600.0
+   ],
+   "has_keyframes": false
+  },
+  {
+   "name": "ANIM_Gate_RingA_Node",
+   "parent": "ANIM_Gate_RingA",
+   "pivot_position": [
+    0.0,
+    100.0,
+    -600.0
+   ],
+   "has_keyframes": false
+  },
+  {
+   "name": "ANIM_Gate_RingA_Node.001",
+   "parent": "ANIM_Gate_RingA",
+   "pivot_position": [
+    0.0,
+    100.0,
+    -600.0
+   ],
+   "has_keyframes": false
+  },
+  {
+   "name": "ANIM_Gate_RingA_Node.002",
+   "parent": "ANIM_Gate_RingA",
+   "pivot_position": [
+    0.0,
+    100.0,
+    -600.0
+   ],
+   "has_keyframes": false
+  },
+  {
+   "name": "ANIM_Gate_RingA_Node.003",
+   "parent": "ANIM_Gate_RingA",
+   "pivot_position": [
+    0.0,
+    100.0,
+    -600.0
+   ],
+   "has_keyframes": false
+  },
+  {
+   "name": "ANIM_Gate_RingA_Node.004",
+   "parent": "ANIM_Gate_RingA",
+   "pivot_position": [
+    0.0,
+    100.0,
+    -600.0
+   ],
+   "has_keyframes": false
+  },
+  {
+   "name": "ANIM_Gate_RingA_Node.005",
+   "parent": "ANIM_Gate_RingA",
+   "pivot_position": [
+    0.0,
+    100.0,
+    -600.0
+   ],
+   "has_keyframes": false
+  },
+  {
+   "name": "ANIM_Gate_RingA_Node.006",
+   "parent": "ANIM_Gate_RingA",
+   "pivot_position": [
+    0.0,
+    100.0,
+    -600.0
+   ],
+   "has_keyframes": false
+  },
+  {
+   "name": "ANIM_Gate_RingA_Node.007",
+   "parent": "ANIM_Gate_RingA",
+   "pivot_position": [
+    0.0,
+    100.0,
+    -600.0
+   ],
+   "has_keyframes": false
+  },
+  {
+   "name": "ANIM_Gate_RingA_Node.008",
+   "parent": "ANIM_Gate_RingA",
+   "pivot_position": [
+    0.0,
+    100.0,
+    -600.0
+   ],
+   "has_keyframes": false
+  },
+  {
+   "name": "ANIM_Gate_RingA_Node.009",
+   "parent": "ANIM_Gate_RingA",
+   "pivot_position": [
+    0.0,
+    100.0,
+    -600.0
+   ],
+   "has_keyframes": false
+  },
+  {
+   "name": "ANIM_Gate_RingA_Node.010",
+   "parent": "ANIM_Gate_RingA",
+   "pivot_position": [
+    0.0,
+    100.0,
+    -600.0
+   ],
+   "has_keyframes": false
+  },
+  {
+   "name": "ANIM_Gate_RingA_Node.011",
+   "parent": "ANIM_Gate_RingA",
+   "pivot_position": [
+    0.0,
+    100.0,
+    -600.0
+   ],
+   "has_keyframes": false
+  },
+  {
+   "name": "ANIM_Gate_RingB",
+   "parent": "PIVOT_Gate_RingB",
+   "pivot_position": [
+    0.0,
+    100.0,
+    -600.0
+   ],
+   "has_keyframes": false
+  },
+  {
+   "name": "ANIM_Gate_RingB_Node",
+   "parent": "ANIM_Gate_RingB",
+   "pivot_position": [
+    0.0,
+    100.0,
+    -600.0
+   ],
+   "has_keyframes": false
+  },
+  {
+   "name": "ANIM_Gate_RingB_Node.001",
+   "parent": "ANIM_Gate_RingB",
+   "pivot_position": [
+    0.0,
+    100.0,
+    -600.0
+   ],
+   "has_keyframes": false
+  },
+  {
+   "name": "ANIM_Gate_RingB_Node.002",
+   "parent": "ANIM_Gate_RingB",
+   "pivot_position": [
+    0.0,
+    100.0,
+    -600.0
+   ],
+   "has_keyframes": false
+  },
+  {
+   "name": "ANIM_Gate_RingB_Node.003",
+   "parent": "ANIM_Gate_RingB",
+   "pivot_position": [
+    0.0,
+    100.0,
+    -600.0
+   ],
+   "has_keyframes": false
+  },
+  {
+   "name": "ANIM_Gate_RingB_Node.004",
+   "parent": "ANIM_Gate_RingB",
+   "pivot_position": [
+    0.0,
+    100.0,
+    -600.0
+   ],
+   "has_keyframes": false
+  },
+  {
+   "name": "ANIM_Gate_RingB_Node.005",
+   "parent": "ANIM_Gate_RingB",
+   "pivot_position": [
+    0.0,
+    100.0,
+    -600.0
+   ],
+   "has_keyframes": false
+  },
+  {
+   "name": "ANIM_Gate_RingB_Node.006",
+   "parent": "ANIM_Gate_RingB",
+   "pivot_position": [
+    0.0,
+    100.0,
+    -600.0
+   ],
+   "has_keyframes": false
+  },
+  {
+   "name": "ANIM_Gate_RingB_Node.007",
+   "parent": "ANIM_Gate_RingB",
+   "pivot_position": [
+    0.0,
+    100.0,
+    -600.0
+   ],
+   "has_keyframes": false
+  },
+  {
+   "name": "ANIM_Gate_RingB_Node.008",
+   "parent": "ANIM_Gate_RingB",
+   "pivot_position": [
+    0.0,
+    100.0,
+    -600.0
+   ],
+   "has_keyframes": false
+  },
+  {
+   "name": "ANIM_Gate_RingB_Node.009",
+   "parent": "ANIM_Gate_RingB",
+   "pivot_position": [
+    0.0,
+    100.0,
+    -600.0
+   ],
+   "has_keyframes": false
+  },
+  {
+   "name": "ANIM_Gate_RingB_Node.010",
+   "parent": "ANIM_Gate_RingB",
+   "pivot_position": [
+    0.0,
+    100.0,
+    -600.0
+   ],
+   "has_keyframes": false
+  },
+  {
+   "name": "ANIM_Gate_RingB_Node.011",
+   "parent": "ANIM_Gate_RingB",
+   "pivot_position": [
+    0.0,
+    100.0,
+    -600.0
+   ],
+   "has_keyframes": false
+  },
+  {
+   "name": "ANIM_Gate_RingB_Node.012",
+   "parent": "ANIM_Gate_RingB",
+   "pivot_position": [
+    0.0,
+    100.0,
+    -600.0
+   ],
+   "has_keyframes": false
+  },
+  {
+   "name": "ANIM_Gate_RingB_Node.013",
+   "parent": "ANIM_Gate_RingB",
+   "pivot_position": [
+    0.0,
+    100.0,
+    -600.0
+   ],
+   "has_keyframes": false
+  },
+  {
+   "name": "ANIM_Gate_RingB_Node.014",
+   "parent": "ANIM_Gate_RingB",
+   "pivot_position": [
+    0.0,
+    100.0,
+    -600.0
+   ],
+   "has_keyframes": false
+  },
+  {
+   "name": "ANIM_Gate_RingB_Node.015",
+   "parent": "ANIM_Gate_RingB",
+   "pivot_position": [
+    0.0,
+    100.0,
+    -600.0
+   ],
+   "has_keyframes": false
+  },
+  {
+   "name": "ANIM_Gate_RingB_Node.016",
+   "parent": "ANIM_Gate_RingB",
+   "pivot_position": [
+    0.0,
+    100.0,
+    -600.0
+   ],
+   "has_keyframes": false
+  },
+  {
+   "name": "ANIM_Gate_RingB_Node.017",
+   "parent": "ANIM_Gate_RingB",
+   "pivot_position": [
+    0.0,
+    100.0,
+    -600.0
+   ],
+   "has_keyframes": false
+  },
+  {
+   "name": "ANIM_Gate_RingB_Node.018",
+   "parent": "ANIM_Gate_RingB",
+   "pivot_position": [
+    0.0,
+    100.0,
+    -600.0
+   ],
+   "has_keyframes": false
+  },
+  {
+   "name": "ANIM_Gate_RingB_Node.019",
+   "parent": "ANIM_Gate_RingB",
+   "pivot_position": [
+    0.0,
+    100.0,
+    -600.0
+   ],
+   "has_keyframes": false
+  },
+  {
+   "name": "ANIM_Gate_RingB_Node.020",
+   "parent": "ANIM_Gate_RingB",
+   "pivot_position": [
+    0.0,
+    100.0,
+    -600.0
+   ],
+   "has_keyframes": false
+  },
+  {
+   "name": "ANIM_Gate_RingB_Node.021",
+   "parent": "ANIM_Gate_RingB",
+   "pivot_position": [
+    0.0,
+    100.0,
+    -600.0
+   ],
+   "has_keyframes": false
+  },
+  {
+   "name": "ANIM_Gate_RingB_Node.022",
+   "parent": "ANIM_Gate_RingB",
+   "pivot_position": [
+    0.0,
+    100.0,
+    -600.0
+   ],
+   "has_keyframes": false
+  },
+  {
+   "name": "ANIM_Gate_RingB_Node.023",
+   "parent": "ANIM_Gate_RingB",
+   "pivot_position": [
+    0.0,
+    100.0,
+    -600.0
+   ],
+   "has_keyframes": false
+  },
+  {
+   "name": "ANIM_Gate_RingC",
+   "parent": "PIVOT_Gate_RingC",
+   "pivot_position": [
+    0.0,
+    100.0,
+    -600.0
+   ],
+   "has_keyframes": false
+  },
+  {
+   "name": "ANIM_Gate_RingC_Node",
+   "parent": "ANIM_Gate_RingC",
+   "pivot_position": [
+    0.0,
+    100.0,
+    -600.0
+   ],
+   "has_keyframes": false
+  },
+  {
+   "name": "ANIM_Gate_RingC_Node.001",
+   "parent": "ANIM_Gate_RingC",
+   "pivot_position": [
+    0.0,
+    100.0,
+    -600.0
+   ],
+   "has_keyframes": false
+  },
+  {
+   "name": "ANIM_Gate_RingC_Node.002",
+   "parent": "ANIM_Gate_RingC",
+   "pivot_position": [
+    0.0,
+    100.0,
+    -600.0
+   ],
+   "has_keyframes": false
+  },
+  {
+   "name": "ANIM_Gate_RingC_Node.003",
+   "parent": "ANIM_Gate_RingC",
+   "pivot_position": [
+    0.0,
+    100.0,
+    -600.0
+   ],
+   "has_keyframes": false
+  },
+  {
+   "name": "ANIM_Gate_RingC_Node.004",
+   "parent": "ANIM_Gate_RingC",
+   "pivot_position": [
+    0.0,
+    100.0,
+    -600.0
+   ],
+   "has_keyframes": false
+  },
+  {
+   "name": "ANIM_Gate_RingC_Node.005",
+   "parent": "ANIM_Gate_RingC",
+   "pivot_position": [
+    0.0,
+    100.0,
+    -600.0
+   ],
+   "has_keyframes": false
+  },
+  {
+   "name": "ANIM_Gate_RingC_Node.006",
+   "parent": "ANIM_Gate_RingC",
+   "pivot_position": [
+    0.0,
+    100.0,
+    -600.0
+   ],
+   "has_keyframes": false
+  },
+  {
+   "name": "ANIM_Gate_RingC_Node.007",
+   "parent": "ANIM_Gate_RingC",
+   "pivot_position": [
+    0.0,
+    100.0,
+    -600.0
+   ],
+   "has_keyframes": false
+  },
+  {
+   "name": "ANIM_Gate_Portal",
+   "parent": null,
+   "pivot_position": [
+    0.0,
+    100.0,
+    -600.0
+   ],
+   "has_keyframes": true
+  },
+  {
+   "name": "ANIM_Gate_SwirlArm0",
+   "parent": "PIVOT_Gate_Swirl",
+   "pivot_position": [
+    0.0,
+    100.0,
+    -599.2
+   ],
+   "has_keyframes": false
+  },
+  {
+   "name": "ANIM_Gate_SwirlArm1",
+   "parent": "PIVOT_Gate_Swirl",
+   "pivot_position": [
+    0.0,
+    100.0,
+    -599.2
+   ],
+   "has_keyframes": false
+  },
+  {
+   "name": "ANIM_Gate_SwirlArm2",
+   "parent": "PIVOT_Gate_Swirl",
+   "pivot_position": [
+    0.0,
+    100.0,
+    -599.2
+   ],
+   "has_keyframes": false
+  },
+  {
+   "name": "ANIM_Gate_Clamp-1",
+   "parent": null,
+   "pivot_position": [
+    -98.0,
+    100.0,
+    -600.0
+   ],
+   "has_keyframes": true
+  },
+  {
+   "name": "ANIM_Gate_Clamp1",
+   "parent": null,
+   "pivot_position": [
+    98.0,
+    100.0,
+    -600.0
+   ],
+   "has_keyframes": true
+  },
+  {
+   "name": "ANIM_Gate_Beacon-1",
+   "parent": null,
+   "pivot_position": [
+    -118.0,
+    189.0,
+    -600.0
+   ],
+   "has_keyframes": false
+  },
+  {
+   "name": "ANIM_Gate_Beacon1",
+   "parent": null,
+   "pivot_position": [
+    118.0,
+    189.0,
+    -600.0
+   ],
+   "has_keyframes": false
+  },
+  {
+   "name": "ANIM_SkyVehicle_L1_1",
+   "parent": "PIVOT_SkyLane1",
+   "pivot_position": [
+    0.0,
+    140.0,
+    -0.0
+   ],
+   "has_keyframes": false
+  },
+  {
+   "name": "ANIM_SkyVehicle_L1_2",
+   "parent": "PIVOT_SkyLane1",
+   "pivot_position": [
+    0.0,
+    140.0,
+    -0.0
+   ],
+   "has_keyframes": false
+  },
+  {
+   "name": "ANIM_SkyVehicle_L1_3",
+   "parent": "PIVOT_SkyLane1",
+   "pivot_position": [
+    0.0,
+    140.0,
+    -0.0
+   ],
+   "has_keyframes": false
+  },
+  {
+   "name": "ANIM_SkyVehicle_L1_4",
+   "parent": "PIVOT_SkyLane1",
+   "pivot_position": [
+    0.0,
+    140.0,
+    -0.0
+   ],
+   "has_keyframes": false
+  },
+  {
+   "name": "ANIM_SkyVehicle_L1_5",
+   "parent": "PIVOT_SkyLane1",
+   "pivot_position": [
+    0.0,
+    140.0,
+    -0.0
+   ],
+   "has_keyframes": false
+  },
+  {
+   "name": "ANIM_SkyVehicle_L1_6",
+   "parent": "PIVOT_SkyLane1",
+   "pivot_position": [
+    0.0,
+    140.0,
+    -0.0
+   ],
+   "has_keyframes": false
+  },
+  {
+   "name": "ANIM_SkyVehicle_L2_1",
+   "parent": "PIVOT_SkyLane2",
+   "pivot_position": [
+    0.0,
+    220.0,
+    -0.0
+   ],
+   "has_keyframes": false
+  },
+  {
+   "name": "ANIM_SkyVehicle_L2_2",
+   "parent": "PIVOT_SkyLane2",
+   "pivot_position": [
+    0.0,
+    220.0,
+    -0.0
+   ],
+   "has_keyframes": false
+  },
+  {
+   "name": "ANIM_SkyVehicle_L2_3",
+   "parent": "PIVOT_SkyLane2",
+   "pivot_position": [
+    0.0,
+    220.0,
+    -0.0
+   ],
+   "has_keyframes": false
+  },
+  {
+   "name": "ANIM_SkyVehicle_L2_4",
+   "parent": "PIVOT_SkyLane2",
+   "pivot_position": [
+    0.0,
+    220.0,
+    -0.0
+   ],
+   "has_keyframes": false
+  },
+  {
+   "name": "ANIM_SkyVehicle_L2_5",
+   "parent": "PIVOT_SkyLane2",
+   "pivot_position": [
+    0.0,
+    220.0,
+    -0.0
+   ],
+   "has_keyframes": false
+  },
+  {
+   "name": "ANIM_SkyVehicle_L2_6",
+   "parent": "PIVOT_SkyLane2",
+   "pivot_position": [
+    0.0,
+    220.0,
+    -0.0
+   ],
+   "has_keyframes": false
+  },
+  {
+   "name": "ANIM_SkyVehicle_L2_7",
+   "parent": "PIVOT_SkyLane2",
+   "pivot_position": [
+    0.0,
+    220.0,
+    -0.0
+   ],
+   "has_keyframes": false
+  },
+  {
+   "name": "ANIM_SkyVehicle_L2_8",
+   "parent": "PIVOT_SkyLane2",
+   "pivot_position": [
+    0.0,
+    220.0,
+    -0.0
+   ],
+   "has_keyframes": false
+  },
+  {
+   "name": "ANIM_SkyVehicle_L3_1",
+   "parent": "PIVOT_SkyLane3",
+   "pivot_position": [
+    0.0,
+    90.0,
+    -0.0
+   ],
+   "has_keyframes": false
+  },
+  {
+   "name": "ANIM_SkyVehicle_L3_2",
+   "parent": "PIVOT_SkyLane3",
+   "pivot_position": [
+    0.0,
+    90.0,
+    -0.0
+   ],
+   "has_keyframes": false
+  },
+  {
+   "name": "ANIM_SkyVehicle_L3_3",
+   "parent": "PIVOT_SkyLane3",
+   "pivot_position": [
+    0.0,
+    90.0,
+    -0.0
+   ],
+   "has_keyframes": false
+  },
+  {
+   "name": "ANIM_SkyVehicle_L3_4",
+   "parent": "PIVOT_SkyLane3",
+   "pivot_position": [
+    0.0,
+    90.0,
+    -0.0
+   ],
+   "has_keyframes": false
+  },
+  {
+   "name": "ANIM_SkyVehicle_L3_5",
+   "parent": "PIVOT_SkyLane3",
+   "pivot_position": [
+    0.0,
+    90.0,
+    -0.0
+   ],
+   "has_keyframes": false
+  },
+  {
+   "name": "PIVOT_Evo_Arm0",
+   "pivot_position": [
+    353.553,
+    0.0,
+    311.127
+   ],
+   "rotation_deg_blender": [
+    0.0,
+    -0.0,
+    -135.0
+   ],
+   "children": [
+    "ANIM_Evo_Arm0"
+   ]
+  },
+  {
+   "name": "PIVOT_Evo_Arm1",
+   "pivot_position": [
+    311.127,
+    0.0,
+    311.127
+   ],
+   "rotation_deg_blender": [
+    0.0,
+    -0.0,
+    -45.0
+   ],
+   "children": [
+    "ANIM_Evo_Arm1"
+   ]
+  },
+  {
+   "name": "PIVOT_Evo_Arm2",
+   "pivot_position": [
+    311.127,
+    0.0,
+    353.553
+   ],
+   "rotation_deg_blender": [
+    0.0,
+    -0.0,
+    45.0
+   ],
+   "children": [
+    "ANIM_Evo_Arm2"
+   ]
+  },
+  {
+   "name": "PIVOT_Evo_Arm3",
+   "pivot_position": [
+    353.553,
+    0.0,
+    353.553
+   ],
+   "rotation_deg_blender": [
+    0.0,
+    -0.0,
+    135.0
+   ],
+   "children": [
+    "ANIM_Evo_Arm3"
+   ]
+  },
+  {
+   "name": "PIVOT_Evo_Ring1",
+   "pivot_position": [
+    332.34,
+    24.0,
+    332.34
+   ],
+   "rotation_deg_blender": [
+    15.0,
+    -0.0,
+    0.0
+   ],
+   "children": [
+    "ANIM_Evo_Ring1"
+   ]
+  },
+  {
+   "name": "PIVOT_Evo_Ring2",
+   "pivot_position": [
+    332.34,
+    24.0,
+    332.34
+   ],
+   "rotation_deg_blender": [
+    -20.0,
+    -0.0,
+    0.0
+   ],
+   "children": [
+    "ANIM_Evo_Ring2"
+   ]
+  },
+  {
+   "name": "PIVOT_Evo_Ring3",
+   "pivot_position": [
+    332.34,
+    24.0,
+    332.34
+   ],
+   "rotation_deg_blender": [
+    0.0,
+    -0.0,
+    0.0
+   ],
+   "children": [
+    "ANIM_Evo_Ring3"
+   ]
+  },
+  {
+   "name": "PIVOT_Gate_RingA",
+   "pivot_position": [
+    0.0,
+    100.0,
+    -600.0
+   ],
+   "rotation_deg_blender": [
+    90.0,
+    -0.0,
+    0.0
+   ],
+   "children": [
+    "ANIM_Gate_RingA"
+   ]
+  },
+  {
+   "name": "PIVOT_Gate_RingB",
+   "pivot_position": [
+    0.0,
+    100.0,
+    -600.0
+   ],
+   "rotation_deg_blender": [
+    90.0,
+    -0.0,
+    0.0
+   ],
+   "children": [
+    "ANIM_Gate_RingB"
+   ]
+  },
+  {
+   "name": "PIVOT_Gate_RingC",
+   "pivot_position": [
+    0.0,
+    100.0,
+    -600.0
+   ],
+   "rotation_deg_blender": [
+    90.0,
+    -0.0,
+    0.0
+   ],
+   "children": [
+    "ANIM_Gate_RingC"
+   ]
+  },
+  {
+   "name": "PIVOT_Gate_Swirl",
+   "pivot_position": [
+    0.0,
+    100.0,
+    -599.2
+   ],
+   "rotation_deg_blender": [
+    90.0,
+    -0.0,
+    0.0
+   ],
+   "children": [
+    "ANIM_Gate_SwirlArm0",
+    "ANIM_Gate_SwirlArm1",
+    "ANIM_Gate_SwirlArm2"
+   ]
+  },
+  {
+   "name": "PIVOT_HQ_TrainingMachine",
+   "pivot_position": [
+    384.0,
+    0.4,
+    -65.0
+   ],
+   "rotation_deg_blender": [
+    0.0,
+    -0.0,
+    -180.0
+   ],
+   "children": [
+    "ANIM_HQ_TrainingArm",
+    "ANIM_HQ_TrainingHub"
+   ]
+  },
+  {
+   "name": "PIVOT_Plaza_Maint1_Arm",
+   "pivot_position": [
+    61.08,
+    2.0,
+    -22.231
+   ],
+   "rotation_deg_blender": [
+    0.0,
+    -0.0,
+    20.0
+   ],
+   "children": [
+    "ANIM_Plaza_Maint1_ArmUpper"
+   ]
+  },
+  {
+   "name": "PIVOT_Plaza_Maint2_Arm",
+   "pivot_position": [
+    -61.08,
+    2.0,
+    -22.231
+   ],
+   "rotation_deg_blender": [
+    0.0,
+    -0.0,
+    160.0
+   ],
+   "children": [
+    "ANIM_Plaza_Maint2_ArmUpper"
+   ]
+  },
+  {
+   "name": "PIVOT_Plaza_Maint3_Arm",
+   "pivot_position": [
+    -61.08,
+    2.0,
+    22.231
+   ],
+   "rotation_deg_blender": [
+    0.0,
+    -0.0,
+    -160.0
+   ],
+   "children": [
+    "ANIM_Plaza_Maint3_ArmUpper"
+   ]
+  },
+  {
+   "name": "PIVOT_Plaza_Maint4_Arm",
+   "pivot_position": [
+    61.08,
+    2.0,
+    22.231
+   ],
+   "rotation_deg_blender": [
+    0.0,
+    -0.0,
+    -20.0
+   ],
+   "children": [
+    "ANIM_Plaza_Maint4_ArmUpper"
+   ]
+  },
+  {
+   "name": "PIVOT_Reactor_Ring1",
+   "pivot_position": [
+    0.0,
+    40.0,
+    -0.0
+   ],
+   "rotation_deg_blender": [
+    18.0,
+    -0.0,
+    0.0
+   ],
+   "children": [
+    "ANIM_Reactor_Ring1"
+   ]
+  },
+  {
+   "name": "PIVOT_Reactor_Ring2",
+   "pivot_position": [
+    0.0,
+    46.0,
+    -0.0
+   ],
+   "rotation_deg_blender": [
+    -24.0,
+    -0.0,
+    0.0
+   ],
+   "children": [
+    "ANIM_Reactor_Ring2"
+   ]
+  },
+  {
+   "name": "PIVOT_Reactor_Ring3",
+   "pivot_position": [
+    0.0,
+    52.0,
+    -0.0
+   ],
+   "rotation_deg_blender": [
+    8.0,
+    -0.0,
+    0.0
+   ],
+   "children": [
+    "ANIM_Reactor_Ring3"
+   ]
+  },
+  {
+   "name": "PIVOT_SkyLane1",
+   "pivot_position": [
+    0.0,
+    140.0,
+    -0.0
+   ],
+   "rotation_deg_blender": [
+    0.0,
+    -0.0,
+    0.0
+   ],
+   "children": [
+    "ANIM_SkyVehicle_L1_1",
+    "ANIM_SkyVehicle_L1_2",
+    "ANIM_SkyVehicle_L1_3",
+    "ANIM_SkyVehicle_L1_4",
+    "ANIM_SkyVehicle_L1_5",
+    "ANIM_SkyVehicle_L1_6"
+   ]
+  },
+  {
+   "name": "PIVOT_SkyLane2",
+   "pivot_position": [
+    0.0,
+    220.0,
+    -0.0
+   ],
+   "rotation_deg_blender": [
+    0.0,
+    -0.0,
+    0.0
+   ],
+   "children": [
+    "ANIM_SkyVehicle_L2_1",
+    "ANIM_SkyVehicle_L2_2",
+    "ANIM_SkyVehicle_L2_3",
+    "ANIM_SkyVehicle_L2_4",
+    "ANIM_SkyVehicle_L2_5",
+    "ANIM_SkyVehicle_L2_6",
+    "ANIM_SkyVehicle_L2_7",
+    "ANIM_SkyVehicle_L2_8"
+   ]
+  },
+  {
+   "name": "PIVOT_SkyLane3",
+   "pivot_position": [
+    0.0,
+    90.0,
+    -0.0
+   ],
+   "rotation_deg_blender": [
+    0.0,
+    -0.0,
+    0.0
+   ],
+   "children": [
+    "ANIM_SkyVehicle_L3_1",
+    "ANIM_SkyVehicle_L3_2",
+    "ANIM_SkyVehicle_L3_3",
+    "ANIM_SkyVehicle_L3_4",
+    "ANIM_SkyVehicle_L3_5"
+   ]
+  }
+ ]
+}

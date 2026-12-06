@@ -1,0 +1,242 @@
+{
+ "world": "ForgottenNetwork",
+ "pivots": [
+  {
+   "name": "ANIM_FN_RF_Door0",
+   "parent": null,
+   "pivot_position": [
+    480.0,
+    1.0,
+    -255.0
+   ],
+   "has_keyframes": true
+  },
+  {
+   "name": "ANIM_FN_RF_Door1",
+   "parent": null,
+   "pivot_position": [
+    435.0,
+    1.0,
+    -320.0
+   ],
+   "has_keyframes": true
+  },
+  {
+   "name": "ANIM_FN_RF_Door2",
+   "parent": null,
+   "pivot_position": [
+    525.0,
+    1.0,
+    -320.0
+   ],
+   "has_keyframes": true
+  },
+  {
+   "name": "ANIM_FN_RF_Door3",
+   "parent": null,
+   "pivot_position": [
+    480.0,
+    1.0,
+    -375.0
+   ],
+   "has_keyframes": true
+  },
+  {
+   "name": "ANIM_FN_RF_Door4",
+   "parent": null,
+   "pivot_position": [
+    440.0,
+    1.0,
+    -490.0
+   ],
+   "has_keyframes": true
+  },
+  {
+   "name": "ANIM_FN_RF_Door5",
+   "parent": null,
+   "pivot_position": [
+    480.0,
+    1.0,
+    -520.0
+   ],
+   "has_keyframes": true
+  },
+  {
+   "name": "ANIM_FN_RF_Platform0",
+   "parent": null,
+   "pivot_position": [
+    514.0,
+    2.0,
+    -420.0
+   ],
+   "has_keyframes": true
+  },
+  {
+   "name": "ANIM_FN_RF_Platform1",
+   "parent": null,
+   "pivot_position": [
+    463.0,
+    2.0,
+    -449.445
+   ],
+   "has_keyframes": true
+  },
+  {
+   "name": "ANIM_FN_RF_Platform2",
+   "parent": null,
+   "pivot_position": [
+    463.0,
+    2.0,
+    -390.555
+   ],
+   "has_keyframes": true
+  },
+  {
+   "name": "ANIM_FN_Arena_ReactorCore",
+   "parent": null,
+   "pivot_position": [
+    0.0,
+    16.0,
+    -900.0
+   ],
+   "has_keyframes": false
+  },
+  {
+   "name": "ANIM_FN_Arena_DoorL",
+   "parent": null,
+   "pivot_position": [
+    -20.0,
+    0.0,
+    -1036.0
+   ],
+   "has_keyframes": true
+  },
+  {
+   "name": "ANIM_FN_Arena_DoorStripe-1",
+   "parent": "ANIM_FN_Arena_DoorL",
+   "pivot_position": [
+    -20.0,
+    0.0,
+    -1036.0
+   ],
+   "has_keyframes": false
+  },
+  {
+   "name": "ANIM_FN_Arena_DoorR",
+   "parent": null,
+   "pivot_position": [
+    20.0,
+    0.0,
+    -1036.0
+   ],
+   "has_keyframes": true
+  },
+  {
+   "name": "ANIM_FN_Arena_DoorStripe1",
+   "parent": "ANIM_FN_Arena_DoorR",
+   "pivot_position": [
+    20.0,
+    0.0,
+    -1036.0
+   ],
+   "has_keyframes": false
+  },
+  {
+   "name": "ANIM_FN_Arena_FloorSegment0",
+   "parent": null,
+   "pivot_position": [
+    0.0,
+    0.4,
+    -900.0
+   ],
+   "has_keyframes": true
+  },
+  {
+   "name": "ANIM_FN_Arena_FloorSegment1",
+   "parent": null,
+   "pivot_position": [
+    0.0,
+    0.4,
+    -900.0
+   ],
+   "has_keyframes": true
+  },
+  {
+   "name": "ANIM_FN_Arena_FloorSegment2",
+   "parent": null,
+   "pivot_position": [
+    0.0,
+    0.4,
+    -900.0
+   ],
+   "has_keyframes": true
+  },
+  {
+   "name": "ANIM_FN_Arena_FloorSegment3",
+   "parent": null,
+   "pivot_position": [
+    0.0,
+    0.4,
+    -900.0
+   ],
+   "has_keyframes": true
+  },
+  {
+   "name": "ANIM_FN_Arena_FloorSegment4",
+   "parent": null,
+   "pivot_position": [
+    0.0,
+    0.4,
+    -900.0
+   ],
+   "has_keyframes": true
+  },
+  {
+   "name": "ANIM_FN_Arena_FloorSegment5",
+   "parent": null,
+   "pivot_position": [
+    0.0,
+    0.4,
+    -900.0
+   ],
+   "has_keyframes": true
+  },
+  {
+   "name": "ANIM_FN_Arena_ReactorRing0",
+   "parent": "PIVOT_FN_Arena_ReactorRings",
+   "pivot_position": [
+    0.0,
+    50.0,
+    -900.0
+   ],
+   "has_keyframes": false
+  },
+  {
+   "name": "ANIM_FN_Arena_ReactorRing1",
+   "parent": "PIVOT_FN_Arena_ReactorRings",
+   "pivot_position": [
+    0.0,
+    50.0,
+    -900.0
+   ],
+   "has_keyframes": false
+  },
+  {
+   "name": "PIVOT_FN_Arena_ReactorRings",
+   "pivot_position": [
+    0.0,
+    50.0,
+    -900.0
+   ],
+   "rotation_deg_blender": [
+    0.0,
+    -0.0,
+    0.0
+   ],
+   "children": [
+    "ANIM_FN_Arena_ReactorRing0",
+    "ANIM_FN_Arena_ReactorRing1"
+   ]
+  }
+ ]
+}

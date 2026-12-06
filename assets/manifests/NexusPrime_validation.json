@@ -1,0 +1,77 @@
+{
+ "world": "NexusPrime",
+ "passed": true,
+ "errors": [],
+ "warnings": [
+  "size: SM_CloudSea max dimension 9000 > 2048 (declared backdrop, not exported)",
+  "ngons: 420 meshes contain n-gons (triangulated on FBX export; harmless)"
+ ],
+ "stats": {
+  "objects": 1319,
+  "meshes": 1102,
+  "unique_mesh_data": 658,
+  "tris_total": 472430,
+  "tris_unique": 249598,
+  "markers": {
+   "AIROUTE": 24,
+   "AISPAWN": 3,
+   "ATTACH": 14,
+   "BOUNDARY": 6,
+   "CAM": 14,
+   "CAPTURE": 9,
+   "DISPLAY": 29,
+   "DOOR": 8,
+   "EVENT": 7,
+   "FASTTRAVEL": 9,
+   "HQPLOT": 8,
+   "HQSLOT": 3,
+   "OBJECTIVE": 14,
+   "OBS": 15,
+   "SPAWN": 8,
+   "SQUAD": 9,
+   "WEAPON": 5
+  },
+  "largest_meshes": [
+   {
+    "name": "SM_Arsenal_Title",
+    "tris": 8532
+   },
+   {
+    "name": "SM_Bridge_Gate",
+    "tris": 8244
+   },
+   {
+    "name": "SM_S1_SuspendedBridge1",
+    "tris": 7380
+   },
+   {
+    "name": "SM_S1_SuspendedBridge0",
+    "tris": 7380
+   },
+   {
+    "name": "SM_Bridge_Evolution",
+    "tris": 6084
+   },
+   {
+    "name": "SM_Bridge_Command",
+    "tris": 6084
+   },
+   {
+    "name": "SM_Bridge_Archive",
+    "tris": 5868
+   },
+   {
+    "name": "SM_Bridge_Academy",
+    "tris": 5868
+   },
+   {
+    "name": "SM_Title_Subtitle",
+    "tris": 5712
+   },
+   {
+    "name": "SM_Bridge_HQDistrict",
+    "tris": 5436
+   }
+  ]
+ }
+}

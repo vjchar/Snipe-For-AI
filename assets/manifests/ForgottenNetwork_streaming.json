@@ -1,0 +1,101 @@
+{
+ "world": "ForgottenNetwork",
+ "workspace": {
+  "StreamingEnabled": true,
+  "StreamingMinRadius": 256,
+  "StreamingTargetRadius": 1024,
+  "StreamOutBehavior": "Opportunistic"
+ },
+ "zones": [
+  {
+   "zone": "00_Terrain",
+   "center": [
+    16.431,
+    146.633,
+    -141.609
+   ],
+   "size": [
+    3559.1,
+    470.0,
+    3321.5
+   ],
+   "model_streaming_mode": "Persistent",
+   "tris": 107076
+  },
+  {
+   "zone": "01_ArrivalZone",
+   "center": [
+    0.0,
+    43.298,
+    -0.0
+   ],
+   "size": [
+    147.9,
+    121.4,
+    188.0
+   ],
+   "model_streaming_mode": "Persistent",
+   "tris": 6160
+  },
+  {
+   "zone": "02_IndustrialDistrict",
+   "center": [
+    -21.013,
+    14.14,
+    -335.154
+   ],
+   "size": [
+    374.2,
+    31.3,
+    355.5
+   ],
+   "model_streaming_mode": "Default",
+   "tris": 88172
+  },
+  {
+   "zone": "03_ReactorFacility",
+   "center": [
+    477.5,
+    16.0,
+    -382.5
+   ],
+   "size": [
+    196.4,
+    32.0,
+    356.4
+   ],
+   "model_streaming_mode": "Default",
+   "tris": 36312
+  },
+  {
+   "zone": "04_RogueTitanArena",
+   "center": [
+    1.016,
+    50.8,
+    -900.263
+   ],
+   "size": [
+    292.0,
+    178.4,
+    294.4
+   ],
+   "model_streaming_mode": "Default",
+   "tris": 18432
+  },
+  {
+   "zone": "05_ResourceOutpost",
+   "center": [
+    -470.0,
+    21.2,
+    -330.0
+   ],
+   "size": [
+    150.0,
+    42.4,
+    120.0
+   ],
+   "model_streaming_mode": "Default",
+   "tris": 1976
+  }
+ ]
+}

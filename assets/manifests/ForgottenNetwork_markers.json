@@ -1,0 +1,1024 @@
+{
+ "world": "ForgottenNetwork",
+ "coordinate_system": "Roblox studs, Y-up (converted from Blender Z-up)",
+ "count": 79,
+ "markers": [
+  {
+   "name": "MK_BOSS_TitanArena_Emergence",
+   "type": "BOSS",
+   "zone": "TitanArena",
+   "position": [
+    0.0,
+    2.0,
+    -1066.0
+   ],
+   "yaw_deg": -180.0,
+   "props": {
+    "boss": "Rogue Titan",
+    "height": 70
+   }
+  },
+  {
+   "name": "MK_BOUNDARY_Industrial_Zone",
+   "type": "BOUNDARY",
+   "zone": "Industrial",
+   "position": [
+    0.0,
+    40.0,
+    -360.0
+   ],
+   "yaw_deg": 0.0,
+   "size": [
+    440.0,
+    100.0,
+    460.0
+   ],
+   "props": {
+    "streaming": "ForgottenNetwork_Industrial"
+   }
+  },
+  {
+   "name": "MK_BOUNDARY_ReactorFacility_Zone",
+   "type": "BOUNDARY",
+   "zone": "ReactorFacility",
+   "position": [
+    480.0,
+    30.0,
+    -390.0
+   ],
+   "yaw_deg": 0.0,
+   "size": [
+    240.0,
+    80.0,
+    380.0
+   ],
+   "props": {
+    "streaming": "ForgottenNetwork_Reactor"
+   }
+  },
+  {
+   "name": "MK_BOUNDARY_TitanArena_Zone",
+   "type": "BOUNDARY",
+   "zone": "TitanArena",
+   "position": [
+    0.0,
+    60.0,
+    -900.0
+   ],
+   "yaw_deg": 0.0,
+   "size": [
+    300.0,
+    160.0,
+    320.0
+   ],
+   "props": {
+    "streaming": "ForgottenNetwork_Arena"
+   }
+  },
+  {
+   "name": "MK_CAM_Arrival_FirstView",
+   "type": "CAM",
+   "zone": "Arrival",
+   "position": [
+    0.0,
+    30.0,
+    40.0
+   ],
+   "yaw_deg": 0.0
+  },
+  {
+   "name": "MK_CAM_Outpost_Restoration",
+   "type": "CAM",
+   "zone": "Outpost",
+   "position": [
+    -380.0,
+    50.0,
+    -210.0
+   ],
+   "yaw_deg": 0.0
+  },
+  {
+   "name": "MK_CAM_TitanArena_Cine1",
+   "type": "CAM",
+   "zone": "TitanArena",
+   "position": [
+    0.0,
+    40.0,
+    -670.0
+   ],
+   "yaw_deg": 0.0,
+   "props": {
+    "look_at": [
+     0.0,
+     940.0,
+     30.0
+    ]
+   }
+  },
+  {
+   "name": "MK_CAM_TitanArena_Cine2",
+   "type": "CAM",
+   "zone": "TitanArena",
+   "position": [
+    150.0,
+    90.0,
+    -840.0
+   ],
+   "yaw_deg": 0.0,
+   "props": {
+    "look_at": [
+     0.0,
+     960.0,
+     20.0
+    ]
+   }
+  },
+  {
+   "name": "MK_CAM_TitanArena_Cine3",
+   "type": "CAM",
+   "zone": "TitanArena",
+   "position": [
+    0.0,
+    140.0,
+    -940.0
+   ],
+   "yaw_deg": 0.0,
+   "props": {
+    "look_at": [
+     0.0,
+     1036.0,
+     60.0
+    ]
+   }
+  },
+  {
+   "name": "MK_CAM_TitanArena_Cine4",
+   "type": "CAM",
+   "zone": "TitanArena",
+   "position": [
+    -70.0,
+    12.0,
+    -960.0
+   ],
+   "yaw_deg": 0.0,
+   "props": {
+    "look_at": [
+     0.0,
+     1036.0,
+     50.0
+    ]
+   }
+  },
+  {
+   "name": "MK_CAM_TitanArena_Cine5",
+   "type": "CAM",
+   "zone": "TitanArena",
+   "position": [
+    0.0,
+    8.0,
+    -840.0
+   ],
+   "yaw_deg": 0.0,
+   "props": {
+    "look_at": [
+     0.0,
+     1036.0,
+     80.0
+    ]
+   }
+  },
+  {
+   "name": "MK_CHECKPOINT_Arrival_01",
+   "type": "CHECKPOINT",
+   "zone": "Arrival",
+   "position": [
+    0.0,
+    6.4,
+    -0.0
+   ],
+   "yaw_deg": 0.0
+  },
+  {
+   "name": "MK_CHECKPOINT_ReactorFacility_Entry",
+   "type": "CHECKPOINT",
+   "zone": "ReactorFacility",
+   "position": [
+    480.0,
+    1.2,
+    -230.0
+   ],
+   "yaw_deg": 0.0
+  },
+  {
+   "name": "MK_CHECKPOINT_ReactorFacility_Reactor",
+   "type": "CHECKPOINT",
+   "zone": "ReactorFacility",
+   "position": [
+    480.0,
+    1.2,
+    -420.0
+   ],
+   "yaw_deg": 0.0
+  },
+  {
+   "name": "MK_DOOR_ReactorFacility_Security1",
+   "type": "DOOR",
+   "zone": "ReactorFacility",
+   "position": [
+    480.0,
+    1.0,
+    -255.0
+   ],
+   "yaw_deg": 0.0,
+   "props": {
+    "locked": false,
+    "opens_with": "objective"
+   }
+  },
+  {
+   "name": "MK_DOOR_ReactorFacility_Security2",
+   "type": "DOOR",
+   "zone": "ReactorFacility",
+   "position": [
+    435.0,
+    1.0,
+    -320.0
+   ],
+   "yaw_deg": 0.0,
+   "props": {
+    "locked": false,
+    "opens_with": "objective"
+   }
+  },
+  {
+   "name": "MK_DOOR_ReactorFacility_Security3",
+   "type": "DOOR",
+   "zone": "ReactorFacility",
+   "position": [
+    525.0,
+    1.0,
+    -320.0
+   ],
+   "yaw_deg": 0.0,
+   "props": {
+    "locked": false,
+    "opens_with": "objective"
+   }
+  },
+  {
+   "name": "MK_DOOR_ReactorFacility_Security4",
+   "type": "DOOR",
+   "zone": "ReactorFacility",
+   "position": [
+    480.0,
+    1.0,
+    -375.0
+   ],
+   "yaw_deg": 0.0,
+   "props": {
+    "locked": true,
+    "opens_with": "objective"
+   }
+  },
+  {
+   "name": "MK_DOOR_ReactorFacility_Security5",
+   "type": "DOOR",
+   "zone": "ReactorFacility",
+   "position": [
+    440.0,
+    1.0,
+    -490.0
+   ],
+   "yaw_deg": 0.0,
+   "props": {
+    "locked": false,
+    "opens_with": "objective"
+   }
+  },
+  {
+   "name": "MK_DOOR_ReactorFacility_Security6",
+   "type": "DOOR",
+   "zone": "ReactorFacility",
+   "position": [
+    480.0,
+    1.0,
+    -520.0
+   ],
+   "yaw_deg": 0.0,
+   "props": {
+    "locked": true,
+    "opens_with": "objective"
+   }
+  },
+  {
+   "name": "MK_ENCOUNTER_Industrial_Factory1",
+   "type": "ENCOUNTER",
+   "zone": "Industrial",
+   "position": [
+    -120.0,
+    0.5,
+    -220.0
+   ],
+   "yaw_deg": 0.0,
+   "props": {
+    "radius": 45.0,
+    "waves": 2
+   }
+  },
+  {
+   "name": "MK_ENCOUNTER_Industrial_Factory2",
+   "type": "ENCOUNTER",
+   "zone": "Industrial",
+   "position": [
+    110.0,
+    0.5,
+    -240.0
+   ],
+   "yaw_deg": 0.0,
+   "props": {
+    "radius": 45.0,
+    "waves": 3
+   }
+  },
+  {
+   "name": "MK_ENCOUNTER_Industrial_Factory3",
+   "type": "ENCOUNTER",
+   "zone": "Industrial",
+   "position": [
+    -110.0,
+    0.5,
+    -430.0
+   ],
+   "yaw_deg": 0.0,
+   "props": {
+    "radius": 50.0,
+    "waves": 4
+   }
+  },
+  {
+   "name": "MK_ENCOUNTER_Industrial_Factory4",
+   "type": "ENCOUNTER",
+   "zone": "Industrial",
+   "position": [
+    120.0,
+    0.5,
+    -470.0
+   ],
+   "yaw_deg": 0.0,
+   "props": {
+    "radius": 45.0,
+    "waves": 5
+   }
+  },
+  {
+   "name": "MK_ENCOUNTER_ReactorFacility_Archive",
+   "type": "ENCOUNTER",
+   "zone": "ReactorFacility",
+   "position": [
+    400.0,
+    1.2,
+    -490.0
+   ],
+   "yaw_deg": 0.0
+  },
+  {
+   "name": "MK_ENCOUNTER_ReactorFacility_Core",
+   "type": "ENCOUNTER",
+   "zone": "ReactorFacility",
+   "position": [
+    480.0,
+    1.2,
+    -540.0
+   ],
+   "yaw_deg": 0.0
+  },
+  {
+   "name": "MK_ENCOUNTER_ReactorFacility_Pumps",
+   "type": "ENCOUNTER",
+   "zone": "ReactorFacility",
+   "position": [
+    550.0,
+    1.2,
+    -320.0
+   ],
+   "yaw_deg": 0.0
+  },
+  {
+   "name": "MK_ENCOUNTER_ReactorFacility_Security",
+   "type": "ENCOUNTER",
+   "zone": "ReactorFacility",
+   "position": [
+    410.0,
+    1.2,
+    -320.0
+   ],
+   "yaw_deg": 0.0
+  },
+  {
+   "name": "MK_ENEMY_Industrial_F1_1",
+   "type": "ENEMY",
+   "zone": "Industrial",
+   "position": [
+    -102.665,
+    0.5,
+    -222.878
+   ],
+   "yaw_deg": 0.0
+  },
+  {
+   "name": "MK_ENEMY_Industrial_F1_2",
+   "type": "ENEMY",
+   "zone": "Industrial",
+   "position": [
+    -142.918,
+    0.5,
+    -201.28
+   ],
+   "yaw_deg": 0.0
+  },
+  {
+   "name": "MK_ENEMY_Industrial_F1_3",
+   "type": "ENEMY",
+   "zone": "Industrial",
+   "position": [
+    -91.02,
+    0.5,
+    -202.235
+   ],
+   "yaw_deg": 0.0
+  },
+  {
+   "name": "MK_ENEMY_Industrial_F2_1",
+   "type": "ENEMY",
+   "zone": "Industrial",
+   "position": [
+    97.138,
+    0.5,
+    -222.129
+   ],
+   "yaw_deg": 0.0
+  },
+  {
+   "name": "MK_ENEMY_Industrial_F2_2",
+   "type": "ENEMY",
+   "zone": "Industrial",
+   "position": [
+    126.74,
+    0.5,
+    -231.833
+   ],
+   "yaw_deg": 0.0
+  },
+  {
+   "name": "MK_ENEMY_Industrial_F2_3",
+   "type": "ENEMY",
+   "zone": "Industrial",
+   "position": [
+    104.735,
+    0.5,
+    -259.058
+   ],
+   "yaw_deg": 0.0
+  },
+  {
+   "name": "MK_ENEMY_Industrial_F3_1",
+   "type": "ENEMY",
+   "zone": "Industrial",
+   "position": [
+    -128.731,
+    0.5,
+    -406.427
+   ],
+   "yaw_deg": 0.0
+  },
+  {
+   "name": "MK_ENEMY_Industrial_F3_2",
+   "type": "ENEMY",
+   "zone": "Industrial",
+   "position": [
+    -85.363,
+    0.5,
+    -427.13
+   ],
+   "yaw_deg": 0.0
+  },
+  {
+   "name": "MK_ENEMY_Industrial_F3_3",
+   "type": "ENEMY",
+   "zone": "Industrial",
+   "position": [
+    -84.475,
+    0.5,
+    -425.314
+   ],
+   "yaw_deg": 0.0
+  },
+  {
+   "name": "MK_ENEMY_Industrial_F4_1",
+   "type": "ENEMY",
+   "zone": "Industrial",
+   "position": [
+    118.476,
+    0.5,
+    -471.592
+   ],
+   "yaw_deg": 0.0
+  },
+  {
+   "name": "MK_ENEMY_Industrial_F4_2",
+   "type": "ENEMY",
+   "zone": "Industrial",
+   "position": [
+    139.042,
+    0.5,
+    -487.257
+   ],
+   "yaw_deg": 0.0
+  },
+  {
+   "name": "MK_ENEMY_Industrial_F4_3",
+   "type": "ENEMY",
+   "zone": "Industrial",
+   "position": [
+    98.539,
+    0.5,
+    -467.824
+   ],
+   "yaw_deg": 0.0
+  },
+  {
+   "name": "MK_ENEMY_Outpost_Guard1",
+   "type": "ENEMY",
+   "zone": "Outpost",
+   "position": [
+    -540.0,
+    1.6,
+    -275.0
+   ],
+   "yaw_deg": 0.0,
+   "props": {
+    "role": "guard_post"
+   }
+  },
+  {
+   "name": "MK_ENEMY_Outpost_Guard2",
+   "type": "ENEMY",
+   "zone": "Outpost",
+   "position": [
+    -400.0,
+    1.6,
+    -275.0
+   ],
+   "yaw_deg": 0.0,
+   "props": {
+    "role": "guard_post"
+   }
+  },
+  {
+   "name": "MK_ENEMY_Outpost_Guard3",
+   "type": "ENEMY",
+   "zone": "Outpost",
+   "position": [
+    -540.0,
+    1.6,
+    -385.0
+   ],
+   "yaw_deg": 0.0,
+   "props": {
+    "role": "guard_post"
+   }
+  },
+  {
+   "name": "MK_ENEMY_Outpost_Guard4",
+   "type": "ENEMY",
+   "zone": "Outpost",
+   "position": [
+    -400.0,
+    1.6,
+    -385.0
+   ],
+   "yaw_deg": 0.0,
+   "props": {
+    "role": "guard_post"
+   }
+  },
+  {
+   "name": "MK_ENEMY_ReactorFacility_Emergence1",
+   "type": "ENEMY",
+   "zone": "ReactorFacility",
+   "position": [
+    507.632,
+    1.2,
+    -431.683
+   ],
+   "yaw_deg": 0.0,
+   "props": {
+    "role": "corrupted_ai_emergence"
+   }
+  },
+  {
+   "name": "MK_ENEMY_ReactorFacility_Emergence2",
+   "type": "ENEMY",
+   "zone": "ReactorFacility",
+   "position": [
+    468.317,
+    1.2,
+    -447.632
+   ],
+   "yaw_deg": 0.0,
+   "props": {
+    "role": "corrupted_ai_emergence"
+   }
+  },
+  {
+   "name": "MK_ENEMY_ReactorFacility_Emergence3",
+   "type": "ENEMY",
+   "zone": "ReactorFacility",
+   "position": [
+    452.368,
+    1.2,
+    -408.317
+   ],
+   "yaw_deg": 0.0,
+   "props": {
+    "role": "corrupted_ai_emergence"
+   }
+  },
+  {
+   "name": "MK_ENEMY_ReactorFacility_Emergence4",
+   "type": "ENEMY",
+   "zone": "ReactorFacility",
+   "position": [
+    491.683,
+    1.2,
+    -392.368
+   ],
+   "yaw_deg": 0.0,
+   "props": {
+    "role": "corrupted_ai_emergence"
+   }
+  },
+  {
+   "name": "MK_ENEMY_TitanArena_Reinforcement1",
+   "type": "ENEMY",
+   "zone": "TitanArena",
+   "position": [
+    -103.366,
+    43.5,
+    -862.378
+   ],
+   "yaw_deg": 20.0
+  },
+  {
+   "name": "MK_ENEMY_TitanArena_Reinforcement2",
+   "type": "ENEMY",
+   "zone": "TitanArena",
+   "position": [
+    103.366,
+    43.5,
+    -862.378
+   ],
+   "yaw_deg": 160.0
+  },
+  {
+   "name": "MK_EVENT_TitanArena_Phase1",
+   "type": "EVENT",
+   "zone": "TitanArena",
+   "position": [
+    0.0,
+    3.0,
+    -900.0
+   ],
+   "yaw_deg": 0.0,
+   "props": {
+    "phase": 1
+   }
+  },
+  {
+   "name": "MK_EVENT_TitanArena_Phase2",
+   "type": "EVENT",
+   "zone": "TitanArena",
+   "position": [
+    0.0,
+    3.0,
+    -900.0
+   ],
+   "yaw_deg": 0.0,
+   "props": {
+    "phase": 2
+   }
+  },
+  {
+   "name": "MK_EVENT_TitanArena_Phase3",
+   "type": "EVENT",
+   "zone": "TitanArena",
+   "position": [
+    0.0,
+    3.0,
+    -900.0
+   ],
+   "yaw_deg": 0.0,
+   "props": {
+    "phase": 3
+   }
+  },
+  {
+   "name": "MK_LOOT_Industrial_Clue1",
+   "type": "LOOT",
+   "zone": "Industrial",
+   "position": [
+    -205.0,
+    12.0,
+    -290.0
+   ],
+   "yaw_deg": 0.0,
+   "props": {
+    "clue": "environmental_clue"
+   }
+  },
+  {
+   "name": "MK_LOOT_Industrial_Clue2",
+   "type": "LOOT",
+   "zone": "Industrial",
+   "position": [
+    -205.0,
+    12.0,
+    -410.0
+   ],
+   "yaw_deg": 0.0,
+   "props": {
+    "clue": "environmental_clue"
+   }
+  },
+  {
+   "name": "MK_LOOT_Industrial_Factory1",
+   "type": "LOOT",
+   "zone": "Industrial",
+   "position": [
+    -88.5,
+    0.5,
+    -199.0
+   ],
+   "yaw_deg": 0.0
+  },
+  {
+   "name": "MK_LOOT_Industrial_Factory2",
+   "type": "LOOT",
+   "zone": "Industrial",
+   "position": [
+    138.0,
+    0.5,
+    -213.0
+   ],
+   "yaw_deg": 0.0
+  },
+  {
+   "name": "MK_LOOT_Industrial_Factory3",
+   "type": "LOOT",
+   "zone": "Industrial",
+   "position": [
+    -75.0,
+    0.5,
+    -406.0
+   ],
+   "yaw_deg": 0.0
+  },
+  {
+   "name": "MK_LOOT_Industrial_Factory4",
+   "type": "LOOT",
+   "zone": "Industrial",
+   "position": [
+    151.5,
+    0.5,
+    -449.0
+   ],
+   "yaw_deg": 0.0
+  },
+  {
+   "name": "MK_LOOT_ReactorFacility_CoreVault",
+   "type": "LOOT",
+   "zone": "ReactorFacility",
+   "position": [
+    480.0,
+    1.2,
+    -550.0
+   ],
+   "yaw_deg": 0.0
+  },
+  {
+   "name": "MK_OBJECTIVE_Industrial_Clue3",
+   "type": "OBJECTIVE",
+   "zone": "Industrial",
+   "position": [
+    60.0,
+    0.0,
+    -520.0
+   ],
+   "yaw_deg": 0.0,
+   "props": {
+    "clue": "environmental_clue"
+   }
+  },
+  {
+   "name": "MK_OBJECTIVE_Industrial_Clue4",
+   "type": "OBJECTIVE",
+   "zone": "Industrial",
+   "position": [
+    -40.0,
+    0.0,
+    -180.0
+   ],
+   "yaw_deg": 0.0,
+   "props": {
+    "clue": "environmental_clue"
+   }
+  },
+  {
+   "name": "MK_OBJECTIVE_Outpost_CaptureConsole",
+   "type": "OBJECTIVE",
+   "zone": "Outpost",
+   "position": [
+    -520.0,
+    1.6,
+    -288.0
+   ],
+   "yaw_deg": 0.0
+  },
+  {
+   "name": "MK_OBJECTIVE_ReactorFacility_HiddenTerminal",
+   "type": "OBJECTIVE",
+   "zone": "ReactorFacility",
+   "position": [
+    390.0,
+    1.2,
+    -500.0
+   ],
+   "yaw_deg": 0.0
+  },
+  {
+   "name": "MK_OBJECTIVE_ReactorFacility_ShutDownCore",
+   "type": "OBJECTIVE",
+   "zone": "ReactorFacility",
+   "position": [
+    480.0,
+    1.2,
+    -400.0
+   ],
+   "yaw_deg": 0.0
+  },
+  {
+   "name": "MK_PUZZLE_ReactorFacility_PlatformSwitch1",
+   "type": "PUZZLE",
+   "zone": "ReactorFacility",
+   "position": [
+    520.0,
+    1.5,
+    -420.0
+   ],
+   "yaw_deg": 0.0
+  },
+  {
+   "name": "MK_PUZZLE_ReactorFacility_PlatformSwitch2",
+   "type": "PUZZLE",
+   "zone": "ReactorFacility",
+   "position": [
+    460.0,
+    1.5,
+    -454.641
+   ],
+   "yaw_deg": 0.0
+  },
+  {
+   "name": "MK_PUZZLE_ReactorFacility_PlatformSwitch3",
+   "type": "PUZZLE",
+   "zone": "ReactorFacility",
+   "position": [
+    460.0,
+    1.5,
+    -385.359
+   ],
+   "yaw_deg": 0.0
+  },
+  {
+   "name": "MK_SPAWN_Arrival_Squad",
+   "type": "SPAWN",
+   "zone": "Arrival",
+   "position": [
+    0.0,
+    6.4,
+    -22.0
+   ],
+   "yaw_deg": 0.0
+  },
+  {
+   "name": "MK_SQUAD_Arrival_Arrive1",
+   "type": "SQUAD",
+   "zone": "Arrival",
+   "position": [
+    -20.0,
+    6.4,
+    -20.0
+   ],
+   "yaw_deg": 0.0
+  },
+  {
+   "name": "MK_SQUAD_Arrival_Arrive2",
+   "type": "SQUAD",
+   "zone": "Arrival",
+   "position": [
+    -10.0,
+    6.4,
+    -20.0
+   ],
+   "yaw_deg": 0.0
+  },
+  {
+   "name": "MK_SQUAD_Arrival_Arrive3",
+   "type": "SQUAD",
+   "zone": "Arrival",
+   "position": [
+    0.0,
+    6.4,
+    -20.0
+   ],
+   "yaw_deg": 0.0
+  },
+  {
+   "name": "MK_SQUAD_Arrival_Arrive4",
+   "type": "SQUAD",
+   "zone": "Arrival",
+   "position": [
+    10.0,
+    6.4,
+    -20.0
+   ],
+   "yaw_deg": 0.0
+  },
+  {
+   "name": "MK_SQUAD_Arrival_Arrive5",
+   "type": "SQUAD",
+   "zone": "Arrival",
+   "position": [
+    20.0,
+    6.4,
+    -20.0
+   ],
+   "yaw_deg": 0.0
+  },
+  {
+   "name": "MK_SQUAD_TitanArena_Start1",
+   "type": "SQUAD",
+   "zone": "TitanArena",
+   "position": [
+    -32.0,
+    2.4,
+    -804.0
+   ],
+   "yaw_deg": 0.0
+  },
+  {
+   "name": "MK_SQUAD_TitanArena_Start2",
+   "type": "SQUAD",
+   "zone": "TitanArena",
+   "position": [
+    -16.0,
+    2.4,
+    -804.0
+   ],
+   "yaw_deg": 0.0
+  },
+  {
+   "name": "MK_SQUAD_TitanArena_Start3",
+   "type": "SQUAD",
+   "zone": "TitanArena",
+   "position": [
+    0.0,
+    2.4,
+    -804.0
+   ],
+   "yaw_deg": 0.0
+  },
+  {
+   "name": "MK_SQUAD_TitanArena_Start4",
+   "type": "SQUAD",
+   "zone": "TitanArena",
+   "position": [
+    16.0,
+    2.4,
+    -804.0
+   ],
+   "yaw_deg": 0.0
+  },
+  {
+   "name": "MK_SQUAD_TitanArena_Start5",
+   "type": "SQUAD",
+   "zone": "TitanArena",
+   "position": [
+    32.0,
+    2.4,
+    -804.0
+   ],
+   "yaw_deg": 0.0
+  }
+ ]
+}

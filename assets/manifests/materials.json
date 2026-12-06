@@ -1,0 +1,210 @@
+{
+ "Pearl": {
+  "hex": "#E9ECEF",
+  "roughness": 0.32,
+  "metallic": 0.0,
+  "emission": 0,
+  "roblox_material": "SmoothPlastic",
+  "transparency": 0.0
+ },
+ "PearlPanel": {
+  "hex": "#D9DEE3",
+  "roughness": 0.4,
+  "metallic": 0.0,
+  "emission": 0,
+  "roblox_material": "SmoothPlastic",
+  "transparency": 0.0
+ },
+ "Graphite": {
+  "hex": "#2B2F36",
+  "roughness": 0.45,
+  "metallic": 0.3,
+  "emission": 0,
+  "roblox_material": "Metal",
+  "transparency": 0.0
+ },
+ "GraphiteDark": {
+  "hex": "#181B20",
+  "roughness": 0.55,
+  "metallic": 0.2,
+  "emission": 0,
+  "roblox_material": "Metal",
+  "transparency": 0.0
+ },
+ "Silver": {
+  "hex": "#B8C0C8",
+  "roughness": 0.22,
+  "metallic": 1.0,
+  "emission": 0,
+  "roblox_material": "Metal",
+  "transparency": 0.0
+ },
+ "Glass": {
+  "hex": "#A8D8F0",
+  "roughness": 0.03,
+  "metallic": 0.0,
+  "emission": 0,
+  "roblox_material": "Glass",
+  "transparency": 0.0
+ },
+ "Floor": {
+  "hex": "#C9CED4",
+  "roughness": 0.5,
+  "metallic": 0.0,
+  "emission": 0,
+  "roblox_material": "SmoothPlastic",
+  "transparency": 0.0
+ },
+ "FloorDark": {
+  "hex": "#3A3F47",
+  "roughness": 0.6,
+  "metallic": 0.1,
+  "emission": 0,
+  "roblox_material": "Slate",
+  "transparency": 0.0
+ },
+ "Cyan": {
+  "hex": "#27E1FF",
+  "roughness": 0.3,
+  "metallic": 0.0,
+  "emission": 6,
+  "roblox_material": "Neon",
+  "transparency": 0.0
+ },
+ "CyanSoft": {
+  "hex": "#27E1FF",
+  "roughness": 0.3,
+  "metallic": 0.0,
+  "emission": 2,
+  "roblox_material": "Neon",
+  "transparency": 0.0
+ },
+ "Emerald": {
+  "hex": "#19F5A0",
+  "roughness": 0.3,
+  "metallic": 0.0,
+  "emission": 6,
+  "roblox_material": "Neon",
+  "transparency": 0.0
+ },
+ "Violet": {
+  "hex": "#9B5CFF",
+  "roughness": 0.3,
+  "metallic": 0.0,
+  "emission": 5,
+  "roblox_material": "Neon",
+  "transparency": 0.0
+ },
+ "Gold": {
+  "hex": "#E4B85A",
+  "roughness": 0.25,
+  "metallic": 1.0,
+  "emission": 0,
+  "roblox_material": "Metal",
+  "transparency": 0.0
+ },
+ "Hologram": {
+  "hex": "#5AE8FF",
+  "roughness": 0.1,
+  "metallic": 0.0,
+  "emission": 3,
+  "roblox_material": "ForceField",
+  "transparency": 0.65
+ },
+ "Portal": {
+  "hex": "#7FF6FF",
+  "roughness": 0.1,
+  "metallic": 0.0,
+  "emission": 8,
+  "roblox_material": "ForceField",
+  "transparency": 0.15
+ },
+ "Grass": {
+  "hex": "#4E8F5C",
+  "roughness": 0.8,
+  "metallic": 0.0,
+  "emission": 0,
+  "roblox_material": "Grass",
+  "transparency": 0.0
+ },
+ "Water": {
+  "hex": "#1A4A66",
+  "roughness": 0.05,
+  "metallic": 0.0,
+  "emission": 0,
+  "roblox_material": "Glass",
+  "transparency": 0.0
+ },
+ "Mannequin": {
+  "hex": "#FF8A3D",
+  "roughness": 0.6,
+  "metallic": 0.0,
+  "emission": 0,
+  "roblox_material": "SmoothPlastic",
+  "transparency": 0.0
+ },
+ "DarkMetal": {
+  "hex": "#26232A",
+  "roughness": 0.55,
+  "metallic": 0.8,
+  "emission": 0,
+  "roblox_material": "DiamondPlate",
+  "transparency": 0.0
+ },
+ "RustBronze": {
+  "hex": "#6E4A2E",
+  "roughness": 0.75,
+  "metallic": 0.6,
+  "emission": 0,
+  "roblox_material": "CorrodedMetal",
+  "transparency": 0.0
+ },
+ "Concrete": {
+  "hex": "#4A4750",
+  "roughness": 0.85,
+  "metallic": 0.0,
+  "emission": 0,
+  "roblox_material": "Concrete",
+  "transparency": 0.0
+ },
+ "Corrupt": {
+  "hex": "#B03CFF",
+  "roughness": 0.3,
+  "metallic": 0.0,
+  "emission": 7,
+  "roblox_material": "Neon",
+  "transparency": 0.0
+ },
+ "WarnRed": {
+  "hex": "#FF3B30",
+  "roughness": 0.3,
+  "metallic": 0.0,
+  "emission": 6,
+  "roblox_material": "Neon",
+  "transparency": 0.0
+ },
+ "Ember": {
+  "hex": "#FF8A2A",
+  "roughness": 0.3,
+  "metallic": 0.0,
+  "emission": 5,
+  "roblox_material": "Neon",
+  "transparency": 0.0
+ },
+ "Debris": {
+  "hex": "#3A3438",
+  "roughness": 0.9,
+  "metallic": 0.3,
+  "emission": 0,
+  "roblox_material": "Slate",
+  "transparency": 0.0
+ },
+ "RestoredCyan": {
+  "hex": "#27E1FF",
+  "roughness": 0.3,
+  "metallic": 0.0,
+  "emission": 6,
+  "roblox_material": "Neon",
+  "transparency": 0.0
+ }
+}

@@ -1,0 +1,129 @@
+{
+ "asset": "Nexus Prime / Grand Dimension Gate",
+ "fps": 24,
+ "total_frames": 288,
+ "parts": {
+  "RingA": "ANIM_Gate_RingA (pivot PIVOT_Gate_RingA, axis = gate forward / Roblox Z)",
+  "RingB": "ANIM_Gate_RingB (counter-rotates)",
+  "RingC": "ANIM_Gate_RingC (energy ring)",
+  "Portal": "ANIM_Gate_Portal (scale X/Y 0->1)",
+  "Swirl": "ANIM_Gate_SwirlArm0-2 under PIVOT_Gate_Swirl",
+  "Clamps": "ANIM_Gate_Clamp-1/1 slide 14 studs outward on activation",
+  "Beacons": "ANIM_Gate_Beacon-1/1 blink 4 Hz (Neon red) while not dormant",
+  "Generators": "ANIM_Gate_Generator* emission/brightness follows energy_emission"
+ },
+ "roblox_runtime": {
+  "rings": "Weld each ring model to an anchored pivot Part; tween pivot CFrame*CFrame.Angles(0,0,theta) on Heartbeat using ring_speed (rad/s = turns*2pi).",
+  "portal": "Cylinder/Disc MeshPart, Material ForceField; TweenService Size from (0.1,0.1,d) to full in portal_opening duration, Quad Out.",
+  "energy": "Neon parts: tween Color brightness / PointLight.Brightness proportional to energy_emission/18.",
+  "effects": "ParticleEmitters on generators (rate follows energy), Beam between generators and ring during energy_buildup.",
+  "accessibility": "Reduced flashing: beacons fade instead of blink. Reduced motion: ring speeds x0.25, skip camera shake."
+ },
+ "states": [
+  {
+   "state": "standby",
+   "start_s": 0.0,
+   "end_s": 1.0,
+   "duration_s": 1.0,
+   "description": "Dormant. Outer ring idles, energy low.",
+   "ring_speed_turns_per_s": {
+    "RingA": 0.01,
+    "RingB": 0.0,
+    "RingC": 0.0
+   },
+   "energy_emission": 0.6,
+   "portal_scale": 0.0,
+   "loop": true
+  },
+  {
+   "state": "activation",
+   "start_s": 1.0,
+   "end_s": 2.5,
+   "duration_s": 1.5,
+   "description": "Clamps retract, warning beacons start, ring B unlocks.",
+   "ring_speed_turns_per_s": {
+    "RingA": 0.03,
+    "RingB": -0.02,
+    "RingC": 0.0
+   },
+   "energy_emission": 2.0,
+   "portal_scale": 0.0,
+   "loop": false
+  },
+  {
+   "state": "ring_rotation",
+   "start_s": 2.5,
+   "end_s": 4.5,
+   "duration_s": 2.0,
+   "description": "All rings accelerate in alternating directions.",
+   "ring_speed_turns_per_s": {
+    "RingA": 0.12,
+    "RingB": -0.18,
+    "RingC": 0.25
+   },
+   "energy_emission": 4.0,
+   "portal_scale": 0.0,
+   "loop": false
+  },
+  {
+   "state": "energy_buildup",
+   "start_s": 4.5,
+   "end_s": 6.25,
+   "duration_s": 1.75,
+   "description": "Generators and conduits charge to full.",
+   "ring_speed_turns_per_s": {
+    "RingA": 0.25,
+    "RingB": -0.35,
+    "RingC": 0.5
+   },
+   "energy_emission": 14.0,
+   "portal_scale": 0.0,
+   "loop": false
+  },
+  {
+   "state": "portal_opening",
+   "start_s": 6.25,
+   "end_s": 7.5,
+   "duration_s": 1.25,
+   "description": "Portal surface expands from the centre.",
+   "ring_speed_turns_per_s": {
+    "RingA": 0.3,
+    "RingB": -0.4,
+    "RingC": 0.6
+   },
+   "energy_emission": 18.0,
+   "portal_scale": 1.0,
+   "loop": false
+  },
+  {
+   "state": "active",
+   "start_s": 7.5,
+   "end_s": 10.0,
+   "duration_s": 2.5,
+   "description": "Stable open portal (loop this range).",
+   "ring_speed_turns_per_s": {
+    "RingA": 0.3,
+    "RingB": -0.4,
+    "RingC": 0.6
+   },
+   "energy_emission": 14.0,
+   "portal_scale": 1.0,
+   "loop": true
+  },
+  {
+   "state": "shutdown",
+   "start_s": 10.0,
+   "end_s": 12.0,
+   "duration_s": 2.0,
+   "description": "Portal collapses, rings decelerate, clamps re-engage.",
+   "ring_speed_turns_per_s": {
+    "RingA": 0.01,
+    "RingB": 0.0,
+    "RingC": 0.0
+   },
+   "energy_emission": 0.6,
+   "portal_scale": 0.0,
+   "loop": false
+  }
+ ]
+}

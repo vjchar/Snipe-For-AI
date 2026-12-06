@@ -1,0 +1,73 @@
+{
+ "world": "ForgottenNetwork",
+ "passed": true,
+ "errors": [],
+ "warnings": [
+  "size: SM_FN_Abyss max dimension 6000 > 2048 (declared backdrop, not exported)",
+  "ngons: 205 meshes contain n-gons (triangulated on FBX export; harmless)"
+ ],
+ "stats": {
+  "objects": 940,
+  "meshes": 854,
+  "unique_mesh_data": 299,
+  "tris_total": 258140,
+  "tris_unique": 62432,
+  "markers": {
+   "BOSS": 1,
+   "BOUNDARY": 3,
+   "CAM": 7,
+   "CHECKPOINT": 3,
+   "DOOR": 6,
+   "ENCOUNTER": 8,
+   "ENEMY": 22,
+   "EVENT": 3,
+   "LOOT": 7,
+   "OBJECTIVE": 5,
+   "PUZZLE": 3,
+   "SPAWN": 1,
+   "SQUAD": 10
+  },
+  "largest_meshes": [
+   {
+    "name": "SM_FN_Ind_Walkway1",
+    "tris": 7140
+   },
+   {
+    "name": "SM_FN_Ind_Walkway0",
+    "tris": 7140
+   },
+   {
+    "name": "SM_FN_Arena_DoorText",
+    "tris": 5652
+   },
+   {
+    "name": "SM_FN_Ind_Walkway2",
+    "tris": 5412
+   },
+   {
+    "name": "SM_FN_Ind_HiddenCatwalk",
+    "tris": 5196
+   },
+   {
+    "name": "SM_FN_Arrival_Platform",
+    "tris": 2680
+   },
+   {
+    "name": "SM_FN_Arena_Platform",
+    "tris": 2680
+   },
+   {
+    "name": "ANIM_FN_Arena_ReactorRing1",
+    "tris": 1024
+   },
+   {
+    "name": "ANIM_FN_Arena_ReactorRing0",
+    "tris": 1024
+   },
+   {
+    "name": "SM_FN_Arena_InnerRing",
+    "tris": 768
+   }
+  ]
+ }
+}

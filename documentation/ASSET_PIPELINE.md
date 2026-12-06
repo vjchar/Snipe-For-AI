@@ -1,0 +1,53 @@
+# Asset Pipeline
+
+```
+sfa library (python/bpy) ──build_*.py──▶ .blend + previews
+                          ──export_roblox.py──▶ validation JSON, FBX per module, COL FBX, manifests
+manifests ──gen_luau.py──▶ src/shared/Generated/*.luau ──Rojo──▶ Roblox place
+FBX ──(manual) Studio 3D Importer──▶ Workspace.<World>.<Module>
+```
+
+## 1. Build
+`python3 tools/blender/build_nexus_prime.py` and `build_forgotten_network.py`. Builds are deterministic, so a rebuild overwrites the `.blend`. Never edit the `.blend` by hand. Change the `sfa` code and rebuild instead.
+
+## 2. Validate and export
+`python3 tools/blender/export_roblox.py nexus|forgotten` writes:
+
+| Output | Content |
+|---|---|
+| `assets/manifests/<World>_validation.json` | Errors and warnings (tris ≤ 20k, size ≤ 2048, prefixes, materials, required markers, budget) |
+| `assets/exports/worlds/<World>/<Module>.fbx` | Render meshes of one module, triangulated, modifiers applied, no animation |
+| `assets/exports/worlds/<World>/<Module>_COL.fbx` | Convex-hull collision proxies for walkable surfaces (≤ ~256 tris each) |
+| `<World>_assets.json` | Per mesh: module, tris, size, position, Roblox material, CanCollide, CollisionFidelity, RenderFidelity |
+| `<World>_markers.json` | Every `MK_` empty in Roblox space with its custom properties |
+| `<World>_pivots.json` | `ANIM_` parts and `PIVOT_` empties (rotation centres) |
+| `<World>_streaming.json` | Streaming zones and the suggested ModelStreamingMode |
+| `<World>_cinematics.json` | Camera keys, events, storyboard, accessibility rules |
+| `gate_animation_spec.json`, `hq_placement.json`, `materials.json`, `world_registry.json` | |
+
+FBX settings: Y up, −Z forward, unit scale applied (`FBX_SCALE_UNITS`), so 1 Blender unit = 1 stud as long as the importer scale is right (see below).
+
+## 3. Generate Luau
+`python3 tools/roblox/gen_luau.py`, then `rojo serve` (Rojo is not installed in this container).
+
+## 4. Import into Roblox Studio (manual, not yet performed)
+1. Open the place and connect Rojo (`default.project.json`).
+2. **File → Import 3D**, one FBX per module. In the importer:
+   - Check the **Scale Unit / file dimensions** shown. The target is 1 Blender unit = 1 stud: the plaza is 300 studs across and the gate rings are 140 studs. If Studio reports metres and rescales (≈ 3.57×), set the unit so that the plaza reads 300 studs. **This has not been verified in Studio yet.**
+   - Turn off "Anchored = false" defaults. All world parts are anchored.
+   - Keep the world position, because the FBX meshes carry their world placement.
+3. Parent imports as `Workspace.<World>.<Module>`. The gate goes in `Workspace.NexusPrime.DimensionGate` (Static plus Animated FBX).
+4. Import `*_COL.fbx` too. Set those MeshParts to `Transparency = 1`, `CanCollide = true`, `CollisionFidelity = PreciseConvexDecomposition`. Set the render meshes they cover to `CanCollide = false` (see `collision_proxy` in `<World>_assets.json`).
+5. Apply the materials from `materials.json` (Roblox material plus colour). FBX materials only carry colour.
+6. Import `03_HQDistrict_HQ_Template_A.fbx` a second time into `ServerStorage.SFA_Templates.HQ_Template_A` as a Model. `WorldAssembler.placeHQTemplates()` clones it onto plots 2–8.
+7. Play. The server builds markers and backdrops and applies lighting. The client starts the gate animator and plays the arrival cinematic. In Studio, set `Workspace` attribute `SFA_DebugGate = "open"` to preview the gate sequence.
+
+Upload, publishing, asset IDs and playtesting are all still to do. No asset IDs exist in this repo, on purpose.
+
+## Backdrops
+`SM_CloudSea` (9000 studs) and `SM_FN_Abyss` (6000 studs) exceed the 2048-stud MeshPart limit. They are not exported. `WorldAssembler.buildBackdrop` rebuilds them from 2000-stud tiles, and adds Terrain `Clouds` for the hub.
+
+## Animated environment parts
+FBX carries no animation for Roblox environment meshes. Every `ANIM_` object is re-animated at runtime from data:
+- The gate: `GateSpec` with `GateAnimator` and `GateController`.
+- The reactor rings, elevators, doors and outpost restore are listed in `<World>_pivots.json`. Their runtime scripts are Phase 02 work (the Blender keyframes are the reference).

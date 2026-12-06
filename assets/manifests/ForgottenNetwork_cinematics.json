@@ -1,0 +1,318 @@
+{
+ "world": "ForgottenNetwork",
+ "cinematics": [
+  {
+   "id": "06",
+   "title": "The Forgotten Network Arrival",
+   "start": 600,
+   "end": 860,
+   "events": [
+    {
+     "t": 0.0,
+     "event": "portal_exit_flash"
+    },
+    {
+     "t": 5.5,
+     "event": "reveal_first_combat_region"
+    }
+   ],
+   "storyboard": [
+    "Burst out of the receiver ring",
+    "Turn to the ruined skyline",
+    "Fly over the industrial district",
+    "Corrupted machinery close pass",
+    "Settle on the squad arrival platform"
+   ],
+   "world": "ForgottenNetwork",
+   "fps": 24,
+   "duration_s": 10.83,
+   "keys": [
+    {
+     "t": 0.0,
+     "position": [
+      0.0,
+      54.0,
+      -30.0
+     ],
+     "look_at": [
+      0.0,
+      40.0,
+      200.0
+     ],
+     "fov_hint_mm": 18.0
+    },
+    {
+     "t": 2.5,
+     "position": [
+      0.0,
+      40.0,
+      20.0
+     ],
+     "look_at": [
+      0.0,
+      20.0,
+      300.0
+     ],
+     "fov_hint_mm": 19.3
+    },
+    {
+     "t": 5.417,
+     "position": [
+      120.0,
+      90.0,
+      -120.0
+     ],
+     "look_at": [
+      0.0,
+      20.0,
+      -350.0
+     ],
+     "fov_hint_mm": 22.0
+    },
+    {
+     "t": 8.333,
+     "position": [
+      40.0,
+      50.0,
+      -260.0
+     ],
+     "look_at": [
+      0.0,
+      10.0,
+      -450.0
+     ],
+     "fov_hint_mm": 23.6
+    },
+    {
+     "t": 10.833,
+     "position": [
+      0.0,
+      26.0,
+      50.0
+     ],
+     "look_at": [
+      0.0,
+      6.0,
+      -20.0
+     ],
+     "fov_hint_mm": 24.0
+    }
+   ],
+   "timeline_events": [],
+   "accessibility": {
+    "skippable": true,
+    "reduced_motion": "hard cuts between first/middle/last key, no shake",
+    "reduced_flashing": "flashes become 0.4 s fades",
+    "shortened": "first and last 30%",
+    "restore_controls": "CameraType Custom + controls re-enabled on end/skip/death"
+   }
+  },
+  {
+   "id": "07",
+   "title": "Rogue Titan Arena Introduction",
+   "start": 1080,
+   "end": 1350,
+   "events": [
+    {
+     "t": 1.0,
+     "event": "emergency_lights"
+    },
+    {
+     "t": 3.0,
+     "event": "door_open",
+     "target": "ANIM_FN_Arena_Door*"
+    },
+    {
+     "t": 6.0,
+     "event": "reactor_surge"
+    },
+    {
+     "t": 11.0,
+     "event": "boss_emergence_marker"
+    }
+   ],
+   "storyboard": [
+    "Enter through the fortress gap",
+    "Warning lights flare",
+    "Colossal doors grind open",
+    "Reveal the arena and the reactor",
+    "Hold on the emergence point"
+   ],
+   "world": "ForgottenNetwork",
+   "fps": 24,
+   "duration_s": 11.25,
+   "keys": [
+    {
+     "t": 0.0,
+     "position": [
+      0.0,
+      30.0,
+      -640.0
+     ],
+     "look_at": [
+      0.0,
+      30.0,
+      -900.0
+     ],
+     "fov_hint_mm": 22.0
+    },
+    {
+     "t": 2.917,
+     "position": [
+      0.0,
+      20.0,
+      -740.0
+     ],
+     "look_at": [
+      0.0,
+      50.0,
+      -1036.0
+     ],
+     "fov_hint_mm": 21.9
+    },
+    {
+     "t": 6.25,
+     "position": [
+      80.0,
+      60.0,
+      -860.0
+     ],
+     "look_at": [
+      0.0,
+      60.0,
+      -1036.0
+     ],
+     "fov_hint_mm": 21.4
+    },
+    {
+     "t": 9.167,
+     "position": [
+      0.0,
+      30.0,
+      -930.0
+     ],
+     "look_at": [
+      0.0,
+      60.0,
+      -1060.0
+     ],
+     "fov_hint_mm": 20.0
+    },
+    {
+     "t": 11.25,
+     "position": [
+      0.0,
+      16.0,
+      -960.0
+     ],
+     "look_at": [
+      0.0,
+      70.0,
+      -1066.0
+     ],
+     "fov_hint_mm": 18.0
+    }
+   ],
+   "timeline_events": [],
+   "accessibility": {
+    "skippable": true,
+    "reduced_motion": "hard cuts between first/middle/last key, no shake",
+    "reduced_flashing": "flashes become 0.4 s fades",
+    "shortened": "first and last 30%",
+    "restore_controls": "CameraType Custom + controls re-enabled on end/skip/death"
+   }
+  },
+  {
+   "id": "08",
+   "title": "Territory Restoration",
+   "start": 1400,
+   "end": 1592,
+   "events": [
+    {
+     "t": 2.0,
+     "event": "corrupted_energy_shutdown"
+    },
+    {
+     "t": 3.75,
+     "event": "restored_energy_on"
+    },
+    {
+     "t": 5.5,
+     "event": "ownership_holo",
+     "owner": "player"
+    }
+   ],
+   "storyboard": [
+    "Outpost under corrupted control (violet)",
+    "Energy shuts down",
+    "Cyan restored energy ignites",
+    "Machinery restarts",
+    "Ownership hologram"
+   ],
+   "world": "ForgottenNetwork",
+   "fps": 24,
+   "duration_s": 8.0,
+   "keys": [
+    {
+     "t": 0.0,
+     "position": [
+      -360.0,
+      60.0,
+      -190.0
+     ],
+     "look_at": [
+      -470.0,
+      10.0,
+      -330.0
+     ],
+     "fov_hint_mm": 24.0
+    },
+    {
+     "t": 3.75,
+     "position": [
+      -410.0,
+      30.0,
+      -240.0
+     ],
+     "look_at": [
+      -470.0,
+      14.0,
+      -330.0
+     ],
+     "fov_hint_mm": 24.0
+    },
+    {
+     "t": 8.0,
+     "position": [
+      -500.0,
+      40.0,
+      -180.0
+     ],
+     "look_at": [
+      -470.0,
+      20.0,
+      -330.0
+     ],
+     "fov_hint_mm": 24.0
+    }
+   ],
+   "timeline_events": [
+    {
+     "marker": "OUTPOST_corrupted",
+     "t": 0.0
+    },
+    {
+     "marker": "OUTPOST_restored",
+     "t": 5.417
+    }
+   ],
+   "accessibility": {
+    "skippable": true,
+    "reduced_motion": "hard cuts between first/middle/last key, no shake",
+    "reduced_flashing": "flashes become 0.4 s fades",
+    "shortened": "first and last 30%",
+    "restore_controls": "CameraType Custom + controls re-enabled on end/skip/death"
+   }
+  }
+ ]
+}
