@@ -3,11 +3,12 @@
 -- 1. Import the LOD0 FBX files from assets/exports/characters/<ID>/ (skip *_LOD1 / *_LOD2) into Workspace.
 -- 2. Look at the spot where you want the line-up (the characters appear in front of the camera).
 -- 3. Paste this whole file into View -> Command Bar and press Enter. Ctrl+Z undoes it. Safe to re-run.
--- Characters included: ABYSS_SEEK, GRAVOX, NEXUS, CLARION, GEMINIX, DREAMFORGE
+-- Characters included: ECHO, ABYSS_SEEK, GRAVOX, NEXUS, CLARION, GEMINIX, DREAMFORGE
 
 -- Optional: after uploading the atlas PNGs (assets/exports/textures/characters/<ID>/) paste their ids here and
 -- re-run; parts then get a SurfaceAppearance instead of a flat colour. Never put made-up ids here.
 local ATLAS: { [string]: { color: string, metalness: string, roughness: string } } = {
+	-- ECHO = { color = "rbxassetid://", metalness = "rbxassetid://", roughness = "rbxassetid://" },  -- ECHO_standard_color/metal/rough.png
 	-- ABYSS_SEEK = { color = "rbxassetid://", metalness = "rbxassetid://", roughness = "rbxassetid://" },  -- ABYSS_SEEK_standard_color/metal/rough.png
 	-- GRAVOX = { color = "rbxassetid://", metalness = "rbxassetid://", roughness = "rbxassetid://" },  -- GRAVOX_standard_color/metal/rough.png
 	-- NEXUS = { color = "rbxassetid://", metalness = "rbxassetid://", roughness = "rbxassetid://" },  -- NEXUS_standard_color/metal/rough.png
@@ -23,6 +24,58 @@ local okRec, rec = pcall(function() return CHS:TryBeginRecording("SFA Character 
 if not okRec then rec = nil end
 
 local CHARS = {
+	{
+		id = "ECHO", name = "ECHO", rarity = "common", height = 4.6,
+		parts = { -- name, bone, glow, center, fallback colour, material
+			{ "ECHO_Head", "Head", false, { 0, 4.039, -0.022 }, Color3.fromHex("#F4F7FA"), Enum.Material.SmoothPlastic },
+			{ "ECHO_Head_Glow", "Head", true, { 0, 4.391, -0.191 }, Color3.fromHex("#7CFFEA"), Enum.Material.Neon },
+			{ "ECHO_LeftFoot", "LeftFoot", false, { -0.442, 0.188, -0.131 }, Color3.fromHex("#F4F7FA"), Enum.Material.SmoothPlastic },
+			{ "ECHO_LeftHand", "LeftHand", false, { -1.235, 1.756, -0.182 }, Color3.fromHex("#F4F7FA"), Enum.Material.SmoothPlastic },
+			{ "ECHO_LeftLowerArm", "LeftLowerArm", false, { -1.045, 2.233, -0.044 }, Color3.fromHex("#F4F7FA"), Enum.Material.SmoothPlastic },
+			{ "ECHO_LeftLowerLeg", "LeftLowerLeg", false, { -0.422, 0.719, -0.019 }, Color3.fromHex("#F4F7FA"), Enum.Material.SmoothPlastic },
+			{ "ECHO_LeftUpperArm", "LeftUpperArm", false, { -0.797, 2.73, -0 }, Color3.fromHex("#F4F7FA"), Enum.Material.SmoothPlastic },
+			{ "ECHO_LeftUpperLeg", "LeftUpperLeg", false, { -0.427, 1.482, -0.005 }, Color3.fromHex("#F4F7FA"), Enum.Material.SmoothPlastic },
+			{ "ECHO_LowerTorso", "LowerTorso", false, { 0, 1.822, 0.028 }, Color3.fromHex("#F4F7FA"), Enum.Material.SmoothPlastic },
+			{ "ECHO_RightFoot", "RightFoot", false, { 0.442, 0.189, -0.131 }, Color3.fromHex("#F4F7FA"), Enum.Material.SmoothPlastic },
+			{ "ECHO_RightHand", "RightHand", false, { 1.235, 1.753, -0.183 }, Color3.fromHex("#F4F7FA"), Enum.Material.SmoothPlastic },
+			{ "ECHO_RightLowerArm", "RightLowerArm", false, { 1.045, 2.233, -0.044 }, Color3.fromHex("#F4F7FA"), Enum.Material.SmoothPlastic },
+			{ "ECHO_RightLowerLeg", "RightLowerLeg", false, { 0.422, 0.718, -0.019 }, Color3.fromHex("#F4F7FA"), Enum.Material.SmoothPlastic },
+			{ "ECHO_RightUpperArm", "RightUpperArm", false, { 0.793, 2.73, -0 }, Color3.fromHex("#F4F7FA"), Enum.Material.SmoothPlastic },
+			{ "ECHO_RightUpperLeg", "RightUpperLeg", false, { 0.427, 1.484, -0.006 }, Color3.fromHex("#F4F7FA"), Enum.Material.SmoothPlastic },
+			{ "ECHO_UpperTorso", "UpperTorso", false, { 0, 2.393, 0.152 }, Color3.fromHex("#F4F7FA"), Enum.Material.SmoothPlastic },
+			{ "ECHO_UpperTorso_Glow", "UpperTorso", true, { 0, 2.634, 0.129 }, Color3.fromHex("#7CFFEA"), Enum.Material.Neon },
+		},
+		joints = { -- bone, parent, joint position, tail position
+			{ "HumanoidRootPart", nil, { 0, 1.288, -0 }, { 0, 1.84, -0 } },
+			{ "LowerTorso", "HumanoidRootPart", { 0, 1.84, -0 }, { 0, 2.162, -0 } },
+			{ "UpperTorso", "LowerTorso", { 0, 2.162, -0 }, { 0, 3.082, -0 } },
+			{ "Head", "UpperTorso", { 0, 3.082, -0 }, { 0, 4.6, -0 } },
+			{ "LeftUpperArm", "UpperTorso", { -0.69, 2.898, -0 }, { -0.949, 2.411, -0 } },
+			{ "LeftLowerArm", "LeftUpperArm", { -0.949, 2.411, -0 }, { -1.183, 1.971, -0.088 } },
+			{ "LeftHand", "LeftLowerArm", { -1.183, 1.971, -0.088 }, { -1.332, 1.691, -0.144 } },
+			{ "LeftUpperLeg", "LowerTorso", { -0.368, 1.748, -0 }, { -0.396, 1.012, -0.055 } },
+			{ "LeftLowerLeg", "LeftUpperLeg", { -0.396, 1.012, -0.055 }, { -0.423, 0.276, -0 } },
+			{ "LeftFoot", "LeftLowerLeg", { -0.423, 0.276, -0 }, { -0.469, 0.092, -0.53 } },
+			{ "RightUpperArm", "UpperTorso", { 0.69, 2.898, -0 }, { 0.949, 2.411, -0 } },
+			{ "RightLowerArm", "RightUpperArm", { 0.949, 2.411, -0 }, { 1.183, 1.971, -0.088 } },
+			{ "RightHand", "RightLowerArm", { 1.183, 1.971, -0.088 }, { 1.332, 1.691, -0.144 } },
+			{ "RightUpperLeg", "LowerTorso", { 0.368, 1.748, -0 }, { 0.396, 1.012, -0.055 } },
+			{ "RightLowerLeg", "RightUpperLeg", { 0.396, 1.012, -0.055 }, { 0.423, 0.276, -0 } },
+			{ "RightFoot", "RightLowerLeg", { 0.423, 0.276, -0 }, { 0.469, 0.092, -0.53 } },
+		},
+		attachments = {
+			{ "Back", "UpperTorso", { 0, 2.576, 0.552 } },
+			{ "Chest_Reactor", "UpperTorso", { 0, 2.576, -0.46 } },
+			{ "Ground", "HumanoidRootPart", { 0, 0.05, -0 } },
+			{ "Head_Top", "Head", { 0, 4.692, -0 } },
+			{ "LeftFoot", "LeftFoot", { -0.423, -0, 0 } },
+			{ "LeftGrip", "LeftHand", { -1.28, 1.789, -0.124 } },
+			{ "RightFoot", "RightFoot", { 0.423, -0, 0 } },
+			{ "RightGrip", "RightHand", { 1.28, 1.789, -0.124 } },
+			{ "Support_Pulse", "UpperTorso", { 0, 2.576, 0.805 } },
+			{ "Ultimate_Field", "HumanoidRootPart", { 0, 0.05, -0 } },
+		},
+	},
 	{
 		id = "ABYSS_SEEK", name = "ABYSS-SEEK", rarity = "legendary", height = 7.1,
 		parts = { -- name, bone, glow, center, fallback colour, material
