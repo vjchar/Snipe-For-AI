@@ -40,15 +40,15 @@ characters in Blender. No gameplay.
 | G | NEXUS game-ready export | completed (14,986 / 15,000 tris, LODs, atlases, manifest) |
 | Rig prep | R15 armature, clearance check, pose render | completed (test rotations, not animation) |
 | H | Showcase stage + 10 rarity presets | completed |
-| I | Cinematic A render | **pending**: `render_character_cinematic.py A` not yet run |
+| I | Cinematic A render | completed (640x360 preview mp4 + storyboard) |
 | J | NEXUS Stage II prototype | completed (renders in `previews/characters/nexus/s2`) |
-| K | Stage III concept + cinematic E | concept geometry done; **E render pending** |
+| K | Stage III concept + cinematic E | completed (Stage III concept geometry; E preview mp4 + storyboard) |
 | L–Q | Other 7 characters | completed: modeled, full preview sets, rig check, exported; all 8 pass `validate_characters.py` (see CHARACTER_STATUS) |
-| R | All-characters comparison | script written (`render_lineup.py`), **not yet run** |
+| R | All-characters comparison | completed (`lineup_front/hero/silhouette.png`) |
 | S | Validation | completed: all 8 pass |
 | T | Registry, Luau, docs | completed (re-run `gen_luau.py` after the last exports) |
 
-## Next steps, in order
+## Next steps, in order (steps 1-5 done in the Phase 02 session; keep for rebuilds)
 1. (Done: all 8 exported.) To rebuild one character:
    ```bash
    python3 tools/blender/characters/build_character.py <id> --render all --samples 16 --rig --export
@@ -76,6 +76,9 @@ characters in Blender. No gameplay.
 6. Write the final Phase 02 report (section 28 format) and commit.
 
 ## Design review notes (from inspecting renders)
+- **Lineup silhouettes.** DREAMFORGE, GRAVOX, ABYSS-SEEK, ECHO and CLARION are instantly distinct. NEXUS, GEMINIX and
+  PROTOTYPE-01 share the generic humanoid body below the shoulders. A future pass should vary leg and torso
+  proportions per character, not only the helmet, shoulders and back.
 - **NEXUS.** Pauldron domes are now closed. Legs got panel splits. Could still use stronger leg/hip silhouette ideas.
 - **CLARION.** Visor slit is amber; pauldrons read as wide blocks. A softer, more refined pauldron shape is a
   possible polish.

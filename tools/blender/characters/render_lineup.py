@@ -44,7 +44,7 @@ def main():
     W = (n + 1) * GAP
     mid = V((-GAP / 2, 0, 3.8))
     previews.shot(os.path.join(out, "lineup_front.png"), (mid.x, 60, mid.z), mid, ortho=W * 1.02)
-    previews.shot(os.path.join(out, "lineup_hero.png"), (mid.x + 9, 30, 5.5), mid + V((0, 0, -0.3)), 50)
+    previews.shot(os.path.join(out, "lineup_hero.png"), (mid.x + 12, 50, 7.5), mid + V((0, 0, -0.6)), 50)
     previews.silhouette(True)
     previews.shot(os.path.join(out, "lineup_silhouette.png"), (mid.x, 60, mid.z), mid, ortho=W * 1.02)
     previews.silhouette(False)
