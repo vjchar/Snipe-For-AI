@@ -1,0 +1,87 @@
+{
+ "neutral_overlap_pairs": 12,
+ "poses": {
+  "arms_raise_side": [
+   {
+    "pair": [
+     "LeftLowerArm",
+     "UpperTorso"
+    ],
+    "new_tri_overlaps": 55
+   },
+   {
+    "pair": [
+     "RightLowerArm",
+     "UpperTorso"
+    ],
+    "new_tri_overlaps": 55
+   },
+   {
+    "pair": [
+     "LeftHand",
+     "RightHand"
+    ],
+    "new_tri_overlaps": 54
+   },
+   {
+    "pair": [
+     "LeftUpperArm",
+     "UpperTorso"
+    ],
+    "new_tri_overlaps": 28
+   },
+   {
+    "pair": [
+     "RightUpperArm",
+     "UpperTorso"
+    ],
+    "new_tri_overlaps": 28
+   }
+  ],
+  "arms_forward": [],
+  "elbow_bend": [
+   {
+    "pair": [
+     "LeftLowerArm",
+     "LeftUpperArm"
+    ],
+    "new_tri_overlaps": 188
+   },
+   {
+    "pair": [
+     "RightLowerArm",
+     "RightUpperArm"
+    ],
+    "new_tri_overlaps": 188
+   }
+  ],
+  "hip_forward": [],
+  "knee_bend": [
+   {
+    "pair": [
+     "LeftLowerLeg",
+     "LeftUpperLeg"
+    ],
+    "new_tri_overlaps": 202
+   }
+  ],
+  "head_turn": [],
+  "torso_twist": [],
+  "crouch": [
+   {
+    "pair": [
+     "LeftLowerLeg",
+     "LeftUpperLeg"
+    ],
+    "new_tri_overlaps": 179
+   },
+   {
+    "pair": [
+     "RightLowerLeg",
+     "RightUpperLeg"
+    ],
+    "new_tri_overlaps": 179
+   }
+  ]
+ }
+}
