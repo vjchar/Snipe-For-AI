@@ -377,3 +377,4 @@ print(("[SFA] %s setup done: %d parts styled, %d parts not in the manifest, %d i
 if matched == 0 then
 	warn("[SFA] No imported parts were recognised. Make sure the FBX files were imported into Workspace first.")
 end
+return true -- lets this file also run as a ModuleScript: require(game.ServerStorage.SFASetup)
