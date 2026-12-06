@@ -7,3 +7,4 @@ __pycache__/
 documentation/.obsidian/workspace*.json
 documentation/.obsidian/cache
 documentation/.trash/
+assets/previews/characters/**/_tt_*.png
