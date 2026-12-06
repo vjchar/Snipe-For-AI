@@ -1,0 +1,13 @@
+{
+ "neutral_overlap_pairs": 2,
+ "poses": {
+  "arms_raise_side": [],
+  "arms_forward": [],
+  "elbow_bend": [],
+  "hip_forward": [],
+  "knee_bend": [],
+  "head_turn": [],
+  "torso_twist": [],
+  "crouch": []
+ }
+}

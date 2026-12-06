@@ -1,0 +1,2606 @@
+{
+ "id": "ABYSS_SEEK",
+ "tier": "hero",
+ "budget_tris": 15000,
+ "source_tris": 28096,
+ "export_tris": 14986,
+ "decimate_ratio": 0.519,
+ "height_studs": 7.1,
+ "rig_family": "standard_humanoid",
+ "stage": 1,
+ "units": "1 Blender unit = 1 stud; positions in Roblox space (x, z, -y); character faces -Z",
+ "parts": [
+  {
+   "name": "ABYSS_SEEK_Head",
+   "bone": "Head",
+   "glow": false,
+   "file": "ABYSS_SEEK_Head.fbx",
+   "lods": [
+    {
+     "lod": 1,
+     "file": "ABYSS_SEEK_Head_LOD1.fbx",
+     "tris": 444
+    },
+    {
+     "lod": 2,
+     "file": "ABYSS_SEEK_Head_LOD2.fbx",
+     "tris": 194
+    }
+   ],
+   "tris": 890,
+   "center": [
+    0.0,
+    6.717,
+    0.102
+   ],
+   "size": [
+    1.17,
+    1.467,
+    1.488
+   ],
+   "roles": [
+    "armor",
+    "armor2",
+    "dark",
+    "joint",
+    "metal",
+    "trim"
+   ],
+   "roblox_material": "SurfaceAppearance",
+   "asset_id": null
+  },
+  {
+   "name": "ABYSS_SEEK_Head_Glow",
+   "bone": "Head",
+   "glow": true,
+   "file": "ABYSS_SEEK_Head_Glow.fbx",
+   "lods": [],
+   "tris": 392,
+   "center": [
+    0.0,
+    6.601,
+    -0.527
+   ],
+   "size": [
+    0.687,
+    0.318,
+    0.2
+   ],
+   "roles": [
+    "energy",
+    "visor"
+   ],
+   "roblox_material": "Neon",
+   "asset_id": null
+  },
+  {
+   "name": "ABYSS_SEEK_LeftFoot",
+   "bone": "LeftFoot",
+   "glow": false,
+   "file": "ABYSS_SEEK_LeftFoot.fbx",
+   "lods": [
+    {
+     "lod": 1,
+     "file": "ABYSS_SEEK_LeftFoot_LOD1.fbx",
+     "tris": 336
+    },
+    {
+     "lod": 2,
+     "file": "ABYSS_SEEK_LeftFoot_LOD2.fbx",
+     "tris": 148
+    }
+   ],
+   "tris": 674,
+   "center": [
+    -0.698,
+    0.248,
+    -0.183
+   ],
+   "size": [
+    0.535,
+    0.598,
+    1.186
+   ],
+   "roles": [
+    "armor",
+    "body",
+    "dark",
+    "joint",
+    "metal"
+   ],
+   "roblox_material": "SurfaceAppearance",
+   "asset_id": null
+  },
+  {
+   "name": "ABYSS_SEEK_LeftHand",
+   "bone": "LeftHand",
+   "glow": false,
+   "file": "ABYSS_SEEK_LeftHand.fbx",
+   "lods": [
+    {
+     "lod": 1,
+     "file": "ABYSS_SEEK_LeftHand_LOD1.fbx",
+     "tris": 252
+    },
+    {
+     "lod": 2,
+     "file": "ABYSS_SEEK_LeftHand_LOD2.fbx",
+     "tris": 110
+    }
+   ],
+   "tris": 504,
+   "center": [
+    -2.554,
+    3.536,
+    -0.302
+   ],
+   "size": [
+    0.391,
+    0.73,
+    0.464
+   ],
+   "roles": [
+    "armor",
+    "body",
+    "joint",
+    "metal"
+   ],
+   "roblox_material": "SurfaceAppearance",
+   "asset_id": null
+  },
+  {
+   "name": "ABYSS_SEEK_LeftLowerArm",
+   "bone": "LeftLowerArm",
+   "glow": false,
+   "file": "ABYSS_SEEK_LeftLowerArm.fbx",
+   "lods": [
+    {
+     "lod": 1,
+     "file": "ABYSS_SEEK_LeftLowerArm_LOD1.fbx",
+     "tris": 270
+    },
+    {
+     "lod": 2,
+     "file": "ABYSS_SEEK_LeftLowerArm_LOD2.fbx",
+     "tris": 118
+    }
+   ],
+   "tris": 540,
+   "center": [
+    -2.243,
+    4.293,
+    0.112
+   ],
+   "size": [
+    1.201,
+    1.26,
+    1.017
+   ],
+   "roles": [
+    "armor",
+    "body",
+    "joint",
+    "metal"
+   ],
+   "roblox_material": "SurfaceAppearance",
+   "asset_id": null
+  },
+  {
+   "name": "ABYSS_SEEK_LeftLowerLeg",
+   "bone": "LeftLowerLeg",
+   "glow": false,
+   "file": "ABYSS_SEEK_LeftLowerLeg.fbx",
+   "lods": [
+    {
+     "lod": 1,
+     "file": "ABYSS_SEEK_LeftLowerLeg_LOD1.fbx",
+     "tris": 442
+    },
+    {
+     "lod": 2,
+     "file": "ABYSS_SEEK_LeftLowerLeg_LOD2.fbx",
+     "tris": 194
+    }
+   ],
+   "tris": 884,
+   "center": [
+    -0.658,
+    1.327,
+    -0.042
+   ],
+   "size": [
+    0.721,
+    1.89,
+    0.682
+   ],
+   "roles": [
+    "armor",
+    "body",
+    "joint",
+    "metal"
+   ],
+   "roblox_material": "SurfaceAppearance",
+   "asset_id": null
+  },
+  {
+   "name": "ABYSS_SEEK_LeftUpperArm",
+   "bone": "LeftUpperArm",
+   "glow": false,
+   "file": "ABYSS_SEEK_LeftUpperArm.fbx",
+   "lods": [
+    {
+     "lod": 1,
+     "file": "ABYSS_SEEK_LeftUpperArm_LOD1.fbx",
+     "tris": 488
+    },
+    {
+     "lod": 2,
+     "file": "ABYSS_SEEK_LeftUpperArm_LOD2.fbx",
+     "tris": 214
+    }
+   ],
+   "tris": 978,
+   "center": [
+    -1.485,
+    5.259,
+    -0.0
+   ],
+   "size": [
+    1.055,
+    1.325,
+    0.79
+   ],
+   "roles": [
+    "armor",
+    "body",
+    "joint",
+    "metal"
+   ],
+   "roblox_material": "SurfaceAppearance",
+   "asset_id": null
+  },
+  {
+   "name": "ABYSS_SEEK_LeftUpperLeg",
+   "bone": "LeftUpperLeg",
+   "glow": false,
+   "file": "ABYSS_SEEK_LeftUpperLeg.fbx",
+   "lods": [
+    {
+     "lod": 1,
+     "file": "ABYSS_SEEK_LeftUpperLeg_LOD1.fbx",
+     "tris": 402
+    },
+    {
+     "lod": 2,
+     "file": "ABYSS_SEEK_LeftUpperLeg_LOD2.fbx",
+     "tris": 176
+    }
+   ],
+   "tris": 806,
+   "center": [
+    -0.65,
+    2.848,
+    -0.009
+   ],
+   "size": [
+    0.746,
+    1.674,
+    0.813
+   ],
+   "roles": [
+    "armor",
+    "armor2",
+    "body",
+    "joint"
+   ],
+   "roblox_material": "SurfaceAppearance",
+   "asset_id": null
+  },
+  {
+   "name": "ABYSS_SEEK_LowerTorso",
+   "bone": "LowerTorso",
+   "glow": false,
+   "file": "ABYSS_SEEK_LowerTorso.fbx",
+   "lods": [
+    {
+     "lod": 1,
+     "file": "ABYSS_SEEK_LowerTorso_LOD1.fbx",
+     "tris": 678
+    },
+    {
+     "lod": 2,
+     "file": "ABYSS_SEEK_LowerTorso_LOD2.fbx",
+     "tris": 298
+    }
+   ],
+   "tris": 1356,
+   "center": [
+    0.0,
+    3.503,
+    0.043
+   ],
+   "size": [
+    1.669,
+    0.972,
+    1.157
+   ],
+   "roles": [
+    "armor",
+    "armor2",
+    "metal"
+   ],
+   "roblox_material": "SurfaceAppearance",
+   "asset_id": null
+  },
+  {
+   "name": "ABYSS_SEEK_RightFoot",
+   "bone": "RightFoot",
+   "glow": false,
+   "file": "ABYSS_SEEK_RightFoot.fbx",
+   "lods": [
+    {
+     "lod": 1,
+     "file": "ABYSS_SEEK_RightFoot_LOD1.fbx",
+     "tris": 336
+    },
+    {
+     "lod": 2,
+     "file": "ABYSS_SEEK_RightFoot_LOD2.fbx",
+     "tris": 148
+    }
+   ],
+   "tris": 674,
+   "center": [
+    0.698,
+    0.248,
+    -0.183
+   ],
+   "size": [
+    0.535,
+    0.598,
+    1.186
+   ],
+   "roles": [
+    "armor",
+    "body",
+    "dark",
+    "joint",
+    "metal"
+   ],
+   "roblox_material": "SurfaceAppearance",
+   "asset_id": null
+  },
+  {
+   "name": "ABYSS_SEEK_RightHand",
+   "bone": "RightHand",
+   "glow": false,
+   "file": "ABYSS_SEEK_RightHand.fbx",
+   "lods": [
+    {
+     "lod": 1,
+     "file": "ABYSS_SEEK_RightHand_LOD1.fbx",
+     "tris": 252
+    },
+    {
+     "lod": 2,
+     "file": "ABYSS_SEEK_RightHand_LOD2.fbx",
+     "tris": 110
+    }
+   ],
+   "tris": 504,
+   "center": [
+    2.554,
+    3.536,
+    -0.302
+   ],
+   "size": [
+    0.391,
+    0.73,
+    0.464
+   ],
+   "roles": [
+    "armor",
+    "body",
+    "joint",
+    "metal"
+   ],
+   "roblox_material": "SurfaceAppearance",
+   "asset_id": null
+  },
+  {
+   "name": "ABYSS_SEEK_RightLowerArm",
+   "bone": "RightLowerArm",
+   "glow": false,
+   "file": "ABYSS_SEEK_RightLowerArm.fbx",
+   "lods": [
+    {
+     "lod": 1,
+     "file": "ABYSS_SEEK_RightLowerArm_LOD1.fbx",
+     "tris": 270
+    },
+    {
+     "lod": 2,
+     "file": "ABYSS_SEEK_RightLowerArm_LOD2.fbx",
+     "tris": 118
+    }
+   ],
+   "tris": 540,
+   "center": [
+    2.243,
+    4.293,
+    0.112
+   ],
+   "size": [
+    1.201,
+    1.26,
+    1.017
+   ],
+   "roles": [
+    "armor",
+    "body",
+    "joint",
+    "metal"
+   ],
+   "roblox_material": "SurfaceAppearance",
+   "asset_id": null
+  },
+  {
+   "name": "ABYSS_SEEK_RightLowerLeg",
+   "bone": "RightLowerLeg",
+   "glow": false,
+   "file": "ABYSS_SEEK_RightLowerLeg.fbx",
+   "lods": [
+    {
+     "lod": 1,
+     "file": "ABYSS_SEEK_RightLowerLeg_LOD1.fbx",
+     "tris": 442
+    },
+    {
+     "lod": 2,
+     "file": "ABYSS_SEEK_RightLowerLeg_LOD2.fbx",
+     "tris": 194
+    }
+   ],
+   "tris": 884,
+   "center": [
+    0.658,
+    1.327,
+    -0.042
+   ],
+   "size": [
+    0.721,
+    1.89,
+    0.682
+   ],
+   "roles": [
+    "armor",
+    "body",
+    "joint",
+    "metal"
+   ],
+   "roblox_material": "SurfaceAppearance",
+   "asset_id": null
+  },
+  {
+   "name": "ABYSS_SEEK_RightUpperArm",
+   "bone": "RightUpperArm",
+   "glow": false,
+   "file": "ABYSS_SEEK_RightUpperArm.fbx",
+   "lods": [
+    {
+     "lod": 1,
+     "file": "ABYSS_SEEK_RightUpperArm_LOD1.fbx",
+     "tris": 488
+    },
+    {
+     "lod": 2,
+     "file": "ABYSS_SEEK_RightUpperArm_LOD2.fbx",
+     "tris": 214
+    }
+   ],
+   "tris": 978,
+   "center": [
+    1.485,
+    5.259,
+    -0.0
+   ],
+   "size": [
+    1.055,
+    1.325,
+    0.79
+   ],
+   "roles": [
+    "armor",
+    "body",
+    "joint",
+    "metal"
+   ],
+   "roblox_material": "SurfaceAppearance",
+   "asset_id": null
+  },
+  {
+   "name": "ABYSS_SEEK_RightUpperLeg",
+   "bone": "RightUpperLeg",
+   "glow": false,
+   "file": "ABYSS_SEEK_RightUpperLeg.fbx",
+   "lods": [
+    {
+     "lod": 1,
+     "file": "ABYSS_SEEK_RightUpperLeg_LOD1.fbx",
+     "tris": 402
+    },
+    {
+     "lod": 2,
+     "file": "ABYSS_SEEK_RightUpperLeg_LOD2.fbx",
+     "tris": 176
+    }
+   ],
+   "tris": 806,
+   "center": [
+    0.65,
+    2.848,
+    -0.009
+   ],
+   "size": [
+    0.746,
+    1.674,
+    0.813
+   ],
+   "roles": [
+    "armor",
+    "armor2",
+    "body",
+    "joint"
+   ],
+   "roblox_material": "SurfaceAppearance",
+   "asset_id": null
+  },
+  {
+   "name": "ABYSS_SEEK_UpperTorso",
+   "bone": "UpperTorso",
+   "glow": false,
+   "file": "ABYSS_SEEK_UpperTorso.fbx",
+   "lods": [
+    {
+     "lod": 1,
+     "file": "ABYSS_SEEK_UpperTorso_LOD1.fbx",
+     "tris": 1540
+    },
+    {
+     "lod": 2,
+     "file": "ABYSS_SEEK_UpperTorso_LOD2.fbx",
+     "tris": 676
+    }
+   ],
+   "tris": 3080,
+   "center": [
+    0.0,
+    5.67,
+    0.264
+   ],
+   "size": [
+    1.775,
+    4.667,
+    2.41
+   ],
+   "roles": [
+    "armor",
+    "armor2",
+    "body",
+    "metal",
+    "trim"
+   ],
+   "roblox_material": "SurfaceAppearance",
+   "asset_id": null
+  },
+  {
+   "name": "ABYSS_SEEK_UpperTorso_Glow",
+   "bone": "UpperTorso",
+   "glow": true,
+   "file": "ABYSS_SEEK_UpperTorso_Glow.fbx",
+   "lods": [],
+   "tris": 496,
+   "center": [
+    0.0,
+    6.07,
+    -0.449
+   ],
+   "size": [
+    1.619,
+    2.883,
+    1.204
+   ],
+   "roles": [
+    "energy"
+   ],
+   "roblox_material": "Neon",
+   "asset_id": null
+  }
+ ],
+ "joints": [
+  {
+   "bone": "HumanoidRootPart",
+   "parent": null,
+   "joint": [
+    0.0,
+    2.698,
+    -0.0
+   ],
+   "tail": [
+    0.0,
+    3.55,
+    -0.0
+   ]
+  },
+  {
+   "bone": "LowerTorso",
+   "parent": "HumanoidRootPart",
+   "joint": [
+    0.0,
+    3.55,
+    -0.0
+   ],
+   "tail": [
+    0.0,
+    4.154,
+    -0.0
+   ]
+  },
+  {
+   "bone": "UpperTorso",
+   "parent": "LowerTorso",
+   "joint": [
+    0.0,
+    4.154,
+    -0.0
+   ],
+   "tail": [
+    0.0,
+    6.07,
+    -0.0
+   ]
+  },
+  {
+   "bone": "Head",
+   "parent": "UpperTorso",
+   "joint": [
+    0.0,
+    6.07,
+    -0.0
+   ],
+   "tail": [
+    0.0,
+    7.1,
+    -0.0
+   ]
+  },
+  {
+   "bone": "LeftUpperArm",
+   "parent": "UpperTorso",
+   "joint": [
+    -1.193,
+    5.68,
+    -0.0
+   ],
+   "tail": [
+    -1.868,
+    4.679,
+    -0.0
+   ]
+  },
+  {
+   "bone": "LeftLowerArm",
+   "parent": "LeftUpperArm",
+   "joint": [
+    -1.868,
+    4.679,
+    -0.0
+   ],
+   "tail": [
+    -2.474,
+    3.781,
+    -0.191
+   ]
+  },
+  {
+   "bone": "LeftHand",
+   "parent": "LeftLowerArm",
+   "joint": [
+    -2.474,
+    3.781,
+    -0.191
+   ],
+   "tail": [
+    -2.806,
+    3.288,
+    -0.296
+   ]
+  },
+  {
+   "bone": "LeftUpperLeg",
+   "parent": "LowerTorso",
+   "joint": [
+    -0.582,
+    3.408,
+    -0.0
+   ],
+   "tail": [
+    -0.625,
+    2.023,
+    -0.085
+   ]
+  },
+  {
+   "bone": "LeftLowerLeg",
+   "parent": "LeftUpperLeg",
+   "joint": [
+    -0.625,
+    2.023,
+    -0.085
+   ],
+   "tail": [
+    -0.667,
+    0.391,
+    -0.0
+   ]
+  },
+  {
+   "bone": "LeftFoot",
+   "parent": "LeftLowerLeg",
+   "joint": [
+    -0.667,
+    0.391,
+    -0.0
+   ],
+   "tail": [
+    -0.738,
+    0.142,
+    -0.767
+   ]
+  },
+  {
+   "bone": "RightUpperArm",
+   "parent": "UpperTorso",
+   "joint": [
+    1.193,
+    5.68,
+    -0.0
+   ],
+   "tail": [
+    1.868,
+    4.679,
+    -0.0
+   ]
+  },
+  {
+   "bone": "RightLowerArm",
+   "parent": "RightUpperArm",
+   "joint": [
+    1.868,
+    4.679,
+    -0.0
+   ],
+   "tail": [
+    2.474,
+    3.781,
+    -0.191
+   ]
+  },
+  {
+   "bone": "RightHand",
+   "parent": "RightLowerArm",
+   "joint": [
+    2.474,
+    3.781,
+    -0.191
+   ],
+   "tail": [
+    2.806,
+    3.288,
+    -0.296
+   ]
+  },
+  {
+   "bone": "RightUpperLeg",
+   "parent": "LowerTorso",
+   "joint": [
+    0.582,
+    3.408,
+    -0.0
+   ],
+   "tail": [
+    0.625,
+    2.023,
+    -0.085
+   ]
+  },
+  {
+   "bone": "RightLowerLeg",
+   "parent": "RightUpperLeg",
+   "joint": [
+    0.625,
+    2.023,
+    -0.085
+   ],
+   "tail": [
+    0.667,
+    0.391,
+    -0.0
+   ]
+  },
+  {
+   "bone": "RightFoot",
+   "parent": "RightLowerLeg",
+   "joint": [
+    0.667,
+    0.391,
+    -0.0
+   ],
+   "tail": [
+    0.738,
+    0.142,
+    -0.767
+   ]
+  }
+ ],
+ "attachments": [
+  {
+   "name": "Back",
+   "bone": "UpperTorso",
+   "purpose": "back VFX / evolution modules",
+   "position": [
+    0.0,
+    4.97,
+    0.852
+   ]
+  },
+  {
+   "name": "Chest_Reactor",
+   "bone": "UpperTorso",
+   "purpose": "reactor VFX / ability charge",
+   "position": [
+    0.0,
+    4.97,
+    -0.71
+   ]
+  },
+  {
+   "name": "Ground",
+   "bone": "HumanoidRootPart",
+   "purpose": "ground effects / ultimate decal",
+   "position": [
+    0.0,
+    0.05,
+    -0.0
+   ]
+  },
+  {
+   "name": "Head_Top",
+   "bone": "Head",
+   "purpose": "overhead UI / nameplate",
+   "position": [
+    0.0,
+    7.242,
+    -0.0
+   ]
+  },
+  {
+   "name": "LeftFoot",
+   "bone": "LeftFoot",
+   "purpose": "footstep VFX",
+   "position": [
+    -0.667,
+    -0.0,
+    -0.0
+   ]
+  },
+  {
+   "name": "LeftGrip",
+   "bone": "LeftHand",
+   "purpose": "weapon grip",
+   "position": [
+    -2.69,
+    3.461,
+    -0.259
+   ]
+  },
+  {
+   "name": "Lure",
+   "bone": "UpperTorso",
+   "purpose": "sensor lure (DEEP NEURAL ANALYSIS scan origin)",
+   "position": [
+    0.0,
+    7.526,
+    -0.852
+   ]
+  },
+  {
+   "name": "RightFoot",
+   "bone": "RightFoot",
+   "purpose": "footstep VFX",
+   "position": [
+    0.667,
+    -0.0,
+    -0.0
+   ]
+  },
+  {
+   "name": "RightGrip",
+   "bone": "RightHand",
+   "purpose": "weapon grip",
+   "position": [
+    2.69,
+    3.461,
+    -0.259
+   ]
+  },
+  {
+   "name": "Ultimate_Field",
+   "bone": "HumanoidRootPart",
+   "purpose": "DEEP NEURAL ANALYSIS scan sphere",
+   "position": [
+    0.0,
+    0.05,
+    -0.0
+   ],
+   "radius": 30
+  }
+ ],
+ "collision": [
+  {
+   "name": "COL_ABYSS_SEEK_LowerTorso",
+   "bone": "LowerTorso",
+   "center": [
+    0.0,
+    3.852,
+    -0.0
+   ],
+   "axis": [
+    0.0,
+    1.0,
+    -0.0
+   ],
+   "size": [
+    1.562,
+    0.994,
+    1.562
+   ]
+  },
+  {
+   "name": "COL_ABYSS_SEEK_UpperTorso",
+   "bone": "UpperTorso",
+   "center": [
+    0.0,
+    5.112,
+    -0.0
+   ],
+   "axis": [
+    0.0,
+    1.0,
+    -0.0
+   ],
+   "size": [
+    1.988,
+    2.414,
+    1.988
+   ]
+  },
+  {
+   "name": "COL_ABYSS_SEEK_Head",
+   "bone": "Head",
+   "center": [
+    0.0,
+    6.585,
+    -0.0
+   ],
+   "axis": [
+    0.0,
+    1.0,
+    -0.0
+   ],
+   "size": [
+    1.065,
+    1.296,
+    1.065
+   ]
+  },
+  {
+   "name": "COL_ABYSS_SEEK_LeftUpperArm",
+   "bone": "LeftUpperArm",
+   "center": [
+    -1.53,
+    5.18,
+    -0.0
+   ],
+   "axis": [
+    -0.559,
+    -0.829,
+    -0.0
+   ],
+   "size": [
+    0.71,
+    1.385,
+    0.71
+   ]
+  },
+  {
+   "name": "COL_ABYSS_SEEK_LeftLowerArm",
+   "bone": "LeftLowerArm",
+   "center": [
+    -2.171,
+    4.23,
+    -0.096
+   ],
+   "axis": [
+    -0.551,
+    -0.816,
+    -0.174
+   ],
+   "size": [
+    0.639,
+    1.26,
+    0.639
+   ]
+  },
+  {
+   "name": "COL_ABYSS_SEEK_LeftHand",
+   "bone": "LeftHand",
+   "center": [
+    -2.64,
+    3.534,
+    -0.243
+   ],
+   "axis": [
+    -0.551,
+    -0.816,
+    -0.174
+   ],
+   "size": [
+    0.497,
+    0.728,
+    0.497
+   ]
+  },
+  {
+   "name": "COL_ABYSS_SEEK_LeftUpperLeg",
+   "bone": "LeftUpperLeg",
+   "center": [
+    -0.604,
+    2.716,
+    -0.043
+   ],
+   "axis": [
+    -0.031,
+    -0.998,
+    -0.061
+   ],
+   "size": [
+    0.852,
+    1.601,
+    0.852
+   ]
+  },
+  {
+   "name": "COL_ABYSS_SEEK_LeftLowerLeg",
+   "bone": "LeftLowerLeg",
+   "center": [
+    -0.646,
+    1.207,
+    -0.043
+   ],
+   "axis": [
+    -0.026,
+    -0.998,
+    0.052
+   ],
+   "size": [
+    0.71,
+    1.813,
+    0.71
+   ]
+  },
+  {
+   "name": "COL_ABYSS_SEEK_LeftFoot",
+   "bone": "LeftFoot",
+   "center": [
+    -0.703,
+    0.266,
+    -0.383
+   ],
+   "axis": [
+    -0.088,
+    -0.307,
+    -0.948
+   ],
+   "size": [
+    0.639,
+    0.969,
+    0.639
+   ]
+  },
+  {
+   "name": "COL_ABYSS_SEEK_RightUpperArm",
+   "bone": "RightUpperArm",
+   "center": [
+    1.53,
+    5.18,
+    -0.0
+   ],
+   "axis": [
+    0.559,
+    -0.829,
+    -0.0
+   ],
+   "size": [
+    0.71,
+    1.385,
+    0.71
+   ]
+  },
+  {
+   "name": "COL_ABYSS_SEEK_RightLowerArm",
+   "bone": "RightLowerArm",
+   "center": [
+    2.171,
+    4.23,
+    -0.096
+   ],
+   "axis": [
+    0.551,
+    -0.816,
+    -0.174
+   ],
+   "size": [
+    0.639,
+    1.26,
+    0.639
+   ]
+  },
+  {
+   "name": "COL_ABYSS_SEEK_RightHand",
+   "bone": "RightHand",
+   "center": [
+    2.64,
+    3.534,
+    -0.243
+   ],
+   "axis": [
+    0.551,
+    -0.816,
+    -0.174
+   ],
+   "size": [
+    0.497,
+    0.728,
+    0.497
+   ]
+  },
+  {
+   "name": "COL_ABYSS_SEEK_RightUpperLeg",
+   "bone": "RightUpperLeg",
+   "center": [
+    0.604,
+    2.716,
+    -0.043
+   ],
+   "axis": [
+    0.031,
+    -0.998,
+    -0.061
+   ],
+   "size": [
+    0.852,
+    1.601,
+    0.852
+   ]
+  },
+  {
+   "name": "COL_ABYSS_SEEK_RightLowerLeg",
+   "bone": "RightLowerLeg",
+   "center": [
+    0.646,
+    1.207,
+    -0.043
+   ],
+   "axis": [
+    0.026,
+    -0.998,
+    0.052
+   ],
+   "size": [
+    0.71,
+    1.813,
+    0.71
+   ]
+  },
+  {
+   "name": "COL_ABYSS_SEEK_RightFoot",
+   "bone": "RightFoot",
+   "center": [
+    0.703,
+    0.266,
+    -0.383
+   ],
+   "axis": [
+    0.088,
+    -0.307,
+    -0.948
+   ],
+   "size": [
+    0.639,
+    0.969,
+    0.639
+   ]
+  }
+ ],
+ "textures": {
+  "celestial": {
+   "color": "ABYSS_SEEK_celestial_color.png",
+   "metalness": "ABYSS_SEEK_celestial_metal.png",
+   "roughness": "ABYSS_SEEK_celestial_rough.png"
+  },
+  "chrome": {
+   "color": "ABYSS_SEEK_chrome_color.png",
+   "metalness": "ABYSS_SEEK_chrome_metal.png",
+   "roughness": "ABYSS_SEEK_chrome_rough.png"
+  },
+  "corrupted": {
+   "color": "ABYSS_SEEK_corrupted_color.png",
+   "metalness": "ABYSS_SEEK_corrupted_metal.png",
+   "roughness": "ABYSS_SEEK_corrupted_rough.png"
+  },
+  "glitched": {
+   "color": "ABYSS_SEEK_glitched_color.png",
+   "metalness": "ABYSS_SEEK_glitched_metal.png",
+   "roughness": "ABYSS_SEEK_glitched_rough.png"
+  },
+  "golden": {
+   "color": "ABYSS_SEEK_golden_color.png",
+   "metalness": "ABYSS_SEEK_golden_metal.png",
+   "roughness": "ABYSS_SEEK_golden_rough.png"
+  },
+  "neon": {
+   "color": "ABYSS_SEEK_neon_color.png",
+   "metalness": "ABYSS_SEEK_neon_metal.png",
+   "roughness": "ABYSS_SEEK_neon_rough.png"
+  },
+  "quantum": {
+   "color": "ABYSS_SEEK_quantum_color.png",
+   "metalness": "ABYSS_SEEK_quantum_metal.png",
+   "roughness": "ABYSS_SEEK_quantum_rough.png"
+  },
+  "singularity": {
+   "color": "ABYSS_SEEK_singularity_color.png",
+   "metalness": "ABYSS_SEEK_singularity_metal.png",
+   "roughness": "ABYSS_SEEK_singularity_rough.png"
+  },
+  "standard": {
+   "color": "ABYSS_SEEK_standard_color.png",
+   "metalness": "ABYSS_SEEK_standard_metal.png",
+   "roughness": "ABYSS_SEEK_standard_rough.png"
+  }
+ },
+ "materials": {
+  "celestial": {
+   "armor": {
+    "library": "celestial",
+    "hex": "#F7F4FF",
+    "roblox": "SurfaceAppearance",
+    "metalness": 0.4,
+    "roughness": 0.18,
+    "glow": false,
+    "atlas_cell": [
+     0,
+     0
+    ]
+   },
+   "armor2": {
+    "library": "celestial",
+    "hex": "#F7F4FF",
+    "roblox": "SurfaceAppearance",
+    "metalness": 0.4,
+    "roughness": 0.18,
+    "glow": false,
+    "atlas_cell": [
+     1,
+     0
+    ]
+   },
+   "metal": {
+    "library": "polished",
+    "hex": "#E8D9A8",
+    "roblox": "SurfaceAppearance",
+    "metalness": 1.0,
+    "roughness": 0.12,
+    "glow": false,
+    "atlas_cell": [
+     2,
+     0
+    ]
+   },
+   "body": {
+    "library": "graphite",
+    "hex": "#081322",
+    "roblox": "SurfaceAppearance",
+    "metalness": 0.25,
+    "roughness": 0.48,
+    "glow": false,
+    "atlas_cell": [
+     3,
+     0
+    ]
+   },
+   "joint": {
+    "library": "joint",
+    "hex": "#152740",
+    "roblox": "SurfaceAppearance",
+    "metalness": 0.6,
+    "roughness": 0.55,
+    "glow": false,
+    "atlas_cell": [
+     0,
+     1
+    ]
+   },
+   "accent": {
+    "library": "energy",
+    "hex": "#BFD6FF",
+    "roblox": "Neon",
+    "metalness": 0.0,
+    "roughness": 0.0,
+    "glow": true,
+    "atlas_cell": [
+     1,
+     1
+    ]
+   },
+   "energy": {
+    "library": "energy",
+    "hex": "#BFD6FF",
+    "roblox": "Neon",
+    "metalness": 0.0,
+    "roughness": 0.0,
+    "glow": true,
+    "atlas_cell": [
+     2,
+     1
+    ]
+   },
+   "visor": {
+    "library": "visor",
+    "hex": "#BFD6FF",
+    "roblox": "Neon",
+    "metalness": 0.0,
+    "roughness": 0.0,
+    "glow": true,
+    "atlas_cell": [
+     3,
+     1
+    ]
+   },
+   "holo": {
+    "library": "holo",
+    "hex": "#7FE9FF",
+    "roblox": "ForceField",
+    "metalness": 0.0,
+    "roughness": 0.0,
+    "glow": true,
+    "atlas_cell": [
+     0,
+     2
+    ]
+   },
+   "crystal": {
+    "library": "crystal",
+    "hex": "#9FF6FF",
+    "roblox": "Glass",
+    "metalness": 0.0,
+    "roughness": 0.05,
+    "glow": false,
+    "atlas_cell": [
+     1,
+     2
+    ]
+   },
+   "dark": {
+    "library": "graphite",
+    "hex": "#04080F",
+    "roblox": "SurfaceAppearance",
+    "metalness": 0.25,
+    "roughness": 0.48,
+    "glow": false,
+    "atlas_cell": [
+     2,
+     2
+    ]
+   },
+   "trim": {
+    "library": "polished",
+    "hex": "#E8D9A8",
+    "roblox": "SurfaceAppearance",
+    "metalness": 1.0,
+    "roughness": 0.12,
+    "glow": false,
+    "atlas_cell": [
+     3,
+     2
+    ]
+   }
+  },
+  "chrome": {
+   "armor": {
+    "library": "polished",
+    "hex": "#D9DEE5",
+    "roblox": "SurfaceAppearance",
+    "metalness": 1.0,
+    "roughness": 0.12,
+    "glow": false,
+    "atlas_cell": [
+     0,
+     0
+    ]
+   },
+   "armor2": {
+    "library": "polished",
+    "hex": "#D9DEE5",
+    "roblox": "SurfaceAppearance",
+    "metalness": 1.0,
+    "roughness": 0.12,
+    "glow": false,
+    "atlas_cell": [
+     1,
+     0
+    ]
+   },
+   "metal": {
+    "library": "polished",
+    "hex": "#8E98A4",
+    "roblox": "SurfaceAppearance",
+    "metalness": 1.0,
+    "roughness": 0.12,
+    "glow": false,
+    "atlas_cell": [
+     2,
+     0
+    ]
+   },
+   "body": {
+    "library": "graphite",
+    "hex": "#081322",
+    "roblox": "SurfaceAppearance",
+    "metalness": 0.25,
+    "roughness": 0.48,
+    "glow": false,
+    "atlas_cell": [
+     3,
+     0
+    ]
+   },
+   "joint": {
+    "library": "joint",
+    "hex": "#152740",
+    "roblox": "SurfaceAppearance",
+    "metalness": 0.6,
+    "roughness": 0.55,
+    "glow": false,
+    "atlas_cell": [
+     0,
+     1
+    ]
+   },
+   "accent": {
+    "library": "polished",
+    "hex": "#8E98A4",
+    "roblox": "SurfaceAppearance",
+    "metalness": 1.0,
+    "roughness": 0.12,
+    "glow": false,
+    "atlas_cell": [
+     1,
+     1
+    ]
+   },
+   "energy": {
+    "library": "energy",
+    "hex": "#29E6FF",
+    "roblox": "Neon",
+    "metalness": 0.0,
+    "roughness": 0.0,
+    "glow": true,
+    "atlas_cell": [
+     2,
+     1
+    ]
+   },
+   "visor": {
+    "library": "visor",
+    "hex": "#5CF2FF",
+    "roblox": "Neon",
+    "metalness": 0.0,
+    "roughness": 0.0,
+    "glow": true,
+    "atlas_cell": [
+     3,
+     1
+    ]
+   },
+   "holo": {
+    "library": "holo",
+    "hex": "#7FE9FF",
+    "roblox": "ForceField",
+    "metalness": 0.0,
+    "roughness": 0.0,
+    "glow": true,
+    "atlas_cell": [
+     0,
+     2
+    ]
+   },
+   "crystal": {
+    "library": "crystal",
+    "hex": "#9FF6FF",
+    "roblox": "Glass",
+    "metalness": 0.0,
+    "roughness": 0.05,
+    "glow": false,
+    "atlas_cell": [
+     1,
+     2
+    ]
+   },
+   "dark": {
+    "library": "graphite",
+    "hex": "#04080F",
+    "roblox": "SurfaceAppearance",
+    "metalness": 0.25,
+    "roughness": 0.48,
+    "glow": false,
+    "atlas_cell": [
+     2,
+     2
+    ]
+   },
+   "trim": {
+    "library": "polished",
+    "hex": "#D9DEE5",
+    "roblox": "SurfaceAppearance",
+    "metalness": 1.0,
+    "roughness": 0.12,
+    "glow": false,
+    "atlas_cell": [
+     3,
+     2
+    ]
+   }
+  },
+  "corrupted": {
+   "armor": {
+    "library": "corrupted",
+    "hex": "#2A2230",
+    "roblox": "SurfaceAppearance",
+    "metalness": 0.7,
+    "roughness": 0.4,
+    "glow": false,
+    "atlas_cell": [
+     0,
+     0
+    ]
+   },
+   "armor2": {
+    "library": "corrupted",
+    "hex": "#2A2230",
+    "roblox": "SurfaceAppearance",
+    "metalness": 0.7,
+    "roughness": 0.4,
+    "glow": false,
+    "atlas_cell": [
+     1,
+     0
+    ]
+   },
+   "metal": {
+    "library": "damaged",
+    "hex": "#3B3540",
+    "roblox": "SurfaceAppearance",
+    "metalness": 0.8,
+    "roughness": 0.62,
+    "glow": false,
+    "atlas_cell": [
+     2,
+     0
+    ]
+   },
+   "body": {
+    "library": "damaged",
+    "hex": "#3B3540",
+    "roblox": "SurfaceAppearance",
+    "metalness": 0.8,
+    "roughness": 0.62,
+    "glow": false,
+    "atlas_cell": [
+     3,
+     0
+    ]
+   },
+   "joint": {
+    "library": "damaged",
+    "hex": "#3B3540",
+    "roblox": "SurfaceAppearance",
+    "metalness": 0.8,
+    "roughness": 0.62,
+    "glow": false,
+    "atlas_cell": [
+     0,
+     1
+    ]
+   },
+   "accent": {
+    "library": "energy",
+    "hex": "#B03CFF",
+    "roblox": "Neon",
+    "metalness": 0.0,
+    "roughness": 0.0,
+    "glow": true,
+    "atlas_cell": [
+     1,
+     1
+    ]
+   },
+   "energy": {
+    "library": "energy",
+    "hex": "#B03CFF",
+    "roblox": "Neon",
+    "metalness": 0.0,
+    "roughness": 0.0,
+    "glow": true,
+    "atlas_cell": [
+     2,
+     1
+    ]
+   },
+   "visor": {
+    "library": "visor",
+    "hex": "#B03CFF",
+    "roblox": "Neon",
+    "metalness": 0.0,
+    "roughness": 0.0,
+    "glow": true,
+    "atlas_cell": [
+     3,
+     1
+    ]
+   },
+   "holo": {
+    "library": "holo",
+    "hex": "#7FE9FF",
+    "roblox": "ForceField",
+    "metalness": 0.0,
+    "roughness": 0.0,
+    "glow": true,
+    "atlas_cell": [
+     0,
+     2
+    ]
+   },
+   "crystal": {
+    "library": "crystal",
+    "hex": "#9FF6FF",
+    "roblox": "Glass",
+    "metalness": 0.0,
+    "roughness": 0.05,
+    "glow": false,
+    "atlas_cell": [
+     1,
+     2
+    ]
+   },
+   "dark": {
+    "library": "graphite",
+    "hex": "#04080F",
+    "roblox": "SurfaceAppearance",
+    "metalness": 0.25,
+    "roughness": 0.48,
+    "glow": false,
+    "atlas_cell": [
+     2,
+     2
+    ]
+   },
+   "trim": {
+    "library": "damaged",
+    "hex": "#3B3540",
+    "roblox": "SurfaceAppearance",
+    "metalness": 0.8,
+    "roughness": 0.62,
+    "glow": false,
+    "atlas_cell": [
+     3,
+     2
+    ]
+   }
+  },
+  "glitched": {
+   "armor": {
+    "library": "ceramic",
+    "hex": "#163A6B",
+    "roblox": "SurfaceAppearance",
+    "metalness": 0.0,
+    "roughness": 0.3,
+    "glow": false,
+    "atlas_cell": [
+     0,
+     0
+    ]
+   },
+   "armor2": {
+    "library": "holo",
+    "hex": "#4DF2FF",
+    "roblox": "ForceField",
+    "metalness": 0.0,
+    "roughness": 0.0,
+    "glow": true,
+    "atlas_cell": [
+     1,
+     0
+    ]
+   },
+   "metal": {
+    "library": "brushed",
+    "hex": "#5BA6C9",
+    "roblox": "SurfaceAppearance",
+    "metalness": 1.0,
+    "roughness": 0.34,
+    "glow": false,
+    "atlas_cell": [
+     2,
+     0
+    ]
+   },
+   "body": {
+    "library": "graphite",
+    "hex": "#081322",
+    "roblox": "SurfaceAppearance",
+    "metalness": 0.25,
+    "roughness": 0.48,
+    "glow": false,
+    "atlas_cell": [
+     3,
+     0
+    ]
+   },
+   "joint": {
+    "library": "joint",
+    "hex": "#152740",
+    "roblox": "SurfaceAppearance",
+    "metalness": 0.6,
+    "roughness": 0.55,
+    "glow": false,
+    "atlas_cell": [
+     0,
+     1
+    ]
+   },
+   "accent": {
+    "library": "holo",
+    "hex": "#4DF2FF",
+    "roblox": "ForceField",
+    "metalness": 0.0,
+    "roughness": 0.0,
+    "glow": true,
+    "atlas_cell": [
+     1,
+     1
+    ]
+   },
+   "energy": {
+    "library": "energy",
+    "hex": "#FF2BD6",
+    "roblox": "Neon",
+    "metalness": 0.0,
+    "roughness": 0.0,
+    "glow": true,
+    "atlas_cell": [
+     2,
+     1
+    ]
+   },
+   "visor": {
+    "library": "visor",
+    "hex": "#FF2BD6",
+    "roblox": "Neon",
+    "metalness": 0.0,
+    "roughness": 0.0,
+    "glow": true,
+    "atlas_cell": [
+     3,
+     1
+    ]
+   },
+   "holo": {
+    "library": "holo",
+    "hex": "#7FE9FF",
+    "roblox": "ForceField",
+    "metalness": 0.0,
+    "roughness": 0.0,
+    "glow": true,
+    "atlas_cell": [
+     0,
+     2
+    ]
+   },
+   "crystal": {
+    "library": "crystal",
+    "hex": "#9FF6FF",
+    "roblox": "Glass",
+    "metalness": 0.0,
+    "roughness": 0.05,
+    "glow": false,
+    "atlas_cell": [
+     1,
+     2
+    ]
+   },
+   "dark": {
+    "library": "graphite",
+    "hex": "#04080F",
+    "roblox": "SurfaceAppearance",
+    "metalness": 0.25,
+    "roughness": 0.48,
+    "glow": false,
+    "atlas_cell": [
+     2,
+     2
+    ]
+   },
+   "trim": {
+    "library": "polished",
+    "hex": "#8FD0E6",
+    "roblox": "SurfaceAppearance",
+    "metalness": 1.0,
+    "roughness": 0.12,
+    "glow": false,
+    "atlas_cell": [
+     3,
+     2
+    ]
+   }
+  },
+  "golden": {
+   "armor": {
+    "library": "polished",
+    "hex": "#E3B54B",
+    "roblox": "SurfaceAppearance",
+    "metalness": 1.0,
+    "roughness": 0.12,
+    "glow": false,
+    "atlas_cell": [
+     0,
+     0
+    ]
+   },
+   "armor2": {
+    "library": "polished",
+    "hex": "#E3B54B",
+    "roblox": "SurfaceAppearance",
+    "metalness": 1.0,
+    "roughness": 0.12,
+    "glow": false,
+    "atlas_cell": [
+     1,
+     0
+    ]
+   },
+   "metal": {
+    "library": "brushed",
+    "hex": "#B9872E",
+    "roblox": "SurfaceAppearance",
+    "metalness": 1.0,
+    "roughness": 0.34,
+    "glow": false,
+    "atlas_cell": [
+     2,
+     0
+    ]
+   },
+   "body": {
+    "library": "graphite",
+    "hex": "#081322",
+    "roblox": "SurfaceAppearance",
+    "metalness": 0.25,
+    "roughness": 0.48,
+    "glow": false,
+    "atlas_cell": [
+     3,
+     0
+    ]
+   },
+   "joint": {
+    "library": "joint",
+    "hex": "#152740",
+    "roblox": "SurfaceAppearance",
+    "metalness": 0.6,
+    "roughness": 0.55,
+    "glow": false,
+    "atlas_cell": [
+     0,
+     1
+    ]
+   },
+   "accent": {
+    "library": "brushed",
+    "hex": "#B9872E",
+    "roblox": "SurfaceAppearance",
+    "metalness": 1.0,
+    "roughness": 0.34,
+    "glow": false,
+    "atlas_cell": [
+     1,
+     1
+    ]
+   },
+   "energy": {
+    "library": "energy",
+    "hex": "#FFC86B",
+    "roblox": "Neon",
+    "metalness": 0.0,
+    "roughness": 0.0,
+    "glow": true,
+    "atlas_cell": [
+     2,
+     1
+    ]
+   },
+   "visor": {
+    "library": "visor",
+    "hex": "#FFC86B",
+    "roblox": "Neon",
+    "metalness": 0.0,
+    "roughness": 0.0,
+    "glow": true,
+    "atlas_cell": [
+     3,
+     1
+    ]
+   },
+   "holo": {
+    "library": "holo",
+    "hex": "#7FE9FF",
+    "roblox": "ForceField",
+    "metalness": 0.0,
+    "roughness": 0.0,
+    "glow": true,
+    "atlas_cell": [
+     0,
+     2
+    ]
+   },
+   "crystal": {
+    "library": "crystal",
+    "hex": "#9FF6FF",
+    "roblox": "Glass",
+    "metalness": 0.0,
+    "roughness": 0.05,
+    "glow": false,
+    "atlas_cell": [
+     1,
+     2
+    ]
+   },
+   "dark": {
+    "library": "graphite",
+    "hex": "#04080F",
+    "roblox": "SurfaceAppearance",
+    "metalness": 0.25,
+    "roughness": 0.48,
+    "glow": false,
+    "atlas_cell": [
+     2,
+     2
+    ]
+   },
+   "trim": {
+    "library": "brushed",
+    "hex": "#B9872E",
+    "roblox": "SurfaceAppearance",
+    "metalness": 1.0,
+    "roughness": 0.34,
+    "glow": false,
+    "atlas_cell": [
+     3,
+     2
+    ]
+   }
+  },
+  "neon": {
+   "armor": {
+    "library": "graphite",
+    "hex": "#16181D",
+    "roblox": "SurfaceAppearance",
+    "metalness": 0.25,
+    "roughness": 0.48,
+    "glow": false,
+    "atlas_cell": [
+     0,
+     0
+    ]
+   },
+   "armor2": {
+    "library": "graphite",
+    "hex": "#16181D",
+    "roblox": "SurfaceAppearance",
+    "metalness": 0.25,
+    "roughness": 0.48,
+    "glow": false,
+    "atlas_cell": [
+     1,
+     0
+    ]
+   },
+   "metal": {
+    "library": "brushed",
+    "hex": "#5BA6C9",
+    "roblox": "SurfaceAppearance",
+    "metalness": 1.0,
+    "roughness": 0.34,
+    "glow": false,
+    "atlas_cell": [
+     2,
+     0
+    ]
+   },
+   "body": {
+    "library": "graphite",
+    "hex": "#081322",
+    "roblox": "SurfaceAppearance",
+    "metalness": 0.25,
+    "roughness": 0.48,
+    "glow": false,
+    "atlas_cell": [
+     3,
+     0
+    ]
+   },
+   "joint": {
+    "library": "joint",
+    "hex": "#152740",
+    "roblox": "SurfaceAppearance",
+    "metalness": 0.6,
+    "roughness": 0.55,
+    "glow": false,
+    "atlas_cell": [
+     0,
+     1
+    ]
+   },
+   "accent": {
+    "library": "energy",
+    "hex": "#FF2BD6",
+    "roblox": "Neon",
+    "metalness": 0.0,
+    "roughness": 0.0,
+    "glow": true,
+    "atlas_cell": [
+     1,
+     1
+    ]
+   },
+   "energy": {
+    "library": "energy",
+    "hex": "#39FF88",
+    "roblox": "Neon",
+    "metalness": 0.0,
+    "roughness": 0.0,
+    "glow": true,
+    "atlas_cell": [
+     2,
+     1
+    ]
+   },
+   "visor": {
+    "library": "visor",
+    "hex": "#39FF88",
+    "roblox": "Neon",
+    "metalness": 0.0,
+    "roughness": 0.0,
+    "glow": true,
+    "atlas_cell": [
+     3,
+     1
+    ]
+   },
+   "holo": {
+    "library": "holo",
+    "hex": "#7FE9FF",
+    "roblox": "ForceField",
+    "metalness": 0.0,
+    "roughness": 0.0,
+    "glow": true,
+    "atlas_cell": [
+     0,
+     2
+    ]
+   },
+   "crystal": {
+    "library": "crystal",
+    "hex": "#9FF6FF",
+    "roblox": "Glass",
+    "metalness": 0.0,
+    "roughness": 0.05,
+    "glow": false,
+    "atlas_cell": [
+     1,
+     2
+    ]
+   },
+   "dark": {
+    "library": "graphite",
+    "hex": "#04080F",
+    "roblox": "SurfaceAppearance",
+    "metalness": 0.25,
+    "roughness": 0.48,
+    "glow": false,
+    "atlas_cell": [
+     2,
+     2
+    ]
+   },
+   "trim": {
+    "library": "energy",
+    "hex": "#39FF88",
+    "roblox": "Neon",
+    "metalness": 0.0,
+    "roughness": 0.0,
+    "glow": true,
+    "atlas_cell": [
+     3,
+     2
+    ]
+   }
+  },
+  "quantum": {
+   "armor": {
+    "library": "ceramic",
+    "hex": "#163A6B",
+    "roblox": "SurfaceAppearance",
+    "metalness": 0.0,
+    "roughness": 0.3,
+    "glow": false,
+    "atlas_cell": [
+     0,
+     0
+    ]
+   },
+   "armor2": {
+    "library": "crystal",
+    "hex": "#7FE7FF",
+    "roblox": "Glass",
+    "metalness": 0.0,
+    "roughness": 0.05,
+    "glow": false,
+    "atlas_cell": [
+     1,
+     0
+    ]
+   },
+   "metal": {
+    "library": "brushed",
+    "hex": "#5BA6C9",
+    "roblox": "SurfaceAppearance",
+    "metalness": 1.0,
+    "roughness": 0.34,
+    "glow": false,
+    "atlas_cell": [
+     2,
+     0
+    ]
+   },
+   "body": {
+    "library": "graphite",
+    "hex": "#081322",
+    "roblox": "SurfaceAppearance",
+    "metalness": 0.25,
+    "roughness": 0.48,
+    "glow": false,
+    "atlas_cell": [
+     3,
+     0
+    ]
+   },
+   "joint": {
+    "library": "joint",
+    "hex": "#152740",
+    "roblox": "SurfaceAppearance",
+    "metalness": 0.6,
+    "roughness": 0.55,
+    "glow": false,
+    "atlas_cell": [
+     0,
+     1
+    ]
+   },
+   "accent": {
+    "library": "energy",
+    "hex": "#7F5CFF",
+    "roblox": "Neon",
+    "metalness": 0.0,
+    "roughness": 0.0,
+    "glow": true,
+    "atlas_cell": [
+     1,
+     1
+    ]
+   },
+   "energy": {
+    "library": "energy",
+    "hex": "#7F5CFF",
+    "roblox": "Neon",
+    "metalness": 0.0,
+    "roughness": 0.0,
+    "glow": true,
+    "atlas_cell": [
+     2,
+     1
+    ]
+   },
+   "visor": {
+    "library": "visor",
+    "hex": "#7F5CFF",
+    "roblox": "Neon",
+    "metalness": 0.0,
+    "roughness": 0.0,
+    "glow": true,
+    "atlas_cell": [
+     3,
+     1
+    ]
+   },
+   "holo": {
+    "library": "holo",
+    "hex": "#7FE9FF",
+    "roblox": "ForceField",
+    "metalness": 0.0,
+    "roughness": 0.0,
+    "glow": true,
+    "atlas_cell": [
+     0,
+     2
+    ]
+   },
+   "crystal": {
+    "library": "crystal",
+    "hex": "#9FF6FF",
+    "roblox": "Glass",
+    "metalness": 0.0,
+    "roughness": 0.05,
+    "glow": false,
+    "atlas_cell": [
+     1,
+     2
+    ]
+   },
+   "dark": {
+    "library": "graphite",
+    "hex": "#04080F",
+    "roblox": "SurfaceAppearance",
+    "metalness": 0.25,
+    "roughness": 0.48,
+    "glow": false,
+    "atlas_cell": [
+     2,
+     2
+    ]
+   },
+   "trim": {
+    "library": "crystal",
+    "hex": "#7FE7FF",
+    "roblox": "Glass",
+    "metalness": 0.0,
+    "roughness": 0.05,
+    "glow": false,
+    "atlas_cell": [
+     3,
+     2
+    ]
+   }
+  },
+  "singularity": {
+   "armor": {
+    "library": "polished",
+    "hex": "#0B0B10",
+    "roblox": "SurfaceAppearance",
+    "metalness": 1.0,
+    "roughness": 0.12,
+    "glow": false,
+    "atlas_cell": [
+     0,
+     0
+    ]
+   },
+   "armor2": {
+    "library": "polished",
+    "hex": "#0B0B10",
+    "roblox": "SurfaceAppearance",
+    "metalness": 1.0,
+    "roughness": 0.12,
+    "glow": false,
+    "atlas_cell": [
+     1,
+     0
+    ]
+   },
+   "metal": {
+    "library": "polished",
+    "hex": "#F2F2F2",
+    "roblox": "SurfaceAppearance",
+    "metalness": 1.0,
+    "roughness": 0.12,
+    "glow": false,
+    "atlas_cell": [
+     2,
+     0
+    ]
+   },
+   "body": {
+    "library": "graphite",
+    "hex": "#081322",
+    "roblox": "SurfaceAppearance",
+    "metalness": 0.25,
+    "roughness": 0.48,
+    "glow": false,
+    "atlas_cell": [
+     3,
+     0
+    ]
+   },
+   "joint": {
+    "library": "joint",
+    "hex": "#152740",
+    "roblox": "SurfaceAppearance",
+    "metalness": 0.6,
+    "roughness": 0.55,
+    "glow": false,
+    "atlas_cell": [
+     0,
+     1
+    ]
+   },
+   "accent": {
+    "library": "energy",
+    "hex": "#FFFFFF",
+    "roblox": "Neon",
+    "metalness": 0.0,
+    "roughness": 0.0,
+    "glow": true,
+    "atlas_cell": [
+     1,
+     1
+    ]
+   },
+   "energy": {
+    "library": "energy",
+    "hex": "#FFFFFF",
+    "roblox": "Neon",
+    "metalness": 0.0,
+    "roughness": 0.0,
+    "glow": true,
+    "atlas_cell": [
+     2,
+     1
+    ]
+   },
+   "visor": {
+    "library": "visor",
+    "hex": "#FFFFFF",
+    "roblox": "Neon",
+    "metalness": 0.0,
+    "roughness": 0.0,
+    "glow": true,
+    "atlas_cell": [
+     3,
+     1
+    ]
+   },
+   "holo": {
+    "library": "holo",
+    "hex": "#7FE9FF",
+    "roblox": "ForceField",
+    "metalness": 0.0,
+    "roughness": 0.0,
+    "glow": true,
+    "atlas_cell": [
+     0,
+     2
+    ]
+   },
+   "crystal": {
+    "library": "crystal",
+    "hex": "#9FF6FF",
+    "roblox": "Glass",
+    "metalness": 0.0,
+    "roughness": 0.05,
+    "glow": false,
+    "atlas_cell": [
+     1,
+     2
+    ]
+   },
+   "dark": {
+    "library": "graphite",
+    "hex": "#04080F",
+    "roblox": "SurfaceAppearance",
+    "metalness": 0.25,
+    "roughness": 0.48,
+    "glow": false,
+    "atlas_cell": [
+     2,
+     2
+    ]
+   },
+   "trim": {
+    "library": "polished",
+    "hex": "#F2F2F2",
+    "roblox": "SurfaceAppearance",
+    "metalness": 1.0,
+    "roughness": 0.12,
+    "glow": false,
+    "atlas_cell": [
+     3,
+     2
+    ]
+   }
+  },
+  "standard": {
+   "armor": {
+    "library": "ceramic",
+    "hex": "#163A6B",
+    "roblox": "SurfaceAppearance",
+    "metalness": 0.0,
+    "roughness": 0.3,
+    "glow": false,
+    "atlas_cell": [
+     0,
+     0
+    ]
+   },
+   "armor2": {
+    "library": "graphite",
+    "hex": "#0B1C33",
+    "roblox": "SurfaceAppearance",
+    "metalness": 0.25,
+    "roughness": 0.48,
+    "glow": false,
+    "atlas_cell": [
+     1,
+     0
+    ]
+   },
+   "metal": {
+    "library": "brushed",
+    "hex": "#5BA6C9",
+    "roblox": "SurfaceAppearance",
+    "metalness": 1.0,
+    "roughness": 0.34,
+    "glow": false,
+    "atlas_cell": [
+     2,
+     0
+    ]
+   },
+   "body": {
+    "library": "graphite",
+    "hex": "#081322",
+    "roblox": "SurfaceAppearance",
+    "metalness": 0.25,
+    "roughness": 0.48,
+    "glow": false,
+    "atlas_cell": [
+     3,
+     0
+    ]
+   },
+   "joint": {
+    "library": "joint",
+    "hex": "#152740",
+    "roblox": "SurfaceAppearance",
+    "metalness": 0.6,
+    "roughness": 0.55,
+    "glow": false,
+    "atlas_cell": [
+     0,
+     1
+    ]
+   },
+   "accent": {
+    "library": "energy",
+    "hex": "#29E6FF",
+    "roblox": "Neon",
+    "metalness": 0.0,
+    "roughness": 0.0,
+    "glow": true,
+    "atlas_cell": [
+     1,
+     1
+    ]
+   },
+   "energy": {
+    "library": "energy",
+    "hex": "#29E6FF",
+    "roblox": "Neon",
+    "metalness": 0.0,
+    "roughness": 0.0,
+    "glow": true,
+    "atlas_cell": [
+     2,
+     1
+    ]
+   },
+   "visor": {
+    "library": "visor",
+    "hex": "#5CF2FF",
+    "roblox": "Neon",
+    "metalness": 0.0,
+    "roughness": 0.0,
+    "glow": true,
+    "atlas_cell": [
+     3,
+     1
+    ]
+   },
+   "holo": {
+    "library": "holo",
+    "hex": "#7FE9FF",
+    "roblox": "ForceField",
+    "metalness": 0.0,
+    "roughness": 0.0,
+    "glow": true,
+    "atlas_cell": [
+     0,
+     2
+    ]
+   },
+   "crystal": {
+    "library": "crystal",
+    "hex": "#9FF6FF",
+    "roblox": "Glass",
+    "metalness": 0.0,
+    "roughness": 0.05,
+    "glow": false,
+    "atlas_cell": [
+     1,
+     2
+    ]
+   },
+   "dark": {
+    "library": "graphite",
+    "hex": "#04080F",
+    "roblox": "SurfaceAppearance",
+    "metalness": 0.25,
+    "roughness": 0.48,
+    "glow": false,
+    "atlas_cell": [
+     2,
+     2
+    ]
+   },
+   "trim": {
+    "library": "polished",
+    "hex": "#8FD0E6",
+    "roblox": "SurfaceAppearance",
+    "metalness": 1.0,
+    "roughness": 0.12,
+    "glow": false,
+    "atlas_cell": [
+     3,
+     2
+    ]
+   }
+  }
+ },
+ "status": {
+  "modeled": true,
+  "exported_fbx": true,
+  "uploaded": false,
+  "imported_in_studio": false,
+  "asset_ids": null
+ }
+}
