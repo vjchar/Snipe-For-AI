@@ -1,5 +1,21 @@
 # Changelog
 
+## Simulator 0.1.0 (Simulator Phase 1): Map blockout
+### Added
+- Separate simulator place: `simulator.project.json` with `src/simulator/{shared,server,client}`.
+- `MapConfig` (every map dimension, plus 18 zones: 11 active and 7 reserved), pure `MapLayout`, and `MapBuilder`.
+  The server rebuilds `Workspace.SimulatorMap` on start.
+- The greybox has 88 anchored Parts:
+  - a 360 × 280 courtyard with 6 plots of 90 × 110 and 6 spawns;
+  - a 360 × 40 sniping platform with a rail and an invisible barrier;
+  - a 300 × 4,400 canyon with 11 zones of 300 × 400, sidewalls and an end cap;
+  - 4 facility placeholders, 7 reserved zone footprints, and world boundaries.
+- `tests/simulator/map_layout.spec.luau` (3,015 checks), `tools/roblox/export_sim_map.luau`, `tools/roblox/build_sim_place.sh`,
+  and the generated `assets/roblox/SnipeForAI_Simulator.rbxl` and `SimulatorMap_blockout.rbxm`.
+- `documentation/SIM_PHASE1_MAP.md`.
+### Known gaps
+- Not opened, playtested or approved in Studio. No gameplay of any kind.
+
 ## 0.2.0 (Phase 02): Premium AI characters, evolution architecture, character registry
 ### Added
 - `tools/blender/characters/sfa_char/`: character toolkit.

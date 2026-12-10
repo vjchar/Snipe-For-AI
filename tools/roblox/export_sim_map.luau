@@ -1,10 +1,13 @@
 --!strict
 -- Builds the simulator map blockout offline with Lune's Roblox API and checks the result.
 --   lune run tools/roblox/export_sim_map
--- Writes assets/roblox/SimulatorMap_blockout.rbxm (drag into Studio to inspect in edit mode). The server
--- rebuilds the map from MapConfig at runtime anyway, so this file is a convenience, never the source of truth.
+--   lune run tools/roblox/export_sim_map -- --bake assets/roblox/SnipeForAI_Simulator.rbxl
+-- Writes assets/roblox/SimulatorMap_blockout.rbxm (drag into Studio to inspect in edit mode). With --bake it also
+-- puts the map into Workspace of a Rojo-built place file. The server rebuilds the map from MapConfig at runtime
+-- anyway, so both are conveniences, never the source of truth.
 local roblox = require("@lune/roblox")
 local fs = require("@lune/fs")
+local process = require("@lune/process")
 
 local MapConfig = require("../../src/simulator/shared/Config/MapConfig")
 local MapLayout = require("../../src/simulator/shared/Map/MapLayout")
@@ -45,3 +48,17 @@ assert(spawns == 6, "expected 6 spawns, got " .. spawns)
 fs.writeFile("assets/roblox/SimulatorMap_blockout.rbxm", roblox.serializeModel({ root }))
 print(string.format("Built %s: %d parts (all anchored), %d spawns, %d labels -> assets/roblox/SimulatorMap_blockout.rbxm",
 	root.Name, parts, spawns, labels))
+
+local bakeIndex = table.find(process.args, "--bake")
+if bakeIndex then
+	local placePath = assert(process.args[bakeIndex + 1], "--bake needs a place file path")
+	local game = roblox.deserializePlace(fs.readFile(placePath))
+	local workspace = game:GetService("Workspace")
+	local old = workspace:FindFirstChild(MapConfig.RootName)
+	if old then
+		old:Destroy()
+	end
+	MapBuilder.build(layout, workspace, api)
+	fs.writeFile(placePath, roblox.serializePlace(game))
+	print("Baked the map into " .. placePath)
+end

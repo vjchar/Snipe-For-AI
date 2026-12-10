@@ -2,6 +2,9 @@
 
 Project documentation vault. Open the `documentation/` folder in Obsidian ("Open folder as vault").
 
+## Simulator (Snipe for AI, standalone)
+- [[SIM_PHASE1_MAP]] (Simulator Phase 1: map blockout)
+
 ## Worlds (Phase 01)
 - [[WORLD_BIBLE]]
 - [[ART_BIBLE]]

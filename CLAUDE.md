@@ -5,8 +5,10 @@ logos or branding), train them, and travel through the Grand Dimension Gate to c
 
 Phase 01 = world creation, environment modelling and cinematic foundation. Phase 02 = premium AI character
 modelling, evolution architecture, character registry and character cinematics (8 characters built, 20 registered).
-**No gameplay systems** (sniping, capture, combat, training, raids, monetisation, animation library) exist yet —
-do not add them without a phase brief.
+**Two tracks.** The *simulator* (Snipe for AI, standalone, ships first: `simulator.project.json`, `src/simulator/`)
+is built in numbered "Simulator Phases", each one approved before the next. The *RPG* (The Singularity) is the later
+expansion and owns the Blender worlds and characters above. **No gameplay systems** exist in either track yet:
+add them only from a phase brief, and stop at the end of each phase.
 
 ## Layout
 
@@ -26,6 +28,9 @@ do not add them without a phase brief.
 | `src/shared/characters/` | Character `Types`, `CharacterRegistry`, `CharacterAssembler` (Definition vs OwnedCharacter) |
 | `assets/manifests/` | JSON source of truth consumed by the Roblox runtime |
 | `src/` | Rojo project (`default.project.json`): `shared`, `server`, `client` |
+| `simulator.project.json`, `src/simulator/` | Simulator place: `shared/Config` (all tunables), `shared/Map/MapLayout` (pure), `server/Map/MapBuilder` |
+| `tests/simulator/` | Lune checks for simulator logic |
+| `tools/roblox/build_sim_place.sh` | Checks → `rojo build` → bake map → `assets/roblox/SnipeForAI_Simulator.rbxl` |
 | `documentation/` | World / art / pipeline / cinematic bibles, budget, roadmap, changelog |
 
 ## Commands
@@ -44,6 +49,9 @@ python3 tools/blender/characters/roster.py
 python3 tools/blender/characters/render_character_cinematic.py A E
 python3 tools/validation/validate_characters.py
 python3 tools/roblox/gen_luau.py
+# simulator (needs lune + rojo: cargo install lune rojo --locked)
+lune run tests/simulator/map_layout.spec
+tools/roblox/build_sim_place.sh
 ```
 
 Order matters: build → export (writes manifests) → roster → gen_luau. Characters: build_character → validate_characters.
@@ -64,3 +72,6 @@ Order matters: build → export (writes manifests) → roster → gen_luau. Char
 - Timeline markers bind cameras: always unbind them before setting `scene.camera` (see `render.still`).
 - Never fabricate Roblox asset IDs, and never claim anything was imported / published / playtested unless it was.
 - No real AI-company names, logos or marks. Parody names only. No Toolbox models.
+- Simulator: every tunable number lives in a `src/simulator/shared/Config` module; keep layout and game logic pure
+  (testable under Lune) and keep Instances in thin builders. The simulator map is generated: edit `MapConfig`, never the map.
+- Do not use ForgeGUI. Simulator: no size variations without approval; one-hit captures, never health bars.

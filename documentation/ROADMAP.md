@@ -1,5 +1,15 @@
 # Roadmap
 
+## Simulator track (Snipe for AI, ships first)
+The standalone sniping and AI-collecting simulator is built first, one approved phase at a time. The Singularity
+RPG (the phases below) becomes its biggest later expansion, and the simulator stays playable alongside it.
+- **Simulator Phase 1: map blockout.** Built and checked offline; awaiting a Studio playtest and approval. See [[SIM_PHASE1_MAP]].
+- Next phases only start on an explicit brief. The target prototype is the Scrapyard, one base, 3 AI, the Rusted Sniper,
+  range training, one-hit capture, basic resistance, 3 workstations, manual credits, the Energy Core, the Luck Reactor
+  and saved data.
+
+## RPG track (The Singularity)
+
 ## Phase 01: World creation, environment, cinematic foundation (this phase)
 Done (in Blender, in this repo): Nexus Prime and Forgotten Network built procedurally, modular kit, gate with 7 animation states, outpost and arena animations, 8 cinematic timelines, previews for 01 and 05, FBX export with collision proxies and manifests, validation, a Rojo runtime skeleton (assembler, gate controller and animator, cinematic player, lighting), and docs.
 Not done: Studio import, publishing, playtesting, in-engine performance capture.
