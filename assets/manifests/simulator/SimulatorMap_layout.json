@@ -1,0 +1,3477 @@
+{
+  "bounds": {
+    "xMax": 184,
+    "xMin": -184,
+    "zMax": 324,
+    "zMin": -7204
+  },
+  "containers": [
+    {
+      "attributes": {},
+      "className": "Folder",
+      "path": "Courtyard"
+    },
+    {
+      "attributes": {},
+      "className": "Folder",
+      "path": "Courtyard/Facilities"
+    },
+    {
+      "attributes": {},
+      "className": "Folder",
+      "path": "Courtyard/Plots"
+    },
+    {
+      "attributes": {},
+      "className": "Folder",
+      "path": "SnipingPlatform"
+    },
+    {
+      "attributes": {},
+      "className": "Folder",
+      "path": "Canyon"
+    },
+    {
+      "attributes": {},
+      "className": "Folder",
+      "path": "Canyon/Zones"
+    },
+    {
+      "attributes": {},
+      "className": "Folder",
+      "path": "ReservedZones"
+    },
+    {
+      "attributes": {},
+      "className": "Folder",
+      "path": "Boundaries"
+    },
+    {
+      "attributes": {
+        "FacilityId": "Shop"
+      },
+      "className": "Model",
+      "path": "Courtyard/Facilities/Shop"
+    },
+    {
+      "attributes": {
+        "FacilityId": "Index"
+      },
+      "className": "Model",
+      "path": "Courtyard/Facilities/Index"
+    },
+    {
+      "attributes": {
+        "FacilityId": "Rewards"
+      },
+      "className": "Model",
+      "path": "Courtyard/Facilities/Rewards"
+    },
+    {
+      "attributes": {
+        "FacilityId": "Events"
+      },
+      "className": "Model",
+      "path": "Courtyard/Facilities/Events"
+    },
+    {
+      "attributes": {
+        "Column": 1,
+        "PlotId": 1,
+        "Row": 1
+      },
+      "className": "Model",
+      "path": "Courtyard/Plots/Plot_01"
+    },
+    {
+      "attributes": {
+        "Column": 2,
+        "PlotId": 2,
+        "Row": 1
+      },
+      "className": "Model",
+      "path": "Courtyard/Plots/Plot_02"
+    },
+    {
+      "attributes": {
+        "Column": 3,
+        "PlotId": 3,
+        "Row": 1
+      },
+      "className": "Model",
+      "path": "Courtyard/Plots/Plot_03"
+    },
+    {
+      "attributes": {
+        "Column": 1,
+        "PlotId": 4,
+        "Row": 2
+      },
+      "className": "Model",
+      "path": "Courtyard/Plots/Plot_04"
+    },
+    {
+      "attributes": {
+        "Column": 2,
+        "PlotId": 5,
+        "Row": 2
+      },
+      "className": "Model",
+      "path": "Courtyard/Plots/Plot_05"
+    },
+    {
+      "attributes": {
+        "Column": 3,
+        "PlotId": 6,
+        "Row": 2
+      },
+      "className": "Model",
+      "path": "Courtyard/Plots/Plot_06"
+    },
+    {
+      "attributes": {
+        "Release": "V1.0",
+        "ZoneId": "Z01",
+        "ZoneIndex": 1,
+        "ZoneName": "Scrapyard"
+      },
+      "className": "Model",
+      "path": "Canyon/Zones/Zone_01"
+    },
+    {
+      "attributes": {
+        "Release": "V1.0",
+        "ZoneId": "Z02",
+        "ZoneIndex": 2,
+        "ZoneName": "Zone 02"
+      },
+      "className": "Model",
+      "path": "Canyon/Zones/Zone_02"
+    },
+    {
+      "attributes": {
+        "Release": "V1.0",
+        "ZoneId": "Z03",
+        "ZoneIndex": 3,
+        "ZoneName": "Zone 03"
+      },
+      "className": "Model",
+      "path": "Canyon/Zones/Zone_03"
+    },
+    {
+      "attributes": {
+        "Release": "V1.0",
+        "ZoneId": "Z04",
+        "ZoneIndex": 4,
+        "ZoneName": "Zone 04"
+      },
+      "className": "Model",
+      "path": "Canyon/Zones/Zone_04"
+    },
+    {
+      "attributes": {
+        "Release": "V1.0",
+        "ZoneId": "Z05",
+        "ZoneIndex": 5,
+        "ZoneName": "Zone 05"
+      },
+      "className": "Model",
+      "path": "Canyon/Zones/Zone_05"
+    },
+    {
+      "attributes": {
+        "Release": "V1.0",
+        "ZoneId": "Z06",
+        "ZoneIndex": 6,
+        "ZoneName": "Zone 06"
+      },
+      "className": "Model",
+      "path": "Canyon/Zones/Zone_06"
+    },
+    {
+      "attributes": {
+        "Release": "V1.0",
+        "ZoneId": "Z07",
+        "ZoneIndex": 7,
+        "ZoneName": "Zone 07"
+      },
+      "className": "Model",
+      "path": "Canyon/Zones/Zone_07"
+    },
+    {
+      "attributes": {
+        "Release": "V1.0",
+        "ZoneId": "Z08",
+        "ZoneIndex": 8,
+        "ZoneName": "Zone 08"
+      },
+      "className": "Model",
+      "path": "Canyon/Zones/Zone_08"
+    },
+    {
+      "attributes": {
+        "Release": "V1.0",
+        "ZoneId": "Z09",
+        "ZoneIndex": 9,
+        "ZoneName": "Zone 09"
+      },
+      "className": "Model",
+      "path": "Canyon/Zones/Zone_09"
+    },
+    {
+      "attributes": {
+        "Release": "V1.0",
+        "ZoneId": "Z10",
+        "ZoneIndex": 10,
+        "ZoneName": "Zone 10"
+      },
+      "className": "Model",
+      "path": "Canyon/Zones/Zone_10"
+    },
+    {
+      "attributes": {
+        "Release": "V1.0",
+        "ZoneId": "Z11",
+        "ZoneIndex": 11,
+        "ZoneName": "Zone 11"
+      },
+      "className": "Model",
+      "path": "Canyon/Zones/Zone_11"
+    },
+    {
+      "attributes": {
+        "Release": "V1.1",
+        "ZoneId": "Z12",
+        "ZoneIndex": 12
+      },
+      "className": "Model",
+      "path": "ReservedZones/Reserved_12"
+    },
+    {
+      "attributes": {
+        "Release": "V1.2",
+        "ZoneId": "Z13",
+        "ZoneIndex": 13
+      },
+      "className": "Model",
+      "path": "ReservedZones/Reserved_13"
+    },
+    {
+      "attributes": {
+        "Release": "V1.3",
+        "ZoneId": "Z14",
+        "ZoneIndex": 14
+      },
+      "className": "Model",
+      "path": "ReservedZones/Reserved_14"
+    },
+    {
+      "attributes": {
+        "Release": "V1.4",
+        "ZoneId": "Z15",
+        "ZoneIndex": 15
+      },
+      "className": "Model",
+      "path": "ReservedZones/Reserved_15"
+    },
+    {
+      "attributes": {
+        "Release": "V1.5",
+        "ZoneId": "Z16",
+        "ZoneIndex": 16
+      },
+      "className": "Model",
+      "path": "ReservedZones/Reserved_16"
+    },
+    {
+      "attributes": {
+        "Release": "V1.6",
+        "ZoneId": "Z17",
+        "ZoneIndex": 17
+      },
+      "className": "Model",
+      "path": "ReservedZones/Reserved_17"
+    },
+    {
+      "attributes": {
+        "Release": "V1.7",
+        "ZoneId": "Z18",
+        "ZoneIndex": 18
+      },
+      "className": "Model",
+      "path": "ReservedZones/Reserved_18"
+    }
+  ],
+  "parts": [
+    {
+      "attributes": {},
+      "canCollide": true,
+      "canQuery": true,
+      "canTouch": true,
+      "castShadow": true,
+      "className": "Part",
+      "color": [
+        175,
+        175,
+        178
+      ],
+      "label": {
+        "face": "Top",
+        "text": "SNIPING PLATFORM"
+      },
+      "material": "SmoothPlastic",
+      "name": "PlatformDeck",
+      "path": "SnipingPlatform",
+      "position": {
+        "x": 0,
+        "y": 18,
+        "z": 20
+      },
+      "role": "structural",
+      "size": {
+        "x": 360,
+        "y": 44,
+        "z": 40
+      },
+      "transparency": 0
+    },
+    {
+      "attributes": {},
+      "canCollide": true,
+      "canQuery": true,
+      "canTouch": true,
+      "castShadow": true,
+      "className": "Part",
+      "color": [
+        120,
+        120,
+        124
+      ],
+      "material": "SmoothPlastic",
+      "name": "EdgeRail",
+      "path": "SnipingPlatform",
+      "position": {
+        "x": 0,
+        "y": 41.5,
+        "z": 0.5
+      },
+      "role": "structural",
+      "size": {
+        "x": 360,
+        "y": 3,
+        "z": 1
+      },
+      "transparency": 0
+    },
+    {
+      "attributes": {},
+      "canCollide": true,
+      "canQuery": false,
+      "canTouch": true,
+      "castShadow": false,
+      "className": "Part",
+      "color": [
+        255,
+        255,
+        255
+      ],
+      "material": "SmoothPlastic",
+      "name": "ViewBarrier",
+      "path": "SnipingPlatform",
+      "position": {
+        "x": 0,
+        "y": 121.5,
+        "z": 0.5
+      },
+      "role": "barrier",
+      "size": {
+        "x": 360,
+        "y": 157,
+        "z": 1
+      },
+      "transparency": 1
+    },
+    {
+      "attributes": {},
+      "canCollide": true,
+      "canQuery": true,
+      "canTouch": true,
+      "castShadow": true,
+      "className": "Part",
+      "color": [
+        163,
+        162,
+        165
+      ],
+      "material": "SmoothPlastic",
+      "name": "CourtyardFloor",
+      "path": "Courtyard",
+      "position": {
+        "x": 0,
+        "y": 18,
+        "z": 180
+      },
+      "role": "structural",
+      "size": {
+        "x": 360,
+        "y": 44,
+        "z": 280
+      },
+      "transparency": 0
+    },
+    {
+      "attributes": {
+        "FacilityId": "Shop"
+      },
+      "canCollide": true,
+      "canQuery": true,
+      "canTouch": true,
+      "castShadow": true,
+      "className": "Part",
+      "color": [
+        185,
+        185,
+        188
+      ],
+      "label": {
+        "face": "Top",
+        "text": "SHOP"
+      },
+      "material": "SmoothPlastic",
+      "name": "Pad",
+      "path": "Courtyard/Facilities/Shop",
+      "position": {
+        "x": -130.5,
+        "y": 40.25,
+        "z": 60
+      },
+      "role": "structural",
+      "size": {
+        "x": 75,
+        "y": 0.5,
+        "z": 20
+      },
+      "transparency": 0
+    },
+    {
+      "attributes": {
+        "FacilityId": "Index"
+      },
+      "canCollide": true,
+      "canQuery": true,
+      "canTouch": true,
+      "castShadow": true,
+      "className": "Part",
+      "color": [
+        185,
+        185,
+        188
+      ],
+      "label": {
+        "face": "Top",
+        "text": "AI INDEX"
+      },
+      "material": "SmoothPlastic",
+      "name": "Pad",
+      "path": "Courtyard/Facilities/Index",
+      "position": {
+        "x": -43.5,
+        "y": 40.25,
+        "z": 60
+      },
+      "role": "structural",
+      "size": {
+        "x": 75,
+        "y": 0.5,
+        "z": 20
+      },
+      "transparency": 0
+    },
+    {
+      "attributes": {
+        "FacilityId": "Rewards"
+      },
+      "canCollide": true,
+      "canQuery": true,
+      "canTouch": true,
+      "castShadow": true,
+      "className": "Part",
+      "color": [
+        185,
+        185,
+        188
+      ],
+      "label": {
+        "face": "Top",
+        "text": "REWARDS"
+      },
+      "material": "SmoothPlastic",
+      "name": "Pad",
+      "path": "Courtyard/Facilities/Rewards",
+      "position": {
+        "x": 43.5,
+        "y": 40.25,
+        "z": 60
+      },
+      "role": "structural",
+      "size": {
+        "x": 75,
+        "y": 0.5,
+        "z": 20
+      },
+      "transparency": 0
+    },
+    {
+      "attributes": {
+        "FacilityId": "Events"
+      },
+      "canCollide": true,
+      "canQuery": true,
+      "canTouch": true,
+      "castShadow": true,
+      "className": "Part",
+      "color": [
+        185,
+        185,
+        188
+      ],
+      "label": {
+        "face": "Top",
+        "text": "EVENTS"
+      },
+      "material": "SmoothPlastic",
+      "name": "Pad",
+      "path": "Courtyard/Facilities/Events",
+      "position": {
+        "x": 130.5,
+        "y": 40.25,
+        "z": 60
+      },
+      "role": "structural",
+      "size": {
+        "x": 75,
+        "y": 0.5,
+        "z": 20
+      },
+      "transparency": 0
+    },
+    {
+      "attributes": {
+        "PlotId": 1
+      },
+      "canCollide": true,
+      "canQuery": true,
+      "canTouch": true,
+      "castShadow": true,
+      "className": "Part",
+      "color": [
+        199,
+        199,
+        202
+      ],
+      "label": {
+        "face": "Top",
+        "text": "PLOT 01"
+      },
+      "material": "SmoothPlastic",
+      "name": "Pad",
+      "path": "Courtyard/Plots/Plot_01",
+      "position": {
+        "x": -112.5,
+        "y": 40.25,
+        "z": 255
+      },
+      "role": "structural",
+      "size": {
+        "x": 90,
+        "y": 0.5,
+        "z": 110
+      },
+      "transparency": 0
+    },
+    {
+      "attributes": {
+        "PlotId": 1
+      },
+      "canCollide": true,
+      "canQuery": true,
+      "canTouch": true,
+      "castShadow": true,
+      "className": "SpawnLocation",
+      "color": [
+        210,
+        210,
+        212
+      ],
+      "material": "SmoothPlastic",
+      "name": "Spawn",
+      "path": "Courtyard/Plots/Plot_01",
+      "position": {
+        "x": -112.5,
+        "y": 41,
+        "z": 255
+      },
+      "role": "spawn",
+      "size": {
+        "x": 8,
+        "y": 1,
+        "z": 8
+      },
+      "transparency": 0
+    },
+    {
+      "attributes": {
+        "PlotId": 2
+      },
+      "canCollide": true,
+      "canQuery": true,
+      "canTouch": true,
+      "castShadow": true,
+      "className": "Part",
+      "color": [
+        199,
+        199,
+        202
+      ],
+      "label": {
+        "face": "Top",
+        "text": "PLOT 02"
+      },
+      "material": "SmoothPlastic",
+      "name": "Pad",
+      "path": "Courtyard/Plots/Plot_02",
+      "position": {
+        "x": 0,
+        "y": 40.25,
+        "z": 255
+      },
+      "role": "structural",
+      "size": {
+        "x": 90,
+        "y": 0.5,
+        "z": 110
+      },
+      "transparency": 0
+    },
+    {
+      "attributes": {
+        "PlotId": 2
+      },
+      "canCollide": true,
+      "canQuery": true,
+      "canTouch": true,
+      "castShadow": true,
+      "className": "SpawnLocation",
+      "color": [
+        210,
+        210,
+        212
+      ],
+      "material": "SmoothPlastic",
+      "name": "Spawn",
+      "path": "Courtyard/Plots/Plot_02",
+      "position": {
+        "x": 0,
+        "y": 41,
+        "z": 255
+      },
+      "role": "spawn",
+      "size": {
+        "x": 8,
+        "y": 1,
+        "z": 8
+      },
+      "transparency": 0
+    },
+    {
+      "attributes": {
+        "PlotId": 3
+      },
+      "canCollide": true,
+      "canQuery": true,
+      "canTouch": true,
+      "castShadow": true,
+      "className": "Part",
+      "color": [
+        199,
+        199,
+        202
+      ],
+      "label": {
+        "face": "Top",
+        "text": "PLOT 03"
+      },
+      "material": "SmoothPlastic",
+      "name": "Pad",
+      "path": "Courtyard/Plots/Plot_03",
+      "position": {
+        "x": 112.5,
+        "y": 40.25,
+        "z": 255
+      },
+      "role": "structural",
+      "size": {
+        "x": 90,
+        "y": 0.5,
+        "z": 110
+      },
+      "transparency": 0
+    },
+    {
+      "attributes": {
+        "PlotId": 3
+      },
+      "canCollide": true,
+      "canQuery": true,
+      "canTouch": true,
+      "castShadow": true,
+      "className": "SpawnLocation",
+      "color": [
+        210,
+        210,
+        212
+      ],
+      "material": "SmoothPlastic",
+      "name": "Spawn",
+      "path": "Courtyard/Plots/Plot_03",
+      "position": {
+        "x": 112.5,
+        "y": 41,
+        "z": 255
+      },
+      "role": "spawn",
+      "size": {
+        "x": 8,
+        "y": 1,
+        "z": 8
+      },
+      "transparency": 0
+    },
+    {
+      "attributes": {
+        "PlotId": 4
+      },
+      "canCollide": true,
+      "canQuery": true,
+      "canTouch": true,
+      "castShadow": true,
+      "className": "Part",
+      "color": [
+        199,
+        199,
+        202
+      ],
+      "label": {
+        "face": "Top",
+        "text": "PLOT 04"
+      },
+      "material": "SmoothPlastic",
+      "name": "Pad",
+      "path": "Courtyard/Plots/Plot_04",
+      "position": {
+        "x": -112.5,
+        "y": 40.25,
+        "z": 135
+      },
+      "role": "structural",
+      "size": {
+        "x": 90,
+        "y": 0.5,
+        "z": 110
+      },
+      "transparency": 0
+    },
+    {
+      "attributes": {
+        "PlotId": 4
+      },
+      "canCollide": true,
+      "canQuery": true,
+      "canTouch": true,
+      "castShadow": true,
+      "className": "SpawnLocation",
+      "color": [
+        210,
+        210,
+        212
+      ],
+      "material": "SmoothPlastic",
+      "name": "Spawn",
+      "path": "Courtyard/Plots/Plot_04",
+      "position": {
+        "x": -112.5,
+        "y": 41,
+        "z": 135
+      },
+      "role": "spawn",
+      "size": {
+        "x": 8,
+        "y": 1,
+        "z": 8
+      },
+      "transparency": 0
+    },
+    {
+      "attributes": {
+        "PlotId": 5
+      },
+      "canCollide": true,
+      "canQuery": true,
+      "canTouch": true,
+      "castShadow": true,
+      "className": "Part",
+      "color": [
+        199,
+        199,
+        202
+      ],
+      "label": {
+        "face": "Top",
+        "text": "PLOT 05"
+      },
+      "material": "SmoothPlastic",
+      "name": "Pad",
+      "path": "Courtyard/Plots/Plot_05",
+      "position": {
+        "x": 0,
+        "y": 40.25,
+        "z": 135
+      },
+      "role": "structural",
+      "size": {
+        "x": 90,
+        "y": 0.5,
+        "z": 110
+      },
+      "transparency": 0
+    },
+    {
+      "attributes": {
+        "PlotId": 5
+      },
+      "canCollide": true,
+      "canQuery": true,
+      "canTouch": true,
+      "castShadow": true,
+      "className": "SpawnLocation",
+      "color": [
+        210,
+        210,
+        212
+      ],
+      "material": "SmoothPlastic",
+      "name": "Spawn",
+      "path": "Courtyard/Plots/Plot_05",
+      "position": {
+        "x": 0,
+        "y": 41,
+        "z": 135
+      },
+      "role": "spawn",
+      "size": {
+        "x": 8,
+        "y": 1,
+        "z": 8
+      },
+      "transparency": 0
+    },
+    {
+      "attributes": {
+        "PlotId": 6
+      },
+      "canCollide": true,
+      "canQuery": true,
+      "canTouch": true,
+      "castShadow": true,
+      "className": "Part",
+      "color": [
+        199,
+        199,
+        202
+      ],
+      "label": {
+        "face": "Top",
+        "text": "PLOT 06"
+      },
+      "material": "SmoothPlastic",
+      "name": "Pad",
+      "path": "Courtyard/Plots/Plot_06",
+      "position": {
+        "x": 112.5,
+        "y": 40.25,
+        "z": 135
+      },
+      "role": "structural",
+      "size": {
+        "x": 90,
+        "y": 0.5,
+        "z": 110
+      },
+      "transparency": 0
+    },
+    {
+      "attributes": {
+        "PlotId": 6
+      },
+      "canCollide": true,
+      "canQuery": true,
+      "canTouch": true,
+      "castShadow": true,
+      "className": "SpawnLocation",
+      "color": [
+        210,
+        210,
+        212
+      ],
+      "material": "SmoothPlastic",
+      "name": "Spawn",
+      "path": "Courtyard/Plots/Plot_06",
+      "position": {
+        "x": 112.5,
+        "y": 41,
+        "z": 135
+      },
+      "role": "spawn",
+      "size": {
+        "x": 8,
+        "y": 1,
+        "z": 8
+      },
+      "transparency": 0
+    },
+    {
+      "attributes": {
+        "ZoneId": "Z01",
+        "ZoneIndex": 1
+      },
+      "canCollide": true,
+      "canQuery": true,
+      "canTouch": true,
+      "castShadow": true,
+      "className": "Part",
+      "color": [
+        150,
+        150,
+        153
+      ],
+      "label": {
+        "face": "Top",
+        "text": "ZONE 01\nSCRAPYARD"
+      },
+      "material": "SmoothPlastic",
+      "name": "Floor",
+      "path": "Canyon/Zones/Zone_01",
+      "position": {
+        "x": 0,
+        "y": -2,
+        "z": -200
+      },
+      "role": "structural",
+      "size": {
+        "x": 300,
+        "y": 4,
+        "z": 400
+      },
+      "transparency": 0
+    },
+    {
+      "attributes": {
+        "ZoneId": "Z01",
+        "ZoneIndex": 1
+      },
+      "canCollide": true,
+      "canQuery": true,
+      "canTouch": true,
+      "castShadow": true,
+      "className": "Part",
+      "color": [
+        105,
+        104,
+        108
+      ],
+      "material": "Concrete",
+      "name": "WallLeft",
+      "path": "Canyon/Zones/Zone_01",
+      "position": {
+        "x": -165,
+        "y": 38,
+        "z": -200
+      },
+      "role": "structural",
+      "size": {
+        "x": 30,
+        "y": 84,
+        "z": 400
+      },
+      "transparency": 0
+    },
+    {
+      "attributes": {
+        "ZoneId": "Z01",
+        "ZoneIndex": 1
+      },
+      "canCollide": true,
+      "canQuery": true,
+      "canTouch": true,
+      "castShadow": true,
+      "className": "Part",
+      "color": [
+        105,
+        104,
+        108
+      ],
+      "material": "Concrete",
+      "name": "WallRight",
+      "path": "Canyon/Zones/Zone_01",
+      "position": {
+        "x": 165,
+        "y": 38,
+        "z": -200
+      },
+      "role": "structural",
+      "size": {
+        "x": 30,
+        "y": 84,
+        "z": 400
+      },
+      "transparency": 0
+    },
+    {
+      "attributes": {},
+      "canCollide": false,
+      "canQuery": false,
+      "canTouch": false,
+      "castShadow": false,
+      "className": "Part",
+      "color": [
+        230,
+        230,
+        232
+      ],
+      "material": "SmoothPlastic",
+      "name": "StartLine",
+      "path": "Canyon/Zones/Zone_01",
+      "position": {
+        "x": 0,
+        "y": 0.1,
+        "z": -1
+      },
+      "role": "marker",
+      "size": {
+        "x": 300,
+        "y": 0.2,
+        "z": 2
+      },
+      "transparency": 0
+    },
+    {
+      "attributes": {
+        "ZoneId": "Z01",
+        "ZoneIndex": 1
+      },
+      "canCollide": true,
+      "canQuery": true,
+      "canTouch": true,
+      "castShadow": true,
+      "className": "Part",
+      "color": [
+        90,
+        90,
+        94
+      ],
+      "label": {
+        "face": "Back",
+        "text": "ZONE 01: SCRAPYARD"
+      },
+      "material": "SmoothPlastic",
+      "name": "Sign",
+      "path": "Canyon/Zones/Zone_01",
+      "position": {
+        "x": -165,
+        "y": 86,
+        "z": -0.5
+      },
+      "role": "label",
+      "size": {
+        "x": 26,
+        "y": 12,
+        "z": 1
+      },
+      "transparency": 0
+    },
+    {
+      "attributes": {
+        "ZoneId": "Z02",
+        "ZoneIndex": 2
+      },
+      "canCollide": true,
+      "canQuery": true,
+      "canTouch": true,
+      "castShadow": true,
+      "className": "Part",
+      "color": [
+        135,
+        135,
+        138
+      ],
+      "label": {
+        "face": "Top",
+        "text": "ZONE 02\nZONE 02"
+      },
+      "material": "SmoothPlastic",
+      "name": "Floor",
+      "path": "Canyon/Zones/Zone_02",
+      "position": {
+        "x": 0,
+        "y": -2,
+        "z": -600
+      },
+      "role": "structural",
+      "size": {
+        "x": 300,
+        "y": 4,
+        "z": 400
+      },
+      "transparency": 0
+    },
+    {
+      "attributes": {
+        "ZoneId": "Z02",
+        "ZoneIndex": 2
+      },
+      "canCollide": true,
+      "canQuery": true,
+      "canTouch": true,
+      "castShadow": true,
+      "className": "Part",
+      "color": [
+        105,
+        104,
+        108
+      ],
+      "material": "Concrete",
+      "name": "WallLeft",
+      "path": "Canyon/Zones/Zone_02",
+      "position": {
+        "x": -165,
+        "y": 38,
+        "z": -600
+      },
+      "role": "structural",
+      "size": {
+        "x": 30,
+        "y": 84,
+        "z": 400
+      },
+      "transparency": 0
+    },
+    {
+      "attributes": {
+        "ZoneId": "Z02",
+        "ZoneIndex": 2
+      },
+      "canCollide": true,
+      "canQuery": true,
+      "canTouch": true,
+      "castShadow": true,
+      "className": "Part",
+      "color": [
+        105,
+        104,
+        108
+      ],
+      "material": "Concrete",
+      "name": "WallRight",
+      "path": "Canyon/Zones/Zone_02",
+      "position": {
+        "x": 165,
+        "y": 38,
+        "z": -600
+      },
+      "role": "structural",
+      "size": {
+        "x": 30,
+        "y": 84,
+        "z": 400
+      },
+      "transparency": 0
+    },
+    {
+      "attributes": {},
+      "canCollide": false,
+      "canQuery": false,
+      "canTouch": false,
+      "castShadow": false,
+      "className": "Part",
+      "color": [
+        230,
+        230,
+        232
+      ],
+      "material": "SmoothPlastic",
+      "name": "StartLine",
+      "path": "Canyon/Zones/Zone_02",
+      "position": {
+        "x": 0,
+        "y": 0.1,
+        "z": -401
+      },
+      "role": "marker",
+      "size": {
+        "x": 300,
+        "y": 0.2,
+        "z": 2
+      },
+      "transparency": 0
+    },
+    {
+      "attributes": {
+        "ZoneId": "Z02",
+        "ZoneIndex": 2
+      },
+      "canCollide": true,
+      "canQuery": true,
+      "canTouch": true,
+      "castShadow": true,
+      "className": "Part",
+      "color": [
+        90,
+        90,
+        94
+      ],
+      "label": {
+        "face": "Back",
+        "text": "ZONE 02: ZONE 02"
+      },
+      "material": "SmoothPlastic",
+      "name": "Sign",
+      "path": "Canyon/Zones/Zone_02",
+      "position": {
+        "x": -165,
+        "y": 86,
+        "z": -400.5
+      },
+      "role": "label",
+      "size": {
+        "x": 26,
+        "y": 12,
+        "z": 1
+      },
+      "transparency": 0
+    },
+    {
+      "attributes": {
+        "ZoneId": "Z03",
+        "ZoneIndex": 3
+      },
+      "canCollide": true,
+      "canQuery": true,
+      "canTouch": true,
+      "castShadow": true,
+      "className": "Part",
+      "color": [
+        150,
+        150,
+        153
+      ],
+      "label": {
+        "face": "Top",
+        "text": "ZONE 03\nZONE 03"
+      },
+      "material": "SmoothPlastic",
+      "name": "Floor",
+      "path": "Canyon/Zones/Zone_03",
+      "position": {
+        "x": 0,
+        "y": -2,
+        "z": -1000
+      },
+      "role": "structural",
+      "size": {
+        "x": 300,
+        "y": 4,
+        "z": 400
+      },
+      "transparency": 0
+    },
+    {
+      "attributes": {
+        "ZoneId": "Z03",
+        "ZoneIndex": 3
+      },
+      "canCollide": true,
+      "canQuery": true,
+      "canTouch": true,
+      "castShadow": true,
+      "className": "Part",
+      "color": [
+        105,
+        104,
+        108
+      ],
+      "material": "Concrete",
+      "name": "WallLeft",
+      "path": "Canyon/Zones/Zone_03",
+      "position": {
+        "x": -165,
+        "y": 38,
+        "z": -1000
+      },
+      "role": "structural",
+      "size": {
+        "x": 30,
+        "y": 84,
+        "z": 400
+      },
+      "transparency": 0
+    },
+    {
+      "attributes": {
+        "ZoneId": "Z03",
+        "ZoneIndex": 3
+      },
+      "canCollide": true,
+      "canQuery": true,
+      "canTouch": true,
+      "castShadow": true,
+      "className": "Part",
+      "color": [
+        105,
+        104,
+        108
+      ],
+      "material": "Concrete",
+      "name": "WallRight",
+      "path": "Canyon/Zones/Zone_03",
+      "position": {
+        "x": 165,
+        "y": 38,
+        "z": -1000
+      },
+      "role": "structural",
+      "size": {
+        "x": 30,
+        "y": 84,
+        "z": 400
+      },
+      "transparency": 0
+    },
+    {
+      "attributes": {},
+      "canCollide": false,
+      "canQuery": false,
+      "canTouch": false,
+      "castShadow": false,
+      "className": "Part",
+      "color": [
+        230,
+        230,
+        232
+      ],
+      "material": "SmoothPlastic",
+      "name": "StartLine",
+      "path": "Canyon/Zones/Zone_03",
+      "position": {
+        "x": 0,
+        "y": 0.1,
+        "z": -801
+      },
+      "role": "marker",
+      "size": {
+        "x": 300,
+        "y": 0.2,
+        "z": 2
+      },
+      "transparency": 0
+    },
+    {
+      "attributes": {
+        "ZoneId": "Z03",
+        "ZoneIndex": 3
+      },
+      "canCollide": true,
+      "canQuery": true,
+      "canTouch": true,
+      "castShadow": true,
+      "className": "Part",
+      "color": [
+        90,
+        90,
+        94
+      ],
+      "label": {
+        "face": "Back",
+        "text": "ZONE 03: ZONE 03"
+      },
+      "material": "SmoothPlastic",
+      "name": "Sign",
+      "path": "Canyon/Zones/Zone_03",
+      "position": {
+        "x": -165,
+        "y": 86,
+        "z": -800.5
+      },
+      "role": "label",
+      "size": {
+        "x": 26,
+        "y": 12,
+        "z": 1
+      },
+      "transparency": 0
+    },
+    {
+      "attributes": {
+        "ZoneId": "Z04",
+        "ZoneIndex": 4
+      },
+      "canCollide": true,
+      "canQuery": true,
+      "canTouch": true,
+      "castShadow": true,
+      "className": "Part",
+      "color": [
+        135,
+        135,
+        138
+      ],
+      "label": {
+        "face": "Top",
+        "text": "ZONE 04\nZONE 04"
+      },
+      "material": "SmoothPlastic",
+      "name": "Floor",
+      "path": "Canyon/Zones/Zone_04",
+      "position": {
+        "x": 0,
+        "y": -2,
+        "z": -1400
+      },
+      "role": "structural",
+      "size": {
+        "x": 300,
+        "y": 4,
+        "z": 400
+      },
+      "transparency": 0
+    },
+    {
+      "attributes": {
+        "ZoneId": "Z04",
+        "ZoneIndex": 4
+      },
+      "canCollide": true,
+      "canQuery": true,
+      "canTouch": true,
+      "castShadow": true,
+      "className": "Part",
+      "color": [
+        105,
+        104,
+        108
+      ],
+      "material": "Concrete",
+      "name": "WallLeft",
+      "path": "Canyon/Zones/Zone_04",
+      "position": {
+        "x": -165,
+        "y": 38,
+        "z": -1400
+      },
+      "role": "structural",
+      "size": {
+        "x": 30,
+        "y": 84,
+        "z": 400
+      },
+      "transparency": 0
+    },
+    {
+      "attributes": {
+        "ZoneId": "Z04",
+        "ZoneIndex": 4
+      },
+      "canCollide": true,
+      "canQuery": true,
+      "canTouch": true,
+      "castShadow": true,
+      "className": "Part",
+      "color": [
+        105,
+        104,
+        108
+      ],
+      "material": "Concrete",
+      "name": "WallRight",
+      "path": "Canyon/Zones/Zone_04",
+      "position": {
+        "x": 165,
+        "y": 38,
+        "z": -1400
+      },
+      "role": "structural",
+      "size": {
+        "x": 30,
+        "y": 84,
+        "z": 400
+      },
+      "transparency": 0
+    },
+    {
+      "attributes": {},
+      "canCollide": false,
+      "canQuery": false,
+      "canTouch": false,
+      "castShadow": false,
+      "className": "Part",
+      "color": [
+        230,
+        230,
+        232
+      ],
+      "material": "SmoothPlastic",
+      "name": "StartLine",
+      "path": "Canyon/Zones/Zone_04",
+      "position": {
+        "x": 0,
+        "y": 0.1,
+        "z": -1201
+      },
+      "role": "marker",
+      "size": {
+        "x": 300,
+        "y": 0.2,
+        "z": 2
+      },
+      "transparency": 0
+    },
+    {
+      "attributes": {
+        "ZoneId": "Z04",
+        "ZoneIndex": 4
+      },
+      "canCollide": true,
+      "canQuery": true,
+      "canTouch": true,
+      "castShadow": true,
+      "className": "Part",
+      "color": [
+        90,
+        90,
+        94
+      ],
+      "label": {
+        "face": "Back",
+        "text": "ZONE 04: ZONE 04"
+      },
+      "material": "SmoothPlastic",
+      "name": "Sign",
+      "path": "Canyon/Zones/Zone_04",
+      "position": {
+        "x": -165,
+        "y": 86,
+        "z": -1200.5
+      },
+      "role": "label",
+      "size": {
+        "x": 26,
+        "y": 12,
+        "z": 1
+      },
+      "transparency": 0
+    },
+    {
+      "attributes": {
+        "ZoneId": "Z05",
+        "ZoneIndex": 5
+      },
+      "canCollide": true,
+      "canQuery": true,
+      "canTouch": true,
+      "castShadow": true,
+      "className": "Part",
+      "color": [
+        150,
+        150,
+        153
+      ],
+      "label": {
+        "face": "Top",
+        "text": "ZONE 05\nZONE 05"
+      },
+      "material": "SmoothPlastic",
+      "name": "Floor",
+      "path": "Canyon/Zones/Zone_05",
+      "position": {
+        "x": 0,
+        "y": -2,
+        "z": -1800
+      },
+      "role": "structural",
+      "size": {
+        "x": 300,
+        "y": 4,
+        "z": 400
+      },
+      "transparency": 0
+    },
+    {
+      "attributes": {
+        "ZoneId": "Z05",
+        "ZoneIndex": 5
+      },
+      "canCollide": true,
+      "canQuery": true,
+      "canTouch": true,
+      "castShadow": true,
+      "className": "Part",
+      "color": [
+        105,
+        104,
+        108
+      ],
+      "material": "Concrete",
+      "name": "WallLeft",
+      "path": "Canyon/Zones/Zone_05",
+      "position": {
+        "x": -165,
+        "y": 38,
+        "z": -1800
+      },
+      "role": "structural",
+      "size": {
+        "x": 30,
+        "y": 84,
+        "z": 400
+      },
+      "transparency": 0
+    },
+    {
+      "attributes": {
+        "ZoneId": "Z05",
+        "ZoneIndex": 5
+      },
+      "canCollide": true,
+      "canQuery": true,
+      "canTouch": true,
+      "castShadow": true,
+      "className": "Part",
+      "color": [
+        105,
+        104,
+        108
+      ],
+      "material": "Concrete",
+      "name": "WallRight",
+      "path": "Canyon/Zones/Zone_05",
+      "position": {
+        "x": 165,
+        "y": 38,
+        "z": -1800
+      },
+      "role": "structural",
+      "size": {
+        "x": 30,
+        "y": 84,
+        "z": 400
+      },
+      "transparency": 0
+    },
+    {
+      "attributes": {},
+      "canCollide": false,
+      "canQuery": false,
+      "canTouch": false,
+      "castShadow": false,
+      "className": "Part",
+      "color": [
+        230,
+        230,
+        232
+      ],
+      "material": "SmoothPlastic",
+      "name": "StartLine",
+      "path": "Canyon/Zones/Zone_05",
+      "position": {
+        "x": 0,
+        "y": 0.1,
+        "z": -1601
+      },
+      "role": "marker",
+      "size": {
+        "x": 300,
+        "y": 0.2,
+        "z": 2
+      },
+      "transparency": 0
+    },
+    {
+      "attributes": {
+        "ZoneId": "Z05",
+        "ZoneIndex": 5
+      },
+      "canCollide": true,
+      "canQuery": true,
+      "canTouch": true,
+      "castShadow": true,
+      "className": "Part",
+      "color": [
+        90,
+        90,
+        94
+      ],
+      "label": {
+        "face": "Back",
+        "text": "ZONE 05: ZONE 05"
+      },
+      "material": "SmoothPlastic",
+      "name": "Sign",
+      "path": "Canyon/Zones/Zone_05",
+      "position": {
+        "x": -165,
+        "y": 86,
+        "z": -1600.5
+      },
+      "role": "label",
+      "size": {
+        "x": 26,
+        "y": 12,
+        "z": 1
+      },
+      "transparency": 0
+    },
+    {
+      "attributes": {
+        "ZoneId": "Z06",
+        "ZoneIndex": 6
+      },
+      "canCollide": true,
+      "canQuery": true,
+      "canTouch": true,
+      "castShadow": true,
+      "className": "Part",
+      "color": [
+        135,
+        135,
+        138
+      ],
+      "label": {
+        "face": "Top",
+        "text": "ZONE 06\nZONE 06"
+      },
+      "material": "SmoothPlastic",
+      "name": "Floor",
+      "path": "Canyon/Zones/Zone_06",
+      "position": {
+        "x": 0,
+        "y": -2,
+        "z": -2200
+      },
+      "role": "structural",
+      "size": {
+        "x": 300,
+        "y": 4,
+        "z": 400
+      },
+      "transparency": 0
+    },
+    {
+      "attributes": {
+        "ZoneId": "Z06",
+        "ZoneIndex": 6
+      },
+      "canCollide": true,
+      "canQuery": true,
+      "canTouch": true,
+      "castShadow": true,
+      "className": "Part",
+      "color": [
+        105,
+        104,
+        108
+      ],
+      "material": "Concrete",
+      "name": "WallLeft",
+      "path": "Canyon/Zones/Zone_06",
+      "position": {
+        "x": -165,
+        "y": 38,
+        "z": -2200
+      },
+      "role": "structural",
+      "size": {
+        "x": 30,
+        "y": 84,
+        "z": 400
+      },
+      "transparency": 0
+    },
+    {
+      "attributes": {
+        "ZoneId": "Z06",
+        "ZoneIndex": 6
+      },
+      "canCollide": true,
+      "canQuery": true,
+      "canTouch": true,
+      "castShadow": true,
+      "className": "Part",
+      "color": [
+        105,
+        104,
+        108
+      ],
+      "material": "Concrete",
+      "name": "WallRight",
+      "path": "Canyon/Zones/Zone_06",
+      "position": {
+        "x": 165,
+        "y": 38,
+        "z": -2200
+      },
+      "role": "structural",
+      "size": {
+        "x": 30,
+        "y": 84,
+        "z": 400
+      },
+      "transparency": 0
+    },
+    {
+      "attributes": {},
+      "canCollide": false,
+      "canQuery": false,
+      "canTouch": false,
+      "castShadow": false,
+      "className": "Part",
+      "color": [
+        230,
+        230,
+        232
+      ],
+      "material": "SmoothPlastic",
+      "name": "StartLine",
+      "path": "Canyon/Zones/Zone_06",
+      "position": {
+        "x": 0,
+        "y": 0.1,
+        "z": -2001
+      },
+      "role": "marker",
+      "size": {
+        "x": 300,
+        "y": 0.2,
+        "z": 2
+      },
+      "transparency": 0
+    },
+    {
+      "attributes": {
+        "ZoneId": "Z06",
+        "ZoneIndex": 6
+      },
+      "canCollide": true,
+      "canQuery": true,
+      "canTouch": true,
+      "castShadow": true,
+      "className": "Part",
+      "color": [
+        90,
+        90,
+        94
+      ],
+      "label": {
+        "face": "Back",
+        "text": "ZONE 06: ZONE 06"
+      },
+      "material": "SmoothPlastic",
+      "name": "Sign",
+      "path": "Canyon/Zones/Zone_06",
+      "position": {
+        "x": -165,
+        "y": 86,
+        "z": -2000.5
+      },
+      "role": "label",
+      "size": {
+        "x": 26,
+        "y": 12,
+        "z": 1
+      },
+      "transparency": 0
+    },
+    {
+      "attributes": {
+        "ZoneId": "Z07",
+        "ZoneIndex": 7
+      },
+      "canCollide": true,
+      "canQuery": true,
+      "canTouch": true,
+      "castShadow": true,
+      "className": "Part",
+      "color": [
+        150,
+        150,
+        153
+      ],
+      "label": {
+        "face": "Top",
+        "text": "ZONE 07\nZONE 07"
+      },
+      "material": "SmoothPlastic",
+      "name": "Floor",
+      "path": "Canyon/Zones/Zone_07",
+      "position": {
+        "x": 0,
+        "y": -2,
+        "z": -2600
+      },
+      "role": "structural",
+      "size": {
+        "x": 300,
+        "y": 4,
+        "z": 400
+      },
+      "transparency": 0
+    },
+    {
+      "attributes": {
+        "ZoneId": "Z07",
+        "ZoneIndex": 7
+      },
+      "canCollide": true,
+      "canQuery": true,
+      "canTouch": true,
+      "castShadow": true,
+      "className": "Part",
+      "color": [
+        105,
+        104,
+        108
+      ],
+      "material": "Concrete",
+      "name": "WallLeft",
+      "path": "Canyon/Zones/Zone_07",
+      "position": {
+        "x": -165,
+        "y": 38,
+        "z": -2600
+      },
+      "role": "structural",
+      "size": {
+        "x": 30,
+        "y": 84,
+        "z": 400
+      },
+      "transparency": 0
+    },
+    {
+      "attributes": {
+        "ZoneId": "Z07",
+        "ZoneIndex": 7
+      },
+      "canCollide": true,
+      "canQuery": true,
+      "canTouch": true,
+      "castShadow": true,
+      "className": "Part",
+      "color": [
+        105,
+        104,
+        108
+      ],
+      "material": "Concrete",
+      "name": "WallRight",
+      "path": "Canyon/Zones/Zone_07",
+      "position": {
+        "x": 165,
+        "y": 38,
+        "z": -2600
+      },
+      "role": "structural",
+      "size": {
+        "x": 30,
+        "y": 84,
+        "z": 400
+      },
+      "transparency": 0
+    },
+    {
+      "attributes": {},
+      "canCollide": false,
+      "canQuery": false,
+      "canTouch": false,
+      "castShadow": false,
+      "className": "Part",
+      "color": [
+        230,
+        230,
+        232
+      ],
+      "material": "SmoothPlastic",
+      "name": "StartLine",
+      "path": "Canyon/Zones/Zone_07",
+      "position": {
+        "x": 0,
+        "y": 0.1,
+        "z": -2401
+      },
+      "role": "marker",
+      "size": {
+        "x": 300,
+        "y": 0.2,
+        "z": 2
+      },
+      "transparency": 0
+    },
+    {
+      "attributes": {
+        "ZoneId": "Z07",
+        "ZoneIndex": 7
+      },
+      "canCollide": true,
+      "canQuery": true,
+      "canTouch": true,
+      "castShadow": true,
+      "className": "Part",
+      "color": [
+        90,
+        90,
+        94
+      ],
+      "label": {
+        "face": "Back",
+        "text": "ZONE 07: ZONE 07"
+      },
+      "material": "SmoothPlastic",
+      "name": "Sign",
+      "path": "Canyon/Zones/Zone_07",
+      "position": {
+        "x": -165,
+        "y": 86,
+        "z": -2400.5
+      },
+      "role": "label",
+      "size": {
+        "x": 26,
+        "y": 12,
+        "z": 1
+      },
+      "transparency": 0
+    },
+    {
+      "attributes": {
+        "ZoneId": "Z08",
+        "ZoneIndex": 8
+      },
+      "canCollide": true,
+      "canQuery": true,
+      "canTouch": true,
+      "castShadow": true,
+      "className": "Part",
+      "color": [
+        135,
+        135,
+        138
+      ],
+      "label": {
+        "face": "Top",
+        "text": "ZONE 08\nZONE 08"
+      },
+      "material": "SmoothPlastic",
+      "name": "Floor",
+      "path": "Canyon/Zones/Zone_08",
+      "position": {
+        "x": 0,
+        "y": -2,
+        "z": -3000
+      },
+      "role": "structural",
+      "size": {
+        "x": 300,
+        "y": 4,
+        "z": 400
+      },
+      "transparency": 0
+    },
+    {
+      "attributes": {
+        "ZoneId": "Z08",
+        "ZoneIndex": 8
+      },
+      "canCollide": true,
+      "canQuery": true,
+      "canTouch": true,
+      "castShadow": true,
+      "className": "Part",
+      "color": [
+        105,
+        104,
+        108
+      ],
+      "material": "Concrete",
+      "name": "WallLeft",
+      "path": "Canyon/Zones/Zone_08",
+      "position": {
+        "x": -165,
+        "y": 38,
+        "z": -3000
+      },
+      "role": "structural",
+      "size": {
+        "x": 30,
+        "y": 84,
+        "z": 400
+      },
+      "transparency": 0
+    },
+    {
+      "attributes": {
+        "ZoneId": "Z08",
+        "ZoneIndex": 8
+      },
+      "canCollide": true,
+      "canQuery": true,
+      "canTouch": true,
+      "castShadow": true,
+      "className": "Part",
+      "color": [
+        105,
+        104,
+        108
+      ],
+      "material": "Concrete",
+      "name": "WallRight",
+      "path": "Canyon/Zones/Zone_08",
+      "position": {
+        "x": 165,
+        "y": 38,
+        "z": -3000
+      },
+      "role": "structural",
+      "size": {
+        "x": 30,
+        "y": 84,
+        "z": 400
+      },
+      "transparency": 0
+    },
+    {
+      "attributes": {},
+      "canCollide": false,
+      "canQuery": false,
+      "canTouch": false,
+      "castShadow": false,
+      "className": "Part",
+      "color": [
+        230,
+        230,
+        232
+      ],
+      "material": "SmoothPlastic",
+      "name": "StartLine",
+      "path": "Canyon/Zones/Zone_08",
+      "position": {
+        "x": 0,
+        "y": 0.1,
+        "z": -2801
+      },
+      "role": "marker",
+      "size": {
+        "x": 300,
+        "y": 0.2,
+        "z": 2
+      },
+      "transparency": 0
+    },
+    {
+      "attributes": {
+        "ZoneId": "Z08",
+        "ZoneIndex": 8
+      },
+      "canCollide": true,
+      "canQuery": true,
+      "canTouch": true,
+      "castShadow": true,
+      "className": "Part",
+      "color": [
+        90,
+        90,
+        94
+      ],
+      "label": {
+        "face": "Back",
+        "text": "ZONE 08: ZONE 08"
+      },
+      "material": "SmoothPlastic",
+      "name": "Sign",
+      "path": "Canyon/Zones/Zone_08",
+      "position": {
+        "x": -165,
+        "y": 86,
+        "z": -2800.5
+      },
+      "role": "label",
+      "size": {
+        "x": 26,
+        "y": 12,
+        "z": 1
+      },
+      "transparency": 0
+    },
+    {
+      "attributes": {
+        "ZoneId": "Z09",
+        "ZoneIndex": 9
+      },
+      "canCollide": true,
+      "canQuery": true,
+      "canTouch": true,
+      "castShadow": true,
+      "className": "Part",
+      "color": [
+        150,
+        150,
+        153
+      ],
+      "label": {
+        "face": "Top",
+        "text": "ZONE 09\nZONE 09"
+      },
+      "material": "SmoothPlastic",
+      "name": "Floor",
+      "path": "Canyon/Zones/Zone_09",
+      "position": {
+        "x": 0,
+        "y": -2,
+        "z": -3400
+      },
+      "role": "structural",
+      "size": {
+        "x": 300,
+        "y": 4,
+        "z": 400
+      },
+      "transparency": 0
+    },
+    {
+      "attributes": {
+        "ZoneId": "Z09",
+        "ZoneIndex": 9
+      },
+      "canCollide": true,
+      "canQuery": true,
+      "canTouch": true,
+      "castShadow": true,
+      "className": "Part",
+      "color": [
+        105,
+        104,
+        108
+      ],
+      "material": "Concrete",
+      "name": "WallLeft",
+      "path": "Canyon/Zones/Zone_09",
+      "position": {
+        "x": -165,
+        "y": 38,
+        "z": -3400
+      },
+      "role": "structural",
+      "size": {
+        "x": 30,
+        "y": 84,
+        "z": 400
+      },
+      "transparency": 0
+    },
+    {
+      "attributes": {
+        "ZoneId": "Z09",
+        "ZoneIndex": 9
+      },
+      "canCollide": true,
+      "canQuery": true,
+      "canTouch": true,
+      "castShadow": true,
+      "className": "Part",
+      "color": [
+        105,
+        104,
+        108
+      ],
+      "material": "Concrete",
+      "name": "WallRight",
+      "path": "Canyon/Zones/Zone_09",
+      "position": {
+        "x": 165,
+        "y": 38,
+        "z": -3400
+      },
+      "role": "structural",
+      "size": {
+        "x": 30,
+        "y": 84,
+        "z": 400
+      },
+      "transparency": 0
+    },
+    {
+      "attributes": {},
+      "canCollide": false,
+      "canQuery": false,
+      "canTouch": false,
+      "castShadow": false,
+      "className": "Part",
+      "color": [
+        230,
+        230,
+        232
+      ],
+      "material": "SmoothPlastic",
+      "name": "StartLine",
+      "path": "Canyon/Zones/Zone_09",
+      "position": {
+        "x": 0,
+        "y": 0.1,
+        "z": -3201
+      },
+      "role": "marker",
+      "size": {
+        "x": 300,
+        "y": 0.2,
+        "z": 2
+      },
+      "transparency": 0
+    },
+    {
+      "attributes": {
+        "ZoneId": "Z09",
+        "ZoneIndex": 9
+      },
+      "canCollide": true,
+      "canQuery": true,
+      "canTouch": true,
+      "castShadow": true,
+      "className": "Part",
+      "color": [
+        90,
+        90,
+        94
+      ],
+      "label": {
+        "face": "Back",
+        "text": "ZONE 09: ZONE 09"
+      },
+      "material": "SmoothPlastic",
+      "name": "Sign",
+      "path": "Canyon/Zones/Zone_09",
+      "position": {
+        "x": -165,
+        "y": 86,
+        "z": -3200.5
+      },
+      "role": "label",
+      "size": {
+        "x": 26,
+        "y": 12,
+        "z": 1
+      },
+      "transparency": 0
+    },
+    {
+      "attributes": {
+        "ZoneId": "Z10",
+        "ZoneIndex": 10
+      },
+      "canCollide": true,
+      "canQuery": true,
+      "canTouch": true,
+      "castShadow": true,
+      "className": "Part",
+      "color": [
+        135,
+        135,
+        138
+      ],
+      "label": {
+        "face": "Top",
+        "text": "ZONE 10\nZONE 10"
+      },
+      "material": "SmoothPlastic",
+      "name": "Floor",
+      "path": "Canyon/Zones/Zone_10",
+      "position": {
+        "x": 0,
+        "y": -2,
+        "z": -3800
+      },
+      "role": "structural",
+      "size": {
+        "x": 300,
+        "y": 4,
+        "z": 400
+      },
+      "transparency": 0
+    },
+    {
+      "attributes": {
+        "ZoneId": "Z10",
+        "ZoneIndex": 10
+      },
+      "canCollide": true,
+      "canQuery": true,
+      "canTouch": true,
+      "castShadow": true,
+      "className": "Part",
+      "color": [
+        105,
+        104,
+        108
+      ],
+      "material": "Concrete",
+      "name": "WallLeft",
+      "path": "Canyon/Zones/Zone_10",
+      "position": {
+        "x": -165,
+        "y": 38,
+        "z": -3800
+      },
+      "role": "structural",
+      "size": {
+        "x": 30,
+        "y": 84,
+        "z": 400
+      },
+      "transparency": 0
+    },
+    {
+      "attributes": {
+        "ZoneId": "Z10",
+        "ZoneIndex": 10
+      },
+      "canCollide": true,
+      "canQuery": true,
+      "canTouch": true,
+      "castShadow": true,
+      "className": "Part",
+      "color": [
+        105,
+        104,
+        108
+      ],
+      "material": "Concrete",
+      "name": "WallRight",
+      "path": "Canyon/Zones/Zone_10",
+      "position": {
+        "x": 165,
+        "y": 38,
+        "z": -3800
+      },
+      "role": "structural",
+      "size": {
+        "x": 30,
+        "y": 84,
+        "z": 400
+      },
+      "transparency": 0
+    },
+    {
+      "attributes": {},
+      "canCollide": false,
+      "canQuery": false,
+      "canTouch": false,
+      "castShadow": false,
+      "className": "Part",
+      "color": [
+        230,
+        230,
+        232
+      ],
+      "material": "SmoothPlastic",
+      "name": "StartLine",
+      "path": "Canyon/Zones/Zone_10",
+      "position": {
+        "x": 0,
+        "y": 0.1,
+        "z": -3601
+      },
+      "role": "marker",
+      "size": {
+        "x": 300,
+        "y": 0.2,
+        "z": 2
+      },
+      "transparency": 0
+    },
+    {
+      "attributes": {
+        "ZoneId": "Z10",
+        "ZoneIndex": 10
+      },
+      "canCollide": true,
+      "canQuery": true,
+      "canTouch": true,
+      "castShadow": true,
+      "className": "Part",
+      "color": [
+        90,
+        90,
+        94
+      ],
+      "label": {
+        "face": "Back",
+        "text": "ZONE 10: ZONE 10"
+      },
+      "material": "SmoothPlastic",
+      "name": "Sign",
+      "path": "Canyon/Zones/Zone_10",
+      "position": {
+        "x": -165,
+        "y": 86,
+        "z": -3600.5
+      },
+      "role": "label",
+      "size": {
+        "x": 26,
+        "y": 12,
+        "z": 1
+      },
+      "transparency": 0
+    },
+    {
+      "attributes": {
+        "ZoneId": "Z11",
+        "ZoneIndex": 11
+      },
+      "canCollide": true,
+      "canQuery": true,
+      "canTouch": true,
+      "castShadow": true,
+      "className": "Part",
+      "color": [
+        150,
+        150,
+        153
+      ],
+      "label": {
+        "face": "Top",
+        "text": "ZONE 11\nZONE 11"
+      },
+      "material": "SmoothPlastic",
+      "name": "Floor",
+      "path": "Canyon/Zones/Zone_11",
+      "position": {
+        "x": 0,
+        "y": -2,
+        "z": -4200
+      },
+      "role": "structural",
+      "size": {
+        "x": 300,
+        "y": 4,
+        "z": 400
+      },
+      "transparency": 0
+    },
+    {
+      "attributes": {
+        "ZoneId": "Z11",
+        "ZoneIndex": 11
+      },
+      "canCollide": true,
+      "canQuery": true,
+      "canTouch": true,
+      "castShadow": true,
+      "className": "Part",
+      "color": [
+        105,
+        104,
+        108
+      ],
+      "material": "Concrete",
+      "name": "WallLeft",
+      "path": "Canyon/Zones/Zone_11",
+      "position": {
+        "x": -165,
+        "y": 38,
+        "z": -4200
+      },
+      "role": "structural",
+      "size": {
+        "x": 30,
+        "y": 84,
+        "z": 400
+      },
+      "transparency": 0
+    },
+    {
+      "attributes": {
+        "ZoneId": "Z11",
+        "ZoneIndex": 11
+      },
+      "canCollide": true,
+      "canQuery": true,
+      "canTouch": true,
+      "castShadow": true,
+      "className": "Part",
+      "color": [
+        105,
+        104,
+        108
+      ],
+      "material": "Concrete",
+      "name": "WallRight",
+      "path": "Canyon/Zones/Zone_11",
+      "position": {
+        "x": 165,
+        "y": 38,
+        "z": -4200
+      },
+      "role": "structural",
+      "size": {
+        "x": 30,
+        "y": 84,
+        "z": 400
+      },
+      "transparency": 0
+    },
+    {
+      "attributes": {},
+      "canCollide": false,
+      "canQuery": false,
+      "canTouch": false,
+      "castShadow": false,
+      "className": "Part",
+      "color": [
+        230,
+        230,
+        232
+      ],
+      "material": "SmoothPlastic",
+      "name": "StartLine",
+      "path": "Canyon/Zones/Zone_11",
+      "position": {
+        "x": 0,
+        "y": 0.1,
+        "z": -4001
+      },
+      "role": "marker",
+      "size": {
+        "x": 300,
+        "y": 0.2,
+        "z": 2
+      },
+      "transparency": 0
+    },
+    {
+      "attributes": {
+        "ZoneId": "Z11",
+        "ZoneIndex": 11
+      },
+      "canCollide": true,
+      "canQuery": true,
+      "canTouch": true,
+      "castShadow": true,
+      "className": "Part",
+      "color": [
+        90,
+        90,
+        94
+      ],
+      "label": {
+        "face": "Back",
+        "text": "ZONE 11: ZONE 11"
+      },
+      "material": "SmoothPlastic",
+      "name": "Sign",
+      "path": "Canyon/Zones/Zone_11",
+      "position": {
+        "x": -165,
+        "y": 86,
+        "z": -4000.5
+      },
+      "role": "label",
+      "size": {
+        "x": 26,
+        "y": 12,
+        "z": 1
+      },
+      "transparency": 0
+    },
+    {
+      "attributes": {},
+      "canCollide": true,
+      "canQuery": true,
+      "canTouch": true,
+      "castShadow": true,
+      "className": "Part",
+      "color": [
+        105,
+        104,
+        108
+      ],
+      "material": "Concrete",
+      "name": "EndCap",
+      "path": "Canyon",
+      "position": {
+        "x": 0,
+        "y": 38,
+        "z": -4415
+      },
+      "role": "structural",
+      "size": {
+        "x": 360,
+        "y": 84,
+        "z": 30
+      },
+      "transparency": 0
+    },
+    {
+      "attributes": {
+        "ZoneId": "Z12",
+        "ZoneIndex": 12
+      },
+      "canCollide": false,
+      "canQuery": false,
+      "canTouch": false,
+      "castShadow": false,
+      "className": "Part",
+      "color": [
+        200,
+        200,
+        205
+      ],
+      "label": {
+        "face": "Top",
+        "text": "RESERVED ZONE 12 (V1.1)"
+      },
+      "material": "SmoothPlastic",
+      "name": "Footprint",
+      "path": "ReservedZones/Reserved_12",
+      "position": {
+        "x": 0,
+        "y": -2,
+        "z": -4615
+      },
+      "role": "reserved",
+      "size": {
+        "x": 360,
+        "y": 4,
+        "z": 370
+      },
+      "transparency": 0.85
+    },
+    {
+      "attributes": {
+        "ZoneId": "Z13",
+        "ZoneIndex": 13
+      },
+      "canCollide": false,
+      "canQuery": false,
+      "canTouch": false,
+      "castShadow": false,
+      "className": "Part",
+      "color": [
+        200,
+        200,
+        205
+      ],
+      "label": {
+        "face": "Top",
+        "text": "RESERVED ZONE 13 (V1.2)"
+      },
+      "material": "SmoothPlastic",
+      "name": "Footprint",
+      "path": "ReservedZones/Reserved_13",
+      "position": {
+        "x": 0,
+        "y": -2,
+        "z": -5000
+      },
+      "role": "reserved",
+      "size": {
+        "x": 360,
+        "y": 4,
+        "z": 400
+      },
+      "transparency": 0.85
+    },
+    {
+      "attributes": {
+        "ZoneId": "Z14",
+        "ZoneIndex": 14
+      },
+      "canCollide": false,
+      "canQuery": false,
+      "canTouch": false,
+      "castShadow": false,
+      "className": "Part",
+      "color": [
+        200,
+        200,
+        205
+      ],
+      "label": {
+        "face": "Top",
+        "text": "RESERVED ZONE 14 (V1.3)"
+      },
+      "material": "SmoothPlastic",
+      "name": "Footprint",
+      "path": "ReservedZones/Reserved_14",
+      "position": {
+        "x": 0,
+        "y": -2,
+        "z": -5400
+      },
+      "role": "reserved",
+      "size": {
+        "x": 360,
+        "y": 4,
+        "z": 400
+      },
+      "transparency": 0.85
+    },
+    {
+      "attributes": {
+        "ZoneId": "Z15",
+        "ZoneIndex": 15
+      },
+      "canCollide": false,
+      "canQuery": false,
+      "canTouch": false,
+      "castShadow": false,
+      "className": "Part",
+      "color": [
+        200,
+        200,
+        205
+      ],
+      "label": {
+        "face": "Top",
+        "text": "RESERVED ZONE 15 (V1.4)"
+      },
+      "material": "SmoothPlastic",
+      "name": "Footprint",
+      "path": "ReservedZones/Reserved_15",
+      "position": {
+        "x": 0,
+        "y": -2,
+        "z": -5800
+      },
+      "role": "reserved",
+      "size": {
+        "x": 360,
+        "y": 4,
+        "z": 400
+      },
+      "transparency": 0.85
+    },
+    {
+      "attributes": {
+        "ZoneId": "Z16",
+        "ZoneIndex": 16
+      },
+      "canCollide": false,
+      "canQuery": false,
+      "canTouch": false,
+      "castShadow": false,
+      "className": "Part",
+      "color": [
+        200,
+        200,
+        205
+      ],
+      "label": {
+        "face": "Top",
+        "text": "RESERVED ZONE 16 (V1.5)"
+      },
+      "material": "SmoothPlastic",
+      "name": "Footprint",
+      "path": "ReservedZones/Reserved_16",
+      "position": {
+        "x": 0,
+        "y": -2,
+        "z": -6200
+      },
+      "role": "reserved",
+      "size": {
+        "x": 360,
+        "y": 4,
+        "z": 400
+      },
+      "transparency": 0.85
+    },
+    {
+      "attributes": {
+        "ZoneId": "Z17",
+        "ZoneIndex": 17
+      },
+      "canCollide": false,
+      "canQuery": false,
+      "canTouch": false,
+      "castShadow": false,
+      "className": "Part",
+      "color": [
+        200,
+        200,
+        205
+      ],
+      "label": {
+        "face": "Top",
+        "text": "RESERVED ZONE 17 (V1.6)"
+      },
+      "material": "SmoothPlastic",
+      "name": "Footprint",
+      "path": "ReservedZones/Reserved_17",
+      "position": {
+        "x": 0,
+        "y": -2,
+        "z": -6600
+      },
+      "role": "reserved",
+      "size": {
+        "x": 360,
+        "y": 4,
+        "z": 400
+      },
+      "transparency": 0.85
+    },
+    {
+      "attributes": {
+        "ZoneId": "Z18",
+        "ZoneIndex": 18
+      },
+      "canCollide": false,
+      "canQuery": false,
+      "canTouch": false,
+      "castShadow": false,
+      "className": "Part",
+      "color": [
+        200,
+        200,
+        205
+      ],
+      "label": {
+        "face": "Top",
+        "text": "RESERVED ZONE 18 (V1.7)"
+      },
+      "material": "SmoothPlastic",
+      "name": "Footprint",
+      "path": "ReservedZones/Reserved_18",
+      "position": {
+        "x": 0,
+        "y": -2,
+        "z": -7000
+      },
+      "role": "reserved",
+      "size": {
+        "x": 360,
+        "y": 4,
+        "z": 400
+      },
+      "transparency": 0.85
+    },
+    {
+      "attributes": {},
+      "canCollide": true,
+      "canQuery": false,
+      "canTouch": true,
+      "castShadow": false,
+      "className": "Part",
+      "color": [
+        255,
+        255,
+        255
+      ],
+      "material": "SmoothPlastic",
+      "name": "BoundaryLeft_01",
+      "path": "Boundaries",
+      "position": {
+        "x": -182,
+        "y": 98,
+        "z": -6263
+      },
+      "role": "barrier",
+      "size": {
+        "x": 4,
+        "y": 204,
+        "z": 1882
+      },
+      "transparency": 1
+    },
+    {
+      "attributes": {},
+      "canCollide": true,
+      "canQuery": false,
+      "canTouch": true,
+      "castShadow": false,
+      "className": "Part",
+      "color": [
+        255,
+        255,
+        255
+      ],
+      "material": "SmoothPlastic",
+      "name": "BoundaryLeft_02",
+      "path": "Boundaries",
+      "position": {
+        "x": -182,
+        "y": 98,
+        "z": -4381
+      },
+      "role": "barrier",
+      "size": {
+        "x": 4,
+        "y": 204,
+        "z": 1882
+      },
+      "transparency": 1
+    },
+    {
+      "attributes": {},
+      "canCollide": true,
+      "canQuery": false,
+      "canTouch": true,
+      "castShadow": false,
+      "className": "Part",
+      "color": [
+        255,
+        255,
+        255
+      ],
+      "material": "SmoothPlastic",
+      "name": "BoundaryLeft_03",
+      "path": "Boundaries",
+      "position": {
+        "x": -182,
+        "y": 98,
+        "z": -2499
+      },
+      "role": "barrier",
+      "size": {
+        "x": 4,
+        "y": 204,
+        "z": 1882
+      },
+      "transparency": 1
+    },
+    {
+      "attributes": {},
+      "canCollide": true,
+      "canQuery": false,
+      "canTouch": true,
+      "castShadow": false,
+      "className": "Part",
+      "color": [
+        255,
+        255,
+        255
+      ],
+      "material": "SmoothPlastic",
+      "name": "BoundaryLeft_04",
+      "path": "Boundaries",
+      "position": {
+        "x": -182,
+        "y": 98,
+        "z": -617
+      },
+      "role": "barrier",
+      "size": {
+        "x": 4,
+        "y": 204,
+        "z": 1882
+      },
+      "transparency": 1
+    },
+    {
+      "attributes": {},
+      "canCollide": true,
+      "canQuery": false,
+      "canTouch": true,
+      "castShadow": false,
+      "className": "Part",
+      "color": [
+        255,
+        255,
+        255
+      ],
+      "material": "SmoothPlastic",
+      "name": "BoundaryRight_01",
+      "path": "Boundaries",
+      "position": {
+        "x": 182,
+        "y": 98,
+        "z": -6263
+      },
+      "role": "barrier",
+      "size": {
+        "x": 4,
+        "y": 204,
+        "z": 1882
+      },
+      "transparency": 1
+    },
+    {
+      "attributes": {},
+      "canCollide": true,
+      "canQuery": false,
+      "canTouch": true,
+      "castShadow": false,
+      "className": "Part",
+      "color": [
+        255,
+        255,
+        255
+      ],
+      "material": "SmoothPlastic",
+      "name": "BoundaryRight_02",
+      "path": "Boundaries",
+      "position": {
+        "x": 182,
+        "y": 98,
+        "z": -4381
+      },
+      "role": "barrier",
+      "size": {
+        "x": 4,
+        "y": 204,
+        "z": 1882
+      },
+      "transparency": 1
+    },
+    {
+      "attributes": {},
+      "canCollide": true,
+      "canQuery": false,
+      "canTouch": true,
+      "castShadow": false,
+      "className": "Part",
+      "color": [
+        255,
+        255,
+        255
+      ],
+      "material": "SmoothPlastic",
+      "name": "BoundaryRight_03",
+      "path": "Boundaries",
+      "position": {
+        "x": 182,
+        "y": 98,
+        "z": -2499
+      },
+      "role": "barrier",
+      "size": {
+        "x": 4,
+        "y": 204,
+        "z": 1882
+      },
+      "transparency": 1
+    },
+    {
+      "attributes": {},
+      "canCollide": true,
+      "canQuery": false,
+      "canTouch": true,
+      "castShadow": false,
+      "className": "Part",
+      "color": [
+        255,
+        255,
+        255
+      ],
+      "material": "SmoothPlastic",
+      "name": "BoundaryRight_04",
+      "path": "Boundaries",
+      "position": {
+        "x": 182,
+        "y": 98,
+        "z": -617
+      },
+      "role": "barrier",
+      "size": {
+        "x": 4,
+        "y": 204,
+        "z": 1882
+      },
+      "transparency": 1
+    },
+    {
+      "attributes": {},
+      "canCollide": true,
+      "canQuery": false,
+      "canTouch": true,
+      "castShadow": false,
+      "className": "Part",
+      "color": [
+        255,
+        255,
+        255
+      ],
+      "material": "SmoothPlastic",
+      "name": "BoundaryBack",
+      "path": "Boundaries",
+      "position": {
+        "x": 0,
+        "y": 98,
+        "z": 322
+      },
+      "role": "barrier",
+      "size": {
+        "x": 360,
+        "y": 204,
+        "z": 4
+      },
+      "transparency": 1
+    },
+    {
+      "attributes": {},
+      "canCollide": true,
+      "canQuery": false,
+      "canTouch": true,
+      "castShadow": false,
+      "className": "Part",
+      "color": [
+        255,
+        255,
+        255
+      ],
+      "material": "SmoothPlastic",
+      "name": "BoundaryFar",
+      "path": "Boundaries",
+      "position": {
+        "x": 0,
+        "y": 98,
+        "z": -7202
+      },
+      "role": "barrier",
+      "size": {
+        "x": 360,
+        "y": 204,
+        "z": 4
+      },
+      "transparency": 1
+    }
+  ],
+  "plots": [
+    {
+      "column": 1,
+      "index": 1,
+      "row": 1,
+      "xMax": -67.5,
+      "xMin": -157.5,
+      "zMax": 310,
+      "zMin": 200
+    },
+    {
+      "column": 2,
+      "index": 2,
+      "row": 1,
+      "xMax": 45,
+      "xMin": -45,
+      "zMax": 310,
+      "zMin": 200
+    },
+    {
+      "column": 3,
+      "index": 3,
+      "row": 1,
+      "xMax": 157.5,
+      "xMin": 67.5,
+      "zMax": 310,
+      "zMin": 200
+    },
+    {
+      "column": 1,
+      "index": 4,
+      "row": 2,
+      "xMax": -67.5,
+      "xMin": -157.5,
+      "zMax": 190,
+      "zMin": 80
+    },
+    {
+      "column": 2,
+      "index": 5,
+      "row": 2,
+      "xMax": 45,
+      "xMin": -45,
+      "zMax": 190,
+      "zMin": 80
+    },
+    {
+      "column": 3,
+      "index": 6,
+      "row": 2,
+      "xMax": 157.5,
+      "xMin": 67.5,
+      "zMax": 190,
+      "zMin": 80
+    }
+  ],
+  "rootName": "SimulatorMap",
+  "zones": [
+    {
+      "id": "Z01",
+      "index": 1,
+      "name": "Scrapyard",
+      "release": "V1.0",
+      "status": "active",
+      "zMax": -0.0,
+      "zMin": -400
+    },
+    {
+      "id": "Z02",
+      "index": 2,
+      "name": "Zone 02",
+      "release": "V1.0",
+      "status": "active",
+      "zMax": -400,
+      "zMin": -800
+    },
+    {
+      "id": "Z03",
+      "index": 3,
+      "name": "Zone 03",
+      "release": "V1.0",
+      "status": "active",
+      "zMax": -800,
+      "zMin": -1200
+    },
+    {
+      "id": "Z04",
+      "index": 4,
+      "name": "Zone 04",
+      "release": "V1.0",
+      "status": "active",
+      "zMax": -1200,
+      "zMin": -1600
+    },
+    {
+      "id": "Z05",
+      "index": 5,
+      "name": "Zone 05",
+      "release": "V1.0",
+      "status": "active",
+      "zMax": -1600,
+      "zMin": -2000
+    },
+    {
+      "id": "Z06",
+      "index": 6,
+      "name": "Zone 06",
+      "release": "V1.0",
+      "status": "active",
+      "zMax": -2000,
+      "zMin": -2400
+    },
+    {
+      "id": "Z07",
+      "index": 7,
+      "name": "Zone 07",
+      "release": "V1.0",
+      "status": "active",
+      "zMax": -2400,
+      "zMin": -2800
+    },
+    {
+      "id": "Z08",
+      "index": 8,
+      "name": "Zone 08",
+      "release": "V1.0",
+      "status": "active",
+      "zMax": -2800,
+      "zMin": -3200
+    },
+    {
+      "id": "Z09",
+      "index": 9,
+      "name": "Zone 09",
+      "release": "V1.0",
+      "status": "active",
+      "zMax": -3200,
+      "zMin": -3600
+    },
+    {
+      "id": "Z10",
+      "index": 10,
+      "name": "Zone 10",
+      "release": "V1.0",
+      "status": "active",
+      "zMax": -3600,
+      "zMin": -4000
+    },
+    {
+      "id": "Z11",
+      "index": 11,
+      "name": "Zone 11",
+      "release": "V1.0",
+      "status": "active",
+      "zMax": -4000,
+      "zMin": -4400
+    },
+    {
+      "id": "Z12",
+      "index": 12,
+      "name": "Zone 12",
+      "release": "V1.1",
+      "status": "reserved",
+      "zMax": -4400,
+      "zMin": -4800
+    },
+    {
+      "id": "Z13",
+      "index": 13,
+      "name": "Zone 13",
+      "release": "V1.2",
+      "status": "reserved",
+      "zMax": -4800,
+      "zMin": -5200
+    },
+    {
+      "id": "Z14",
+      "index": 14,
+      "name": "Zone 14",
+      "release": "V1.3",
+      "status": "reserved",
+      "zMax": -5200,
+      "zMin": -5600
+    },
+    {
+      "id": "Z15",
+      "index": 15,
+      "name": "Zone 15",
+      "release": "V1.4",
+      "status": "reserved",
+      "zMax": -5600,
+      "zMin": -6000
+    },
+    {
+      "id": "Z16",
+      "index": 16,
+      "name": "Zone 16",
+      "release": "V1.5",
+      "status": "reserved",
+      "zMax": -6000,
+      "zMin": -6400
+    },
+    {
+      "id": "Z17",
+      "index": 17,
+      "name": "Zone 17",
+      "release": "V1.6",
+      "status": "reserved",
+      "zMax": -6400,
+      "zMin": -6800
+    },
+    {
+      "id": "Z18",
+      "index": 18,
+      "name": "Zone 18",
+      "release": "V1.7",
+      "status": "reserved",
+      "zMax": -6800,
+      "zMin": -7200
+    }
+  ]
+}

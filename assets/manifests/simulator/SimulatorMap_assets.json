@@ -1,0 +1,2539 @@
+{
+  "source": "assets/manifests/simulator/SimulatorMap_layout.json",
+  "blend": "assets/blender/simulator/SnipeForAI_MasterMap.blend",
+  "units": "studs, Roblox axes (Y up)",
+  "meshes": [
+    {
+      "name": "SM_SnipingPlatform_PlatformDeck",
+      "collection": "SnipingPlatform",
+      "fbx": "assets/exports/simulator/SnipingPlatform.fbx",
+      "exported": true,
+      "tris": 8,
+      "size": [
+        360,
+        44,
+        40
+      ],
+      "position": [
+        0,
+        18,
+        20
+      ],
+      "color": [
+        175,
+        175,
+        178
+      ],
+      "material": "SmoothPlastic",
+      "transparency": 0,
+      "canCollide": true,
+      "collisionFidelity": "Box",
+      "role": "structural",
+      "layoutPath": "SnipingPlatform/PlatformDeck"
+    },
+    {
+      "name": "SM_SnipingPlatform_EdgeRail",
+      "collection": "SnipingPlatform",
+      "fbx": "assets/exports/simulator/SnipingPlatform.fbx",
+      "exported": true,
+      "tris": 10,
+      "size": [
+        360,
+        3,
+        1
+      ],
+      "position": [
+        0,
+        41.5,
+        0.5
+      ],
+      "color": [
+        120,
+        120,
+        124
+      ],
+      "material": "SmoothPlastic",
+      "transparency": 0,
+      "canCollide": true,
+      "collisionFidelity": "Box",
+      "role": "structural",
+      "layoutPath": "SnipingPlatform/EdgeRail"
+    },
+    {
+      "name": "COL_SnipingPlatform_ViewBarrier",
+      "collection": "SnipingPlatform",
+      "fbx": "assets/exports/simulator/SnipingPlatform.fbx",
+      "exported": true,
+      "tris": 12,
+      "size": [
+        360,
+        157,
+        1
+      ],
+      "position": [
+        0,
+        121.5,
+        0.5
+      ],
+      "color": [
+        255,
+        255,
+        255
+      ],
+      "material": "SmoothPlastic",
+      "transparency": 1,
+      "canCollide": true,
+      "collisionFidelity": "Box",
+      "role": "barrier",
+      "layoutPath": "SnipingPlatform/ViewBarrier"
+    },
+    {
+      "name": "SM_CourtyardFloor",
+      "collection": "PlayerArea",
+      "fbx": "assets/exports/simulator/PlayerArea.fbx",
+      "exported": true,
+      "tris": 8,
+      "size": [
+        360,
+        44,
+        280
+      ],
+      "position": [
+        0,
+        18,
+        180
+      ],
+      "color": [
+        163,
+        162,
+        165
+      ],
+      "material": "SmoothPlastic",
+      "transparency": 0,
+      "canCollide": true,
+      "collisionFidelity": "Box",
+      "role": "structural",
+      "layoutPath": "Courtyard/CourtyardFloor"
+    },
+    {
+      "name": "SM_Facility_Shop_Pad",
+      "collection": "PlayerArea",
+      "fbx": "assets/exports/simulator/PlayerArea.fbx",
+      "exported": true,
+      "tris": 10,
+      "size": [
+        75,
+        0.5,
+        20
+      ],
+      "position": [
+        -130.5,
+        40.25,
+        60
+      ],
+      "color": [
+        185,
+        185,
+        188
+      ],
+      "material": "SmoothPlastic",
+      "transparency": 0,
+      "canCollide": true,
+      "collisionFidelity": "Box",
+      "role": "structural",
+      "layoutPath": "Courtyard/Facilities/Shop/Pad"
+    },
+    {
+      "name": "SM_Facility_Index_Pad",
+      "collection": "PlayerArea",
+      "fbx": "assets/exports/simulator/PlayerArea.fbx",
+      "exported": true,
+      "tris": 10,
+      "size": [
+        75,
+        0.5,
+        20
+      ],
+      "position": [
+        -43.5,
+        40.25,
+        60
+      ],
+      "color": [
+        185,
+        185,
+        188
+      ],
+      "material": "SmoothPlastic",
+      "transparency": 0,
+      "canCollide": true,
+      "collisionFidelity": "Box",
+      "role": "structural",
+      "layoutPath": "Courtyard/Facilities/Index/Pad"
+    },
+    {
+      "name": "SM_Facility_Rewards_Pad",
+      "collection": "PlayerArea",
+      "fbx": "assets/exports/simulator/PlayerArea.fbx",
+      "exported": true,
+      "tris": 10,
+      "size": [
+        75,
+        0.5,
+        20
+      ],
+      "position": [
+        43.5,
+        40.25,
+        60
+      ],
+      "color": [
+        185,
+        185,
+        188
+      ],
+      "material": "SmoothPlastic",
+      "transparency": 0,
+      "canCollide": true,
+      "collisionFidelity": "Box",
+      "role": "structural",
+      "layoutPath": "Courtyard/Facilities/Rewards/Pad"
+    },
+    {
+      "name": "SM_Facility_Events_Pad",
+      "collection": "PlayerArea",
+      "fbx": "assets/exports/simulator/PlayerArea.fbx",
+      "exported": true,
+      "tris": 10,
+      "size": [
+        75,
+        0.5,
+        20
+      ],
+      "position": [
+        130.5,
+        40.25,
+        60
+      ],
+      "color": [
+        185,
+        185,
+        188
+      ],
+      "material": "SmoothPlastic",
+      "transparency": 0,
+      "canCollide": true,
+      "collisionFidelity": "Box",
+      "role": "structural",
+      "layoutPath": "Courtyard/Facilities/Events/Pad"
+    },
+    {
+      "name": "SM_Plot01_Pad",
+      "collection": "PlayerPlots",
+      "fbx": "assets/exports/simulator/PlayerPlots.fbx",
+      "exported": true,
+      "tris": 10,
+      "size": [
+        90,
+        0.5,
+        110
+      ],
+      "position": [
+        -112.5,
+        40.25,
+        255
+      ],
+      "color": [
+        199,
+        199,
+        202
+      ],
+      "material": "SmoothPlastic",
+      "transparency": 0,
+      "canCollide": true,
+      "collisionFidelity": "Box",
+      "role": "structural",
+      "layoutPath": "Courtyard/Plots/Plot_01/Pad"
+    },
+    {
+      "name": "SM_Plot02_Pad",
+      "collection": "PlayerPlots",
+      "fbx": "assets/exports/simulator/PlayerPlots.fbx",
+      "exported": true,
+      "tris": 10,
+      "size": [
+        90,
+        0.5,
+        110
+      ],
+      "position": [
+        0,
+        40.25,
+        255
+      ],
+      "color": [
+        199,
+        199,
+        202
+      ],
+      "material": "SmoothPlastic",
+      "transparency": 0,
+      "canCollide": true,
+      "collisionFidelity": "Box",
+      "role": "structural",
+      "layoutPath": "Courtyard/Plots/Plot_02/Pad"
+    },
+    {
+      "name": "SM_Plot03_Pad",
+      "collection": "PlayerPlots",
+      "fbx": "assets/exports/simulator/PlayerPlots.fbx",
+      "exported": true,
+      "tris": 10,
+      "size": [
+        90,
+        0.5,
+        110
+      ],
+      "position": [
+        112.5,
+        40.25,
+        255
+      ],
+      "color": [
+        199,
+        199,
+        202
+      ],
+      "material": "SmoothPlastic",
+      "transparency": 0,
+      "canCollide": true,
+      "collisionFidelity": "Box",
+      "role": "structural",
+      "layoutPath": "Courtyard/Plots/Plot_03/Pad"
+    },
+    {
+      "name": "SM_Plot04_Pad",
+      "collection": "PlayerPlots",
+      "fbx": "assets/exports/simulator/PlayerPlots.fbx",
+      "exported": true,
+      "tris": 10,
+      "size": [
+        90,
+        0.5,
+        110
+      ],
+      "position": [
+        -112.5,
+        40.25,
+        135
+      ],
+      "color": [
+        199,
+        199,
+        202
+      ],
+      "material": "SmoothPlastic",
+      "transparency": 0,
+      "canCollide": true,
+      "collisionFidelity": "Box",
+      "role": "structural",
+      "layoutPath": "Courtyard/Plots/Plot_04/Pad"
+    },
+    {
+      "name": "SM_Plot05_Pad",
+      "collection": "PlayerPlots",
+      "fbx": "assets/exports/simulator/PlayerPlots.fbx",
+      "exported": true,
+      "tris": 10,
+      "size": [
+        90,
+        0.5,
+        110
+      ],
+      "position": [
+        0,
+        40.25,
+        135
+      ],
+      "color": [
+        199,
+        199,
+        202
+      ],
+      "material": "SmoothPlastic",
+      "transparency": 0,
+      "canCollide": true,
+      "collisionFidelity": "Box",
+      "role": "structural",
+      "layoutPath": "Courtyard/Plots/Plot_05/Pad"
+    },
+    {
+      "name": "SM_Plot06_Pad",
+      "collection": "PlayerPlots",
+      "fbx": "assets/exports/simulator/PlayerPlots.fbx",
+      "exported": true,
+      "tris": 10,
+      "size": [
+        90,
+        0.5,
+        110
+      ],
+      "position": [
+        112.5,
+        40.25,
+        135
+      ],
+      "color": [
+        199,
+        199,
+        202
+      ],
+      "material": "SmoothPlastic",
+      "transparency": 0,
+      "canCollide": true,
+      "collisionFidelity": "Box",
+      "role": "structural",
+      "layoutPath": "Courtyard/Plots/Plot_06/Pad"
+    },
+    {
+      "name": "SM_Zone01_Floor",
+      "collection": "Zone01",
+      "fbx": "assets/exports/simulator/Zone01.fbx",
+      "exported": true,
+      "tris": 4,
+      "size": [
+        300,
+        4,
+        400
+      ],
+      "position": [
+        0,
+        -2,
+        -200
+      ],
+      "color": [
+        150,
+        150,
+        153
+      ],
+      "material": "SmoothPlastic",
+      "transparency": 0,
+      "canCollide": true,
+      "collisionFidelity": "Box",
+      "role": "structural",
+      "layoutPath": "Canyon/Zones/Zone_01/Floor"
+    },
+    {
+      "name": "SM_Zone01_WallLeft",
+      "collection": "CanyonWalls",
+      "fbx": "assets/exports/simulator/CanyonWalls.fbx",
+      "exported": true,
+      "tris": 8,
+      "size": [
+        30,
+        84,
+        400
+      ],
+      "position": [
+        -165,
+        38,
+        -200
+      ],
+      "color": [
+        105,
+        104,
+        108
+      ],
+      "material": "Concrete",
+      "transparency": 0,
+      "canCollide": true,
+      "collisionFidelity": "Box",
+      "role": "structural",
+      "layoutPath": "Canyon/Zones/Zone_01/WallLeft"
+    },
+    {
+      "name": "SM_Zone01_WallRight",
+      "collection": "CanyonWalls",
+      "fbx": "assets/exports/simulator/CanyonWalls.fbx",
+      "exported": true,
+      "tris": 8,
+      "size": [
+        30,
+        84,
+        400
+      ],
+      "position": [
+        165,
+        38,
+        -200
+      ],
+      "color": [
+        105,
+        104,
+        108
+      ],
+      "material": "Concrete",
+      "transparency": 0,
+      "canCollide": true,
+      "collisionFidelity": "Box",
+      "role": "structural",
+      "layoutPath": "Canyon/Zones/Zone_01/WallRight"
+    },
+    {
+      "name": "SM_Zone01_StartLine",
+      "collection": "Zone01",
+      "fbx": "assets/exports/simulator/Zone01.fbx",
+      "exported": true,
+      "tris": 4,
+      "size": [
+        300,
+        0.2,
+        2
+      ],
+      "position": [
+        0,
+        0.1,
+        -1
+      ],
+      "color": [
+        230,
+        230,
+        232
+      ],
+      "material": "SmoothPlastic",
+      "transparency": 0,
+      "canCollide": false,
+      "collisionFidelity": "Box",
+      "role": "marker",
+      "layoutPath": "Canyon/Zones/Zone_01/StartLine"
+    },
+    {
+      "name": "SM_Zone01_Sign",
+      "collection": "Zone01",
+      "fbx": "assets/exports/simulator/Zone01.fbx",
+      "exported": true,
+      "tris": 10,
+      "size": [
+        26,
+        12,
+        1
+      ],
+      "position": [
+        -165,
+        86,
+        -0.5
+      ],
+      "color": [
+        90,
+        90,
+        94
+      ],
+      "material": "SmoothPlastic",
+      "transparency": 0,
+      "canCollide": true,
+      "collisionFidelity": "Box",
+      "role": "label",
+      "layoutPath": "Canyon/Zones/Zone_01/Sign"
+    },
+    {
+      "name": "SM_Zone02_Floor",
+      "collection": "Zone02",
+      "fbx": "assets/exports/simulator/Zone02.fbx",
+      "exported": true,
+      "tris": 4,
+      "size": [
+        300,
+        4,
+        400
+      ],
+      "position": [
+        0,
+        -2,
+        -600
+      ],
+      "color": [
+        135,
+        135,
+        138
+      ],
+      "material": "SmoothPlastic",
+      "transparency": 0,
+      "canCollide": true,
+      "collisionFidelity": "Box",
+      "role": "structural",
+      "layoutPath": "Canyon/Zones/Zone_02/Floor"
+    },
+    {
+      "name": "SM_Zone02_WallLeft",
+      "collection": "CanyonWalls",
+      "fbx": "assets/exports/simulator/CanyonWalls.fbx",
+      "exported": true,
+      "tris": 6,
+      "size": [
+        30,
+        84,
+        400
+      ],
+      "position": [
+        -165,
+        38,
+        -600
+      ],
+      "color": [
+        105,
+        104,
+        108
+      ],
+      "material": "Concrete",
+      "transparency": 0,
+      "canCollide": true,
+      "collisionFidelity": "Box",
+      "role": "structural",
+      "layoutPath": "Canyon/Zones/Zone_02/WallLeft"
+    },
+    {
+      "name": "SM_Zone02_WallRight",
+      "collection": "CanyonWalls",
+      "fbx": "assets/exports/simulator/CanyonWalls.fbx",
+      "exported": true,
+      "tris": 6,
+      "size": [
+        30,
+        84,
+        400
+      ],
+      "position": [
+        165,
+        38,
+        -600
+      ],
+      "color": [
+        105,
+        104,
+        108
+      ],
+      "material": "Concrete",
+      "transparency": 0,
+      "canCollide": true,
+      "collisionFidelity": "Box",
+      "role": "structural",
+      "layoutPath": "Canyon/Zones/Zone_02/WallRight"
+    },
+    {
+      "name": "SM_Zone02_StartLine",
+      "collection": "Zone02",
+      "fbx": "assets/exports/simulator/Zone02.fbx",
+      "exported": true,
+      "tris": 6,
+      "size": [
+        300,
+        0.2,
+        2
+      ],
+      "position": [
+        0,
+        0.1,
+        -401
+      ],
+      "color": [
+        230,
+        230,
+        232
+      ],
+      "material": "SmoothPlastic",
+      "transparency": 0,
+      "canCollide": false,
+      "collisionFidelity": "Box",
+      "role": "marker",
+      "layoutPath": "Canyon/Zones/Zone_02/StartLine"
+    },
+    {
+      "name": "SM_Zone02_Sign",
+      "collection": "Zone02",
+      "fbx": "assets/exports/simulator/Zone02.fbx",
+      "exported": true,
+      "tris": 10,
+      "size": [
+        26,
+        12,
+        1
+      ],
+      "position": [
+        -165,
+        86,
+        -400.5
+      ],
+      "color": [
+        90,
+        90,
+        94
+      ],
+      "material": "SmoothPlastic",
+      "transparency": 0,
+      "canCollide": true,
+      "collisionFidelity": "Box",
+      "role": "label",
+      "layoutPath": "Canyon/Zones/Zone_02/Sign"
+    },
+    {
+      "name": "SM_Zone03_Floor",
+      "collection": "Zone03",
+      "fbx": "assets/exports/simulator/Zone03.fbx",
+      "exported": true,
+      "tris": 4,
+      "size": [
+        300,
+        4,
+        400
+      ],
+      "position": [
+        0,
+        -2,
+        -1000
+      ],
+      "color": [
+        150,
+        150,
+        153
+      ],
+      "material": "SmoothPlastic",
+      "transparency": 0,
+      "canCollide": true,
+      "collisionFidelity": "Box",
+      "role": "structural",
+      "layoutPath": "Canyon/Zones/Zone_03/Floor"
+    },
+    {
+      "name": "SM_Zone03_WallLeft",
+      "collection": "CanyonWalls",
+      "fbx": "assets/exports/simulator/CanyonWalls.fbx",
+      "exported": true,
+      "tris": 6,
+      "size": [
+        30,
+        84,
+        400
+      ],
+      "position": [
+        -165,
+        38,
+        -1000
+      ],
+      "color": [
+        105,
+        104,
+        108
+      ],
+      "material": "Concrete",
+      "transparency": 0,
+      "canCollide": true,
+      "collisionFidelity": "Box",
+      "role": "structural",
+      "layoutPath": "Canyon/Zones/Zone_03/WallLeft"
+    },
+    {
+      "name": "SM_Zone03_WallRight",
+      "collection": "CanyonWalls",
+      "fbx": "assets/exports/simulator/CanyonWalls.fbx",
+      "exported": true,
+      "tris": 6,
+      "size": [
+        30,
+        84,
+        400
+      ],
+      "position": [
+        165,
+        38,
+        -1000
+      ],
+      "color": [
+        105,
+        104,
+        108
+      ],
+      "material": "Concrete",
+      "transparency": 0,
+      "canCollide": true,
+      "collisionFidelity": "Box",
+      "role": "structural",
+      "layoutPath": "Canyon/Zones/Zone_03/WallRight"
+    },
+    {
+      "name": "SM_Zone03_StartLine",
+      "collection": "Zone03",
+      "fbx": "assets/exports/simulator/Zone03.fbx",
+      "exported": true,
+      "tris": 6,
+      "size": [
+        300,
+        0.2,
+        2
+      ],
+      "position": [
+        0,
+        0.1,
+        -801
+      ],
+      "color": [
+        230,
+        230,
+        232
+      ],
+      "material": "SmoothPlastic",
+      "transparency": 0,
+      "canCollide": false,
+      "collisionFidelity": "Box",
+      "role": "marker",
+      "layoutPath": "Canyon/Zones/Zone_03/StartLine"
+    },
+    {
+      "name": "SM_Zone03_Sign",
+      "collection": "Zone03",
+      "fbx": "assets/exports/simulator/Zone03.fbx",
+      "exported": true,
+      "tris": 10,
+      "size": [
+        26,
+        12,
+        1
+      ],
+      "position": [
+        -165,
+        86,
+        -800.5
+      ],
+      "color": [
+        90,
+        90,
+        94
+      ],
+      "material": "SmoothPlastic",
+      "transparency": 0,
+      "canCollide": true,
+      "collisionFidelity": "Box",
+      "role": "label",
+      "layoutPath": "Canyon/Zones/Zone_03/Sign"
+    },
+    {
+      "name": "SM_Zone04_Floor",
+      "collection": "Zone04",
+      "fbx": "assets/exports/simulator/Zone04.fbx",
+      "exported": true,
+      "tris": 4,
+      "size": [
+        300,
+        4,
+        400
+      ],
+      "position": [
+        0,
+        -2,
+        -1400
+      ],
+      "color": [
+        135,
+        135,
+        138
+      ],
+      "material": "SmoothPlastic",
+      "transparency": 0,
+      "canCollide": true,
+      "collisionFidelity": "Box",
+      "role": "structural",
+      "layoutPath": "Canyon/Zones/Zone_04/Floor"
+    },
+    {
+      "name": "SM_Zone04_WallLeft",
+      "collection": "CanyonWalls",
+      "fbx": "assets/exports/simulator/CanyonWalls.fbx",
+      "exported": true,
+      "tris": 6,
+      "size": [
+        30,
+        84,
+        400
+      ],
+      "position": [
+        -165,
+        38,
+        -1400
+      ],
+      "color": [
+        105,
+        104,
+        108
+      ],
+      "material": "Concrete",
+      "transparency": 0,
+      "canCollide": true,
+      "collisionFidelity": "Box",
+      "role": "structural",
+      "layoutPath": "Canyon/Zones/Zone_04/WallLeft"
+    },
+    {
+      "name": "SM_Zone04_WallRight",
+      "collection": "CanyonWalls",
+      "fbx": "assets/exports/simulator/CanyonWalls.fbx",
+      "exported": true,
+      "tris": 6,
+      "size": [
+        30,
+        84,
+        400
+      ],
+      "position": [
+        165,
+        38,
+        -1400
+      ],
+      "color": [
+        105,
+        104,
+        108
+      ],
+      "material": "Concrete",
+      "transparency": 0,
+      "canCollide": true,
+      "collisionFidelity": "Box",
+      "role": "structural",
+      "layoutPath": "Canyon/Zones/Zone_04/WallRight"
+    },
+    {
+      "name": "SM_Zone04_StartLine",
+      "collection": "Zone04",
+      "fbx": "assets/exports/simulator/Zone04.fbx",
+      "exported": true,
+      "tris": 6,
+      "size": [
+        300,
+        0.2,
+        2
+      ],
+      "position": [
+        0,
+        0.1,
+        -1201
+      ],
+      "color": [
+        230,
+        230,
+        232
+      ],
+      "material": "SmoothPlastic",
+      "transparency": 0,
+      "canCollide": false,
+      "collisionFidelity": "Box",
+      "role": "marker",
+      "layoutPath": "Canyon/Zones/Zone_04/StartLine"
+    },
+    {
+      "name": "SM_Zone04_Sign",
+      "collection": "Zone04",
+      "fbx": "assets/exports/simulator/Zone04.fbx",
+      "exported": true,
+      "tris": 10,
+      "size": [
+        26,
+        12,
+        1
+      ],
+      "position": [
+        -165,
+        86,
+        -1200.5
+      ],
+      "color": [
+        90,
+        90,
+        94
+      ],
+      "material": "SmoothPlastic",
+      "transparency": 0,
+      "canCollide": true,
+      "collisionFidelity": "Box",
+      "role": "label",
+      "layoutPath": "Canyon/Zones/Zone_04/Sign"
+    },
+    {
+      "name": "SM_Zone05_Floor",
+      "collection": "Zone05",
+      "fbx": "assets/exports/simulator/Zone05.fbx",
+      "exported": true,
+      "tris": 4,
+      "size": [
+        300,
+        4,
+        400
+      ],
+      "position": [
+        0,
+        -2,
+        -1800
+      ],
+      "color": [
+        150,
+        150,
+        153
+      ],
+      "material": "SmoothPlastic",
+      "transparency": 0,
+      "canCollide": true,
+      "collisionFidelity": "Box",
+      "role": "structural",
+      "layoutPath": "Canyon/Zones/Zone_05/Floor"
+    },
+    {
+      "name": "SM_Zone05_WallLeft",
+      "collection": "CanyonWalls",
+      "fbx": "assets/exports/simulator/CanyonWalls.fbx",
+      "exported": true,
+      "tris": 6,
+      "size": [
+        30,
+        84,
+        400
+      ],
+      "position": [
+        -165,
+        38,
+        -1800
+      ],
+      "color": [
+        105,
+        104,
+        108
+      ],
+      "material": "Concrete",
+      "transparency": 0,
+      "canCollide": true,
+      "collisionFidelity": "Box",
+      "role": "structural",
+      "layoutPath": "Canyon/Zones/Zone_05/WallLeft"
+    },
+    {
+      "name": "SM_Zone05_WallRight",
+      "collection": "CanyonWalls",
+      "fbx": "assets/exports/simulator/CanyonWalls.fbx",
+      "exported": true,
+      "tris": 6,
+      "size": [
+        30,
+        84,
+        400
+      ],
+      "position": [
+        165,
+        38,
+        -1800
+      ],
+      "color": [
+        105,
+        104,
+        108
+      ],
+      "material": "Concrete",
+      "transparency": 0,
+      "canCollide": true,
+      "collisionFidelity": "Box",
+      "role": "structural",
+      "layoutPath": "Canyon/Zones/Zone_05/WallRight"
+    },
+    {
+      "name": "SM_Zone05_StartLine",
+      "collection": "Zone05",
+      "fbx": "assets/exports/simulator/Zone05.fbx",
+      "exported": true,
+      "tris": 6,
+      "size": [
+        300,
+        0.2,
+        2
+      ],
+      "position": [
+        0,
+        0.1,
+        -1601
+      ],
+      "color": [
+        230,
+        230,
+        232
+      ],
+      "material": "SmoothPlastic",
+      "transparency": 0,
+      "canCollide": false,
+      "collisionFidelity": "Box",
+      "role": "marker",
+      "layoutPath": "Canyon/Zones/Zone_05/StartLine"
+    },
+    {
+      "name": "SM_Zone05_Sign",
+      "collection": "Zone05",
+      "fbx": "assets/exports/simulator/Zone05.fbx",
+      "exported": true,
+      "tris": 10,
+      "size": [
+        26,
+        12,
+        1
+      ],
+      "position": [
+        -165,
+        86,
+        -1600.5
+      ],
+      "color": [
+        90,
+        90,
+        94
+      ],
+      "material": "SmoothPlastic",
+      "transparency": 0,
+      "canCollide": true,
+      "collisionFidelity": "Box",
+      "role": "label",
+      "layoutPath": "Canyon/Zones/Zone_05/Sign"
+    },
+    {
+      "name": "SM_Zone06_Floor",
+      "collection": "Zone06",
+      "fbx": "assets/exports/simulator/Zone06.fbx",
+      "exported": true,
+      "tris": 4,
+      "size": [
+        300,
+        4,
+        400
+      ],
+      "position": [
+        0,
+        -2,
+        -2200
+      ],
+      "color": [
+        135,
+        135,
+        138
+      ],
+      "material": "SmoothPlastic",
+      "transparency": 0,
+      "canCollide": true,
+      "collisionFidelity": "Box",
+      "role": "structural",
+      "layoutPath": "Canyon/Zones/Zone_06/Floor"
+    },
+    {
+      "name": "SM_Zone06_WallLeft",
+      "collection": "CanyonWalls",
+      "fbx": "assets/exports/simulator/CanyonWalls.fbx",
+      "exported": true,
+      "tris": 6,
+      "size": [
+        30,
+        84,
+        400
+      ],
+      "position": [
+        -165,
+        38,
+        -2200
+      ],
+      "color": [
+        105,
+        104,
+        108
+      ],
+      "material": "Concrete",
+      "transparency": 0,
+      "canCollide": true,
+      "collisionFidelity": "Box",
+      "role": "structural",
+      "layoutPath": "Canyon/Zones/Zone_06/WallLeft"
+    },
+    {
+      "name": "SM_Zone06_WallRight",
+      "collection": "CanyonWalls",
+      "fbx": "assets/exports/simulator/CanyonWalls.fbx",
+      "exported": true,
+      "tris": 6,
+      "size": [
+        30,
+        84,
+        400
+      ],
+      "position": [
+        165,
+        38,
+        -2200
+      ],
+      "color": [
+        105,
+        104,
+        108
+      ],
+      "material": "Concrete",
+      "transparency": 0,
+      "canCollide": true,
+      "collisionFidelity": "Box",
+      "role": "structural",
+      "layoutPath": "Canyon/Zones/Zone_06/WallRight"
+    },
+    {
+      "name": "SM_Zone06_StartLine",
+      "collection": "Zone06",
+      "fbx": "assets/exports/simulator/Zone06.fbx",
+      "exported": true,
+      "tris": 6,
+      "size": [
+        300,
+        0.2,
+        2
+      ],
+      "position": [
+        0,
+        0.1,
+        -2001
+      ],
+      "color": [
+        230,
+        230,
+        232
+      ],
+      "material": "SmoothPlastic",
+      "transparency": 0,
+      "canCollide": false,
+      "collisionFidelity": "Box",
+      "role": "marker",
+      "layoutPath": "Canyon/Zones/Zone_06/StartLine"
+    },
+    {
+      "name": "SM_Zone06_Sign",
+      "collection": "Zone06",
+      "fbx": "assets/exports/simulator/Zone06.fbx",
+      "exported": true,
+      "tris": 10,
+      "size": [
+        26,
+        12,
+        1
+      ],
+      "position": [
+        -165,
+        86,
+        -2000.5
+      ],
+      "color": [
+        90,
+        90,
+        94
+      ],
+      "material": "SmoothPlastic",
+      "transparency": 0,
+      "canCollide": true,
+      "collisionFidelity": "Box",
+      "role": "label",
+      "layoutPath": "Canyon/Zones/Zone_06/Sign"
+    },
+    {
+      "name": "SM_Zone07_Floor",
+      "collection": "Zone07",
+      "fbx": "assets/exports/simulator/Zone07.fbx",
+      "exported": true,
+      "tris": 4,
+      "size": [
+        300,
+        4,
+        400
+      ],
+      "position": [
+        0,
+        -2,
+        -2600
+      ],
+      "color": [
+        150,
+        150,
+        153
+      ],
+      "material": "SmoothPlastic",
+      "transparency": 0,
+      "canCollide": true,
+      "collisionFidelity": "Box",
+      "role": "structural",
+      "layoutPath": "Canyon/Zones/Zone_07/Floor"
+    },
+    {
+      "name": "SM_Zone07_WallLeft",
+      "collection": "CanyonWalls",
+      "fbx": "assets/exports/simulator/CanyonWalls.fbx",
+      "exported": true,
+      "tris": 6,
+      "size": [
+        30,
+        84,
+        400
+      ],
+      "position": [
+        -165,
+        38,
+        -2600
+      ],
+      "color": [
+        105,
+        104,
+        108
+      ],
+      "material": "Concrete",
+      "transparency": 0,
+      "canCollide": true,
+      "collisionFidelity": "Box",
+      "role": "structural",
+      "layoutPath": "Canyon/Zones/Zone_07/WallLeft"
+    },
+    {
+      "name": "SM_Zone07_WallRight",
+      "collection": "CanyonWalls",
+      "fbx": "assets/exports/simulator/CanyonWalls.fbx",
+      "exported": true,
+      "tris": 6,
+      "size": [
+        30,
+        84,
+        400
+      ],
+      "position": [
+        165,
+        38,
+        -2600
+      ],
+      "color": [
+        105,
+        104,
+        108
+      ],
+      "material": "Concrete",
+      "transparency": 0,
+      "canCollide": true,
+      "collisionFidelity": "Box",
+      "role": "structural",
+      "layoutPath": "Canyon/Zones/Zone_07/WallRight"
+    },
+    {
+      "name": "SM_Zone07_StartLine",
+      "collection": "Zone07",
+      "fbx": "assets/exports/simulator/Zone07.fbx",
+      "exported": true,
+      "tris": 6,
+      "size": [
+        300,
+        0.2,
+        2
+      ],
+      "position": [
+        0,
+        0.1,
+        -2401
+      ],
+      "color": [
+        230,
+        230,
+        232
+      ],
+      "material": "SmoothPlastic",
+      "transparency": 0,
+      "canCollide": false,
+      "collisionFidelity": "Box",
+      "role": "marker",
+      "layoutPath": "Canyon/Zones/Zone_07/StartLine"
+    },
+    {
+      "name": "SM_Zone07_Sign",
+      "collection": "Zone07",
+      "fbx": "assets/exports/simulator/Zone07.fbx",
+      "exported": true,
+      "tris": 10,
+      "size": [
+        26,
+        12,
+        1
+      ],
+      "position": [
+        -165,
+        86,
+        -2400.5
+      ],
+      "color": [
+        90,
+        90,
+        94
+      ],
+      "material": "SmoothPlastic",
+      "transparency": 0,
+      "canCollide": true,
+      "collisionFidelity": "Box",
+      "role": "label",
+      "layoutPath": "Canyon/Zones/Zone_07/Sign"
+    },
+    {
+      "name": "SM_Zone08_Floor",
+      "collection": "Zone08",
+      "fbx": "assets/exports/simulator/Zone08.fbx",
+      "exported": true,
+      "tris": 4,
+      "size": [
+        300,
+        4,
+        400
+      ],
+      "position": [
+        0,
+        -2,
+        -3000
+      ],
+      "color": [
+        135,
+        135,
+        138
+      ],
+      "material": "SmoothPlastic",
+      "transparency": 0,
+      "canCollide": true,
+      "collisionFidelity": "Box",
+      "role": "structural",
+      "layoutPath": "Canyon/Zones/Zone_08/Floor"
+    },
+    {
+      "name": "SM_Zone08_WallLeft",
+      "collection": "CanyonWalls",
+      "fbx": "assets/exports/simulator/CanyonWalls.fbx",
+      "exported": true,
+      "tris": 6,
+      "size": [
+        30,
+        84,
+        400
+      ],
+      "position": [
+        -165,
+        38,
+        -3000
+      ],
+      "color": [
+        105,
+        104,
+        108
+      ],
+      "material": "Concrete",
+      "transparency": 0,
+      "canCollide": true,
+      "collisionFidelity": "Box",
+      "role": "structural",
+      "layoutPath": "Canyon/Zones/Zone_08/WallLeft"
+    },
+    {
+      "name": "SM_Zone08_WallRight",
+      "collection": "CanyonWalls",
+      "fbx": "assets/exports/simulator/CanyonWalls.fbx",
+      "exported": true,
+      "tris": 6,
+      "size": [
+        30,
+        84,
+        400
+      ],
+      "position": [
+        165,
+        38,
+        -3000
+      ],
+      "color": [
+        105,
+        104,
+        108
+      ],
+      "material": "Concrete",
+      "transparency": 0,
+      "canCollide": true,
+      "collisionFidelity": "Box",
+      "role": "structural",
+      "layoutPath": "Canyon/Zones/Zone_08/WallRight"
+    },
+    {
+      "name": "SM_Zone08_StartLine",
+      "collection": "Zone08",
+      "fbx": "assets/exports/simulator/Zone08.fbx",
+      "exported": true,
+      "tris": 6,
+      "size": [
+        300,
+        0.2,
+        2
+      ],
+      "position": [
+        0,
+        0.1,
+        -2801
+      ],
+      "color": [
+        230,
+        230,
+        232
+      ],
+      "material": "SmoothPlastic",
+      "transparency": 0,
+      "canCollide": false,
+      "collisionFidelity": "Box",
+      "role": "marker",
+      "layoutPath": "Canyon/Zones/Zone_08/StartLine"
+    },
+    {
+      "name": "SM_Zone08_Sign",
+      "collection": "Zone08",
+      "fbx": "assets/exports/simulator/Zone08.fbx",
+      "exported": true,
+      "tris": 10,
+      "size": [
+        26,
+        12,
+        1
+      ],
+      "position": [
+        -165,
+        86,
+        -2800.5
+      ],
+      "color": [
+        90,
+        90,
+        94
+      ],
+      "material": "SmoothPlastic",
+      "transparency": 0,
+      "canCollide": true,
+      "collisionFidelity": "Box",
+      "role": "label",
+      "layoutPath": "Canyon/Zones/Zone_08/Sign"
+    },
+    {
+      "name": "SM_Zone09_Floor",
+      "collection": "Zone09",
+      "fbx": "assets/exports/simulator/Zone09.fbx",
+      "exported": true,
+      "tris": 4,
+      "size": [
+        300,
+        4,
+        400
+      ],
+      "position": [
+        0,
+        -2,
+        -3400
+      ],
+      "color": [
+        150,
+        150,
+        153
+      ],
+      "material": "SmoothPlastic",
+      "transparency": 0,
+      "canCollide": true,
+      "collisionFidelity": "Box",
+      "role": "structural",
+      "layoutPath": "Canyon/Zones/Zone_09/Floor"
+    },
+    {
+      "name": "SM_Zone09_WallLeft",
+      "collection": "CanyonWalls",
+      "fbx": "assets/exports/simulator/CanyonWalls.fbx",
+      "exported": true,
+      "tris": 6,
+      "size": [
+        30,
+        84,
+        400
+      ],
+      "position": [
+        -165,
+        38,
+        -3400
+      ],
+      "color": [
+        105,
+        104,
+        108
+      ],
+      "material": "Concrete",
+      "transparency": 0,
+      "canCollide": true,
+      "collisionFidelity": "Box",
+      "role": "structural",
+      "layoutPath": "Canyon/Zones/Zone_09/WallLeft"
+    },
+    {
+      "name": "SM_Zone09_WallRight",
+      "collection": "CanyonWalls",
+      "fbx": "assets/exports/simulator/CanyonWalls.fbx",
+      "exported": true,
+      "tris": 6,
+      "size": [
+        30,
+        84,
+        400
+      ],
+      "position": [
+        165,
+        38,
+        -3400
+      ],
+      "color": [
+        105,
+        104,
+        108
+      ],
+      "material": "Concrete",
+      "transparency": 0,
+      "canCollide": true,
+      "collisionFidelity": "Box",
+      "role": "structural",
+      "layoutPath": "Canyon/Zones/Zone_09/WallRight"
+    },
+    {
+      "name": "SM_Zone09_StartLine",
+      "collection": "Zone09",
+      "fbx": "assets/exports/simulator/Zone09.fbx",
+      "exported": true,
+      "tris": 6,
+      "size": [
+        300,
+        0.2,
+        2
+      ],
+      "position": [
+        0,
+        0.1,
+        -3201
+      ],
+      "color": [
+        230,
+        230,
+        232
+      ],
+      "material": "SmoothPlastic",
+      "transparency": 0,
+      "canCollide": false,
+      "collisionFidelity": "Box",
+      "role": "marker",
+      "layoutPath": "Canyon/Zones/Zone_09/StartLine"
+    },
+    {
+      "name": "SM_Zone09_Sign",
+      "collection": "Zone09",
+      "fbx": "assets/exports/simulator/Zone09.fbx",
+      "exported": true,
+      "tris": 10,
+      "size": [
+        26,
+        12,
+        1
+      ],
+      "position": [
+        -165,
+        86,
+        -3200.5
+      ],
+      "color": [
+        90,
+        90,
+        94
+      ],
+      "material": "SmoothPlastic",
+      "transparency": 0,
+      "canCollide": true,
+      "collisionFidelity": "Box",
+      "role": "label",
+      "layoutPath": "Canyon/Zones/Zone_09/Sign"
+    },
+    {
+      "name": "SM_Zone10_Floor",
+      "collection": "Zone10",
+      "fbx": "assets/exports/simulator/Zone10.fbx",
+      "exported": true,
+      "tris": 4,
+      "size": [
+        300,
+        4,
+        400
+      ],
+      "position": [
+        0,
+        -2,
+        -3800
+      ],
+      "color": [
+        135,
+        135,
+        138
+      ],
+      "material": "SmoothPlastic",
+      "transparency": 0,
+      "canCollide": true,
+      "collisionFidelity": "Box",
+      "role": "structural",
+      "layoutPath": "Canyon/Zones/Zone_10/Floor"
+    },
+    {
+      "name": "SM_Zone10_WallLeft",
+      "collection": "CanyonWalls",
+      "fbx": "assets/exports/simulator/CanyonWalls.fbx",
+      "exported": true,
+      "tris": 6,
+      "size": [
+        30,
+        84,
+        400
+      ],
+      "position": [
+        -165,
+        38,
+        -3800
+      ],
+      "color": [
+        105,
+        104,
+        108
+      ],
+      "material": "Concrete",
+      "transparency": 0,
+      "canCollide": true,
+      "collisionFidelity": "Box",
+      "role": "structural",
+      "layoutPath": "Canyon/Zones/Zone_10/WallLeft"
+    },
+    {
+      "name": "SM_Zone10_WallRight",
+      "collection": "CanyonWalls",
+      "fbx": "assets/exports/simulator/CanyonWalls.fbx",
+      "exported": true,
+      "tris": 6,
+      "size": [
+        30,
+        84,
+        400
+      ],
+      "position": [
+        165,
+        38,
+        -3800
+      ],
+      "color": [
+        105,
+        104,
+        108
+      ],
+      "material": "Concrete",
+      "transparency": 0,
+      "canCollide": true,
+      "collisionFidelity": "Box",
+      "role": "structural",
+      "layoutPath": "Canyon/Zones/Zone_10/WallRight"
+    },
+    {
+      "name": "SM_Zone10_StartLine",
+      "collection": "Zone10",
+      "fbx": "assets/exports/simulator/Zone10.fbx",
+      "exported": true,
+      "tris": 6,
+      "size": [
+        300,
+        0.2,
+        2
+      ],
+      "position": [
+        0,
+        0.1,
+        -3601
+      ],
+      "color": [
+        230,
+        230,
+        232
+      ],
+      "material": "SmoothPlastic",
+      "transparency": 0,
+      "canCollide": false,
+      "collisionFidelity": "Box",
+      "role": "marker",
+      "layoutPath": "Canyon/Zones/Zone_10/StartLine"
+    },
+    {
+      "name": "SM_Zone10_Sign",
+      "collection": "Zone10",
+      "fbx": "assets/exports/simulator/Zone10.fbx",
+      "exported": true,
+      "tris": 10,
+      "size": [
+        26,
+        12,
+        1
+      ],
+      "position": [
+        -165,
+        86,
+        -3600.5
+      ],
+      "color": [
+        90,
+        90,
+        94
+      ],
+      "material": "SmoothPlastic",
+      "transparency": 0,
+      "canCollide": true,
+      "collisionFidelity": "Box",
+      "role": "label",
+      "layoutPath": "Canyon/Zones/Zone_10/Sign"
+    },
+    {
+      "name": "SM_Zone11_Floor",
+      "collection": "Zone11",
+      "fbx": "assets/exports/simulator/Zone11.fbx",
+      "exported": true,
+      "tris": 4,
+      "size": [
+        300,
+        4,
+        400
+      ],
+      "position": [
+        0,
+        -2,
+        -4200
+      ],
+      "color": [
+        150,
+        150,
+        153
+      ],
+      "material": "SmoothPlastic",
+      "transparency": 0,
+      "canCollide": true,
+      "collisionFidelity": "Box",
+      "role": "structural",
+      "layoutPath": "Canyon/Zones/Zone_11/Floor"
+    },
+    {
+      "name": "SM_Zone11_WallLeft",
+      "collection": "CanyonWalls",
+      "fbx": "assets/exports/simulator/CanyonWalls.fbx",
+      "exported": true,
+      "tris": 6,
+      "size": [
+        30,
+        84,
+        400
+      ],
+      "position": [
+        -165,
+        38,
+        -4200
+      ],
+      "color": [
+        105,
+        104,
+        108
+      ],
+      "material": "Concrete",
+      "transparency": 0,
+      "canCollide": true,
+      "collisionFidelity": "Box",
+      "role": "structural",
+      "layoutPath": "Canyon/Zones/Zone_11/WallLeft"
+    },
+    {
+      "name": "SM_Zone11_WallRight",
+      "collection": "CanyonWalls",
+      "fbx": "assets/exports/simulator/CanyonWalls.fbx",
+      "exported": true,
+      "tris": 6,
+      "size": [
+        30,
+        84,
+        400
+      ],
+      "position": [
+        165,
+        38,
+        -4200
+      ],
+      "color": [
+        105,
+        104,
+        108
+      ],
+      "material": "Concrete",
+      "transparency": 0,
+      "canCollide": true,
+      "collisionFidelity": "Box",
+      "role": "structural",
+      "layoutPath": "Canyon/Zones/Zone_11/WallRight"
+    },
+    {
+      "name": "SM_Zone11_StartLine",
+      "collection": "Zone11",
+      "fbx": "assets/exports/simulator/Zone11.fbx",
+      "exported": true,
+      "tris": 6,
+      "size": [
+        300,
+        0.2,
+        2
+      ],
+      "position": [
+        0,
+        0.1,
+        -4001
+      ],
+      "color": [
+        230,
+        230,
+        232
+      ],
+      "material": "SmoothPlastic",
+      "transparency": 0,
+      "canCollide": false,
+      "collisionFidelity": "Box",
+      "role": "marker",
+      "layoutPath": "Canyon/Zones/Zone_11/StartLine"
+    },
+    {
+      "name": "SM_Zone11_Sign",
+      "collection": "Zone11",
+      "fbx": "assets/exports/simulator/Zone11.fbx",
+      "exported": true,
+      "tris": 10,
+      "size": [
+        26,
+        12,
+        1
+      ],
+      "position": [
+        -165,
+        86,
+        -4000.5
+      ],
+      "color": [
+        90,
+        90,
+        94
+      ],
+      "material": "SmoothPlastic",
+      "transparency": 0,
+      "canCollide": true,
+      "collisionFidelity": "Box",
+      "role": "label",
+      "layoutPath": "Canyon/Zones/Zone_11/Sign"
+    },
+    {
+      "name": "SM_Canyon_EndCap",
+      "collection": "CanyonWalls",
+      "fbx": "assets/exports/simulator/CanyonWalls.fbx",
+      "exported": true,
+      "tris": 10,
+      "size": [
+        360,
+        84,
+        30
+      ],
+      "position": [
+        0,
+        38,
+        -4415
+      ],
+      "color": [
+        105,
+        104,
+        108
+      ],
+      "material": "Concrete",
+      "transparency": 0,
+      "canCollide": true,
+      "collisionFidelity": "Box",
+      "role": "structural",
+      "layoutPath": "Canyon/EndCap"
+    },
+    {
+      "name": "REF_Reserved_Zone12",
+      "collection": "FutureExpansion",
+      "fbx": null,
+      "exported": false,
+      "tris": 12,
+      "size": [
+        360,
+        4,
+        370
+      ],
+      "position": [
+        0,
+        -2,
+        -4615
+      ],
+      "color": [
+        200,
+        200,
+        205
+      ],
+      "material": "SmoothPlastic",
+      "transparency": 0.85,
+      "canCollide": false,
+      "collisionFidelity": "Box",
+      "role": "reserved",
+      "layoutPath": "ReservedZones/Reserved_12/Footprint"
+    },
+    {
+      "name": "REF_Reserved_Zone13",
+      "collection": "FutureExpansion",
+      "fbx": null,
+      "exported": false,
+      "tris": 12,
+      "size": [
+        360,
+        4,
+        400
+      ],
+      "position": [
+        0,
+        -2,
+        -5000
+      ],
+      "color": [
+        200,
+        200,
+        205
+      ],
+      "material": "SmoothPlastic",
+      "transparency": 0.85,
+      "canCollide": false,
+      "collisionFidelity": "Box",
+      "role": "reserved",
+      "layoutPath": "ReservedZones/Reserved_13/Footprint"
+    },
+    {
+      "name": "REF_Reserved_Zone14",
+      "collection": "FutureExpansion",
+      "fbx": null,
+      "exported": false,
+      "tris": 12,
+      "size": [
+        360,
+        4,
+        400
+      ],
+      "position": [
+        0,
+        -2,
+        -5400
+      ],
+      "color": [
+        200,
+        200,
+        205
+      ],
+      "material": "SmoothPlastic",
+      "transparency": 0.85,
+      "canCollide": false,
+      "collisionFidelity": "Box",
+      "role": "reserved",
+      "layoutPath": "ReservedZones/Reserved_14/Footprint"
+    },
+    {
+      "name": "REF_Reserved_Zone15",
+      "collection": "FutureExpansion",
+      "fbx": null,
+      "exported": false,
+      "tris": 12,
+      "size": [
+        360,
+        4,
+        400
+      ],
+      "position": [
+        0,
+        -2,
+        -5800
+      ],
+      "color": [
+        200,
+        200,
+        205
+      ],
+      "material": "SmoothPlastic",
+      "transparency": 0.85,
+      "canCollide": false,
+      "collisionFidelity": "Box",
+      "role": "reserved",
+      "layoutPath": "ReservedZones/Reserved_15/Footprint"
+    },
+    {
+      "name": "REF_Reserved_Zone16",
+      "collection": "FutureExpansion",
+      "fbx": null,
+      "exported": false,
+      "tris": 12,
+      "size": [
+        360,
+        4,
+        400
+      ],
+      "position": [
+        0,
+        -2,
+        -6200
+      ],
+      "color": [
+        200,
+        200,
+        205
+      ],
+      "material": "SmoothPlastic",
+      "transparency": 0.85,
+      "canCollide": false,
+      "collisionFidelity": "Box",
+      "role": "reserved",
+      "layoutPath": "ReservedZones/Reserved_16/Footprint"
+    },
+    {
+      "name": "REF_Reserved_Zone17",
+      "collection": "FutureExpansion",
+      "fbx": null,
+      "exported": false,
+      "tris": 12,
+      "size": [
+        360,
+        4,
+        400
+      ],
+      "position": [
+        0,
+        -2,
+        -6600
+      ],
+      "color": [
+        200,
+        200,
+        205
+      ],
+      "material": "SmoothPlastic",
+      "transparency": 0.85,
+      "canCollide": false,
+      "collisionFidelity": "Box",
+      "role": "reserved",
+      "layoutPath": "ReservedZones/Reserved_17/Footprint"
+    },
+    {
+      "name": "REF_Reserved_Zone18",
+      "collection": "FutureExpansion",
+      "fbx": null,
+      "exported": false,
+      "tris": 12,
+      "size": [
+        360,
+        4,
+        400
+      ],
+      "position": [
+        0,
+        -2,
+        -7000
+      ],
+      "color": [
+        200,
+        200,
+        205
+      ],
+      "material": "SmoothPlastic",
+      "transparency": 0.85,
+      "canCollide": false,
+      "collisionFidelity": "Box",
+      "role": "reserved",
+      "layoutPath": "ReservedZones/Reserved_18/Footprint"
+    },
+    {
+      "name": "COL_BoundaryLeft_01",
+      "collection": "Boundaries",
+      "fbx": "assets/exports/simulator/Boundaries.fbx",
+      "exported": true,
+      "tris": 12,
+      "size": [
+        4,
+        204,
+        1882
+      ],
+      "position": [
+        -182,
+        98,
+        -6263
+      ],
+      "color": [
+        255,
+        255,
+        255
+      ],
+      "material": "SmoothPlastic",
+      "transparency": 1,
+      "canCollide": true,
+      "collisionFidelity": "Box",
+      "role": "barrier",
+      "layoutPath": "Boundaries/BoundaryLeft_01"
+    },
+    {
+      "name": "COL_BoundaryLeft_02",
+      "collection": "Boundaries",
+      "fbx": "assets/exports/simulator/Boundaries.fbx",
+      "exported": true,
+      "tris": 12,
+      "size": [
+        4,
+        204,
+        1882
+      ],
+      "position": [
+        -182,
+        98,
+        -4381
+      ],
+      "color": [
+        255,
+        255,
+        255
+      ],
+      "material": "SmoothPlastic",
+      "transparency": 1,
+      "canCollide": true,
+      "collisionFidelity": "Box",
+      "role": "barrier",
+      "layoutPath": "Boundaries/BoundaryLeft_02"
+    },
+    {
+      "name": "COL_BoundaryLeft_03",
+      "collection": "Boundaries",
+      "fbx": "assets/exports/simulator/Boundaries.fbx",
+      "exported": true,
+      "tris": 12,
+      "size": [
+        4,
+        204,
+        1882
+      ],
+      "position": [
+        -182,
+        98,
+        -2499
+      ],
+      "color": [
+        255,
+        255,
+        255
+      ],
+      "material": "SmoothPlastic",
+      "transparency": 1,
+      "canCollide": true,
+      "collisionFidelity": "Box",
+      "role": "barrier",
+      "layoutPath": "Boundaries/BoundaryLeft_03"
+    },
+    {
+      "name": "COL_BoundaryLeft_04",
+      "collection": "Boundaries",
+      "fbx": "assets/exports/simulator/Boundaries.fbx",
+      "exported": true,
+      "tris": 12,
+      "size": [
+        4,
+        204,
+        1882
+      ],
+      "position": [
+        -182,
+        98,
+        -617
+      ],
+      "color": [
+        255,
+        255,
+        255
+      ],
+      "material": "SmoothPlastic",
+      "transparency": 1,
+      "canCollide": true,
+      "collisionFidelity": "Box",
+      "role": "barrier",
+      "layoutPath": "Boundaries/BoundaryLeft_04"
+    },
+    {
+      "name": "COL_BoundaryRight_01",
+      "collection": "Boundaries",
+      "fbx": "assets/exports/simulator/Boundaries.fbx",
+      "exported": true,
+      "tris": 12,
+      "size": [
+        4,
+        204,
+        1882
+      ],
+      "position": [
+        182,
+        98,
+        -6263
+      ],
+      "color": [
+        255,
+        255,
+        255
+      ],
+      "material": "SmoothPlastic",
+      "transparency": 1,
+      "canCollide": true,
+      "collisionFidelity": "Box",
+      "role": "barrier",
+      "layoutPath": "Boundaries/BoundaryRight_01"
+    },
+    {
+      "name": "COL_BoundaryRight_02",
+      "collection": "Boundaries",
+      "fbx": "assets/exports/simulator/Boundaries.fbx",
+      "exported": true,
+      "tris": 12,
+      "size": [
+        4,
+        204,
+        1882
+      ],
+      "position": [
+        182,
+        98,
+        -4381
+      ],
+      "color": [
+        255,
+        255,
+        255
+      ],
+      "material": "SmoothPlastic",
+      "transparency": 1,
+      "canCollide": true,
+      "collisionFidelity": "Box",
+      "role": "barrier",
+      "layoutPath": "Boundaries/BoundaryRight_02"
+    },
+    {
+      "name": "COL_BoundaryRight_03",
+      "collection": "Boundaries",
+      "fbx": "assets/exports/simulator/Boundaries.fbx",
+      "exported": true,
+      "tris": 12,
+      "size": [
+        4,
+        204,
+        1882
+      ],
+      "position": [
+        182,
+        98,
+        -2499
+      ],
+      "color": [
+        255,
+        255,
+        255
+      ],
+      "material": "SmoothPlastic",
+      "transparency": 1,
+      "canCollide": true,
+      "collisionFidelity": "Box",
+      "role": "barrier",
+      "layoutPath": "Boundaries/BoundaryRight_03"
+    },
+    {
+      "name": "COL_BoundaryRight_04",
+      "collection": "Boundaries",
+      "fbx": "assets/exports/simulator/Boundaries.fbx",
+      "exported": true,
+      "tris": 12,
+      "size": [
+        4,
+        204,
+        1882
+      ],
+      "position": [
+        182,
+        98,
+        -617
+      ],
+      "color": [
+        255,
+        255,
+        255
+      ],
+      "material": "SmoothPlastic",
+      "transparency": 1,
+      "canCollide": true,
+      "collisionFidelity": "Box",
+      "role": "barrier",
+      "layoutPath": "Boundaries/BoundaryRight_04"
+    },
+    {
+      "name": "COL_BoundaryBack",
+      "collection": "Boundaries",
+      "fbx": "assets/exports/simulator/Boundaries.fbx",
+      "exported": true,
+      "tris": 12,
+      "size": [
+        360,
+        204,
+        4
+      ],
+      "position": [
+        0,
+        98,
+        322
+      ],
+      "color": [
+        255,
+        255,
+        255
+      ],
+      "material": "SmoothPlastic",
+      "transparency": 1,
+      "canCollide": true,
+      "collisionFidelity": "Box",
+      "role": "barrier",
+      "layoutPath": "Boundaries/BoundaryBack"
+    },
+    {
+      "name": "COL_BoundaryFar",
+      "collection": "Boundaries",
+      "fbx": "assets/exports/simulator/Boundaries.fbx",
+      "exported": true,
+      "tris": 12,
+      "size": [
+        360,
+        204,
+        4
+      ],
+      "position": [
+        0,
+        98,
+        -7202
+      ],
+      "color": [
+        255,
+        255,
+        255
+      ],
+      "material": "SmoothPlastic",
+      "transparency": 1,
+      "canCollide": true,
+      "collisionFidelity": "Box",
+      "role": "barrier",
+      "layoutPath": "Boundaries/BoundaryFar"
+    }
+  ],
+  "markers": [
+    {
+      "name": "MK_SPAWN_PlayerPlots_01",
+      "type": "SPAWN",
+      "plot": 1,
+      "position": [
+        -112.5,
+        41,
+        255
+      ],
+      "size": [
+        8,
+        1,
+        8
+      ]
+    },
+    {
+      "name": "MK_SPAWN_PlayerPlots_02",
+      "type": "SPAWN",
+      "plot": 2,
+      "position": [
+        0,
+        41,
+        255
+      ],
+      "size": [
+        8,
+        1,
+        8
+      ]
+    },
+    {
+      "name": "MK_SPAWN_PlayerPlots_03",
+      "type": "SPAWN",
+      "plot": 3,
+      "position": [
+        112.5,
+        41,
+        255
+      ],
+      "size": [
+        8,
+        1,
+        8
+      ]
+    },
+    {
+      "name": "MK_SPAWN_PlayerPlots_04",
+      "type": "SPAWN",
+      "plot": 4,
+      "position": [
+        -112.5,
+        41,
+        135
+      ],
+      "size": [
+        8,
+        1,
+        8
+      ]
+    },
+    {
+      "name": "MK_SPAWN_PlayerPlots_05",
+      "type": "SPAWN",
+      "plot": 5,
+      "position": [
+        0,
+        41,
+        135
+      ],
+      "size": [
+        8,
+        1,
+        8
+      ]
+    },
+    {
+      "name": "MK_SPAWN_PlayerPlots_06",
+      "type": "SPAWN",
+      "plot": 6,
+      "position": [
+        112.5,
+        41,
+        135
+      ],
+      "size": [
+        8,
+        1,
+        8
+      ]
+    }
+  ],
+  "totals": {
+    "meshes": 87,
+    "exported_tris": 622
+  }
+}

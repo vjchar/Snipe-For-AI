@@ -71,39 +71,51 @@ check(#L.plots == 6, "6 plots")
 local rows: { [number]: number } = {}
 for i, pl in L.plots do
 	rows[pl.row] = (rows[pl.row] or 0) + 1
-	local pad = aabb(find("Courtyard/Plots/Plot_" .. i, "Pad"))
+	local pad = aabb(find("Courtyard/Plots/Plot_" .. string.format("%02d", i), "Pad"))
 	check(near(pad.x1 - pad.x0, 90) and near(pad.z1 - pad.z0, 110), "plot " .. i .. " is 90 x 110")
 	check(pad.x0 >= court.x0 and pad.x1 <= court.x1 and pad.z0 >= court.z0 and pad.z1 <= court.z1, "plot " .. i .. " inside courtyard")
 	check(near(pad.y0, S), "plot " .. i .. " sits on the courtyard surface")
-	local sp = find("Courtyard/Plots/Plot_" .. i, "Spawn")
+	local sp = find("Courtyard/Plots/Plot_" .. string.format("%02d", i), "Spawn")
 	local s = aabb(sp)
 	check(sp.className == "SpawnLocation", "plot " .. i .. " has a SpawnLocation")
 	check(s.x0 >= pad.x0 and s.x1 <= pad.x1 and s.z0 >= pad.z0 and s.z1 <= pad.z1 and near(s.y0, pad.y1), "spawn " .. i .. " stands on its plot")
 	for j = i + 1, #L.plots do
-		local other = aabb(find("Courtyard/Plots/Plot_" .. j, "Pad"))
+		local other = aabb(find("Courtyard/Plots/Plot_" .. string.format("%02d", j), "Pad"))
 		check(overlapVolume(pad, other) == 0, "plots " .. i .. " and " .. j .. " do not overlap")
 	end
 end
 check(rows[1] == 3 and rows[2] == 3, "two rows of three")
 check(near(court.x1 - court.x0, 360) and near(court.z1 - court.z0, 280), "courtyard is 360 x 280")
 
--- 2. Free movement: walkways between plots and around the edges are at least 10 studs wide ----------------------
+-- 2. Free movement: every pad (plots and facilities) keeps a walkway of at least 10 studs to every other pad and to
+--    the courtyard edges, and pads are a low step.
 local MIN_WALKWAY = 10
-for i, a in L.plots do
-	check(a.xMin - court.x0 >= MIN_WALKWAY or a.column > 1, "left walkway at plot " .. i)
-	check(court.x1 - a.xMax >= MIN_WALKWAY or a.column < 3, "right walkway at plot " .. i)
-	check(a.zMin - court.z0 >= MIN_WALKWAY or a.row > 1, "front walkway at plot " .. i)
-	check(court.z1 - a.zMax >= MIN_WALKWAY or a.row < 2, "back walkway at plot " .. i)
-	for j, b in L.plots do
-		if i ~= j and a.row == b.row and b.column == a.column + 1 then
-			check(b.xMin - a.xMax >= MIN_WALKWAY, "walkway between plots " .. i .. " and " .. j)
-		end
-		if i ~= j and a.column == b.column and b.row == a.row + 1 then
-			check(b.zMin - a.zMax >= MIN_WALKWAY, "aisle between plots " .. i .. " and " .. j)
-		end
+local pads = {}
+for _, p in L.parts do
+	if p.name == "Pad" then
+		table.insert(pads, p)
 	end
 end
-check(MapConfig.Plots.PadHeight <= 1, "plot pads are a walkable step")
+check(#pads == 10, "10 pads (6 plots + 4 facilities)")
+for i, p in pads do
+	local a = aabb(p)
+	check(a.x0 - court.x0 >= MIN_WALKWAY and court.x1 - a.x1 >= MIN_WALKWAY - 1e-6, p.path .. " leaves side walkways")
+	check(a.z0 - court.z0 >= MIN_WALKWAY - 1e-6 and court.z1 - a.z1 >= MIN_WALKWAY - 1e-6, p.path .. " leaves front/back walkways")
+	check(a.y1 - S <= 1, p.path .. " is a walkable step")
+	for j = i + 1, #pads do
+		local b = aabb(pads[j])
+		local sepX = math.max(b.x0 - a.x1, a.x0 - b.x1)
+		local sepZ = math.max(b.z0 - a.z1, a.z0 - b.z1)
+		check(math.max(sepX, sepZ) >= MIN_WALKWAY - 1e-6, "walkway between " .. p.path .. " and " .. pads[j].path)
+	end
+end
+
+-- Blueprint arrangement: facilities in front (nearest the platform), plots 04-06 next, plots 01-03 at the back.
+local facZ = aabb(find("Courtyard/Facilities/Shop", "Pad")).z0
+local row2Z = aabb(find("Courtyard/Plots/Plot_04", "Pad")).z0
+local row1Z = aabb(find("Courtyard/Plots/Plot_01", "Pad")).z0
+check(facZ < row2Z and row2Z < row1Z, "facility row, then plots 04-06, then plots 01-03 going back from the platform")
+check(aabb(find("Courtyard/Plots/Plot_01", "Pad")).x0 < aabb(find("Courtyard/Plots/Plot_03", "Pad")).x0, "plot 01 is on the left")
 
 -- 3. The sniping platform is reachable: same surface height, flush with the courtyard ---------------------------
 check(near(deck.x1 - deck.x0, 360) and near(deck.z1 - deck.z0, 40), "platform is 360 x 40")
@@ -143,7 +155,7 @@ for i = 1, #active do
 	local wl, wr = aabb(find(path, "WallLeft")), aabb(find(path, "WallRight"))
 	check(near(wl.x1, -150) and near(wr.x0, 150), "zone " .. i .. " walls bound a 300-stud canyon")
 	check(near(wl.z0, fl.z0) and near(wl.z1, fl.z1) and near(wr.z0, fl.z0) and near(wr.z1, fl.z1), "zone " .. i .. " walls span the zone")
-	check(wl.y1 > S and wr.y1 > S, "zone " .. i .. " walls rise above the platform")
+	check(near(wl.y1 - F, 80) and near(wr.y1 - F, 80), "zone " .. i .. " walls are 80 studs tall from the canyon floor")
 end
 check(near(floorMaxZ - floorMinZ, 4400), "canyon is 4,400 studs long")
 check(near(S - F, 40), "40-stud drop from platform to canyon floor")
@@ -213,13 +225,24 @@ for _, p in L.parts do
 	check(b.x0 >= L.bounds.xMin - 1e-6 and b.x1 <= L.bounds.xMax + 1e-6 and b.z0 >= L.bounds.zMin - 1e-6 and b.z1 <= L.bounds.zMax + 1e-6,
 		p.name .. " is inside the world boundaries")
 end
-local bl = aabb(find("Boundaries", "BoundaryLeft"))
-check(near(bl.z0, -18 * 400 - MapConfig.Boundaries.Thickness), "boundaries already cover all 18 zones")
+local leftMin = math.huge
+for _, p in L.parts do
+	if string.match(p.name, "^BoundaryLeft_") then
+		leftMin = math.min(leftMin, aabb(p).z0)
+	end
+end
+check(near(leftMin, -18 * 400 - MapConfig.Boundaries.Thickness), "boundaries already cover all 18 zones")
+check(near(L.zones[#L.zones].zMin, -7200) and near(L.zones[12].zMax, -4400), "2,800 studs reserved after the 4,400 built")
+
+-- Roblox size limit -----------------------------------------------------------------------------------------------------
+for _, p in L.parts do
+	check(p.size.x <= 2048 and p.size.y <= 2048 and p.size.z <= 2048, p.path .. "/" .. p.name .. " is within 2048 studs on every axis")
+end
 
 -- 4 facility placeholders ----------------------------------------------------------------------------------------------
 local fac = 0
 for _, c in L.containers do
-	if string.match(c.path, "^Facilities/") then
+	if string.match(c.path, "^Courtyard/Facilities/") then
 		fac += 1
 	end
 end

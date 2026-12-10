@@ -20,10 +20,12 @@ MapConfig.Courtyard = {
 	Depth = 280, -- Z
 }
 
+-- Courtyard stack, platform edge to back: facility row, plots 04-06, plots 01-03 (as in the map blueprint).
+-- The leftover depth is shared out as equal walkways between the rows and the courtyard edges.
 MapConfig.Plots = {
 	Count = 6,
 	Columns = 3, -- per row, across X
-	Rows = 2, -- row 1 is nearest the sniping platform
+	Rows = 2, -- row 1 (plots 01-03) is at the back of the courtyard, row 2 (04-06) nearer the platform
 	Width = 90, -- X
 	Depth = 110, -- Z
 	PadHeight = 0.5, -- plot pads sit on the courtyard surface
@@ -41,22 +43,22 @@ MapConfig.SnipingPlatform = {
 MapConfig.Canyon = {
 	Width = 300, -- X, the huntable floor between the sidewalls
 	FloorThickness = 4,
-	WallTopY = 60, -- 20 studs above the walking surface, so walls frame the view without blocking it
+	WallTopY = 80, -- 80 studs above the canyon floor (40 above the walking surface)
 	EndCapThickness = 30, -- wall closing the canyon after the last active zone
 	-- Sidewall thickness is derived: (Courtyard.Width - Canyon.Width) / 2, so the walls line up with the plateau.
 }
 
+-- Facility placeholders: one row across the front of the courtyard, between the plots and the platform.
 MapConfig.Facilities = {
-	StripDepth = 60, -- Z, service strip behind the courtyard
 	Count = 4,
-	Width = 75,
-	Depth = 40,
+	Width = 75, -- X
+	Depth = 20, -- Z
 	PadHeight = 0.5,
 	Slots = {
-		{ id = "Facility1", label = "FACILITY 1\n(future shop)" },
-		{ id = "Facility2", label = "FACILITY 2\n(future shop)" },
-		{ id = "Facility3", label = "FACILITY 3\n(future facility)" },
-		{ id = "Facility4", label = "FACILITY 4\n(future facility)" },
+		{ id = "Shop", label = "SHOP" },
+		{ id = "Index", label = "AI INDEX" },
+		{ id = "Rewards", label = "REWARDS" },
+		{ id = "Events", label = "EVENTS" },
 	},
 }
 
@@ -64,6 +66,9 @@ MapConfig.Boundaries = {
 	Thickness = 4,
 	TopY = 200,
 }
+
+-- Roblox clamps Part and MeshPart sizes to 2048 studs per axis; longer pieces are split into equal segments.
+MapConfig.MaxPartSize = 2048
 
 -- Hunting zones in canyon order. Each zone is ZoneLength studs long and Canyon.Width wide.
 -- status "active" builds the zone; "reserved" only marks its footprint for a future update.

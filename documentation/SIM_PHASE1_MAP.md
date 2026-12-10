@@ -1,169 +1,199 @@
-# Simulator Phase 1: Map Blockout
+# Simulator Phase 1: Foundational Map (blockout)
 
 Project: **Snipe for AI** (the standalone sniping and AI-collecting simulator). The Singularity RPG is a separate,
-later expansion. Simulator phases are numbered on their own track ("Simulator Phase 1"); they are unrelated to the
-RPG art phases 01 and 02 in [[ROADMAP]].
+later expansion. Simulator phases are numbered on their own track and are unrelated to the RPG art phases 01 and 02
+in [[ROADMAP]].
 
-Status: **built and checked offline. Not yet opened, playtested or approved in Roblox Studio.**
+Status: **built and checked offline (Blender and Lune). Not yet imported, playtested or approved in Roblox Studio.**
+Follows the master map blueprint: courtyard with plots and facility row, 80-stud canyon walls, 11 zones,
+and 2,800 reserved studs.
 
-## What was built
+Previews: `assets/previews/simulator/` (outside this vault, so open them from the repo).
 
-A greybox of simple anchored Parts in neutral greys, generated from one configuration module.
+## Layout
 
 ```
-                         +Z (back)
-   +-------------------------------------------------+  Z 380  back boundary
-   |  [Facility 1] [Facility 2] [Facility 3] [Facility 4] |  Facilities strip, 360 x 60
-   +-------------------------------------------------+  Z 320
-   |   [Plot 4]       [Plot 5]       [Plot 6]        |
-   |                                                 |  Courtyard 360 x 280
-   |   [Plot 1]       [Plot 2]       [Plot 3]        |  (plots 90 x 110, spawn at each centre)
+   +Z (back)                                    Blender: +Y is toward the canyon (Roblox -Z)
+   +-------------------------------------------------+  Z 320   back boundary
+   |   [Plot 01]      [Plot 02]      [Plot 03]       |
+   |   [Plot 04]      [Plot 05]      [Plot 06]       |  Courtyard 360 x 280, plots 90 x 110
+   |  [SHOP]   [AI INDEX]   [REWARDS]   [EVENTS]      |  facility pads 75 x 20
    +-------------------------------------------------+  Z 40
-   |              SNIPING PLATFORM 360 x 40          |  surface Y 40
-   +==== rail (3 studs) + invisible view barrier ====+  Z 0
-   |wall|                                       |wall|  40-stud drop to the canyon floor (Y 0)
-   |    |   Zone 01  Scrapyard     300 x 400    |    |  Z 0 .. -400
-   |    |   Zone 02                             |    |
-   |    |   ...                                 |    |
-   |    |   Zone 11                             |    |  Z -4000 .. -4400
-   |====================== end cap ===================|
-   |   Reserved zones 12-18 (ghost footprints)       |  Z -4430 .. -7200
-   +-------------------------------------------------+  far boundary
-                         -Z (canyon direction)
-   X: -180 ............ 0 ............ +180 (canyon floor -150 .. +150, walls 30 thick each side)
+   |          SHARED SNIPING PLATFORM 360 x 40       |  walking surface Y 40
+   +===== rail (3 studs) + invisible view barrier ====+  Z 0
+   |wall|  Zone 01  Scrapyard     300 x 400     |wall|  canyon floor Y 0 (40 below the platform)
+   |    |  ... Zone 02-10 ...                   |    |  walls 30 thick, 80 tall from the floor
+   |    |  Zone 11                              |    |  Z -4000 .. -4400
+   |========================= end cap ================|
+   |  Future expansion: zones 12-18, 2,800 studs (reserved, not built)
+   +-------------------------------------------------+  Z -7200  far boundary
 ```
 
-| Structure | Size (studs) | Position / notes |
+| Structure | Size (studs) | Notes |
 |---|---|---|
-| Player courtyard | 360 × 280 | Z 40 → 320, top at Y 40 |
-| Player plots ×6 | 90 × 110 each | Two rows of three. 22.5-stud walkways across X, 20-stud aisles across Z. Plots 1–3 face the platform. |
-| Spawns ×6 | 8 × 1 × 8 | `SpawnLocation` at each plot centre, neutral, no forcefield |
-| Sniping platform | 360 × 40 | Z 0 → 40, flush with the courtyard at the same height |
-| Edge rail | 360 × 3 × 1 | Low visible rail on the canyon edge, below eye level |
-| View barrier | 360 × 157 × 1 | Invisible wall above the rail. Players can't jump into the canyon, and the view stays clear. |
-| Hunting canyon | 300 × 4,400 | Floor top Y 0, which is 40 studs below the platform |
-| Hunting zones ×11 | 300 × 400 each | Consecutive from Z 0. Alternating floor greys, a painted start line, a floor label, and a sign on the left wall top. |
-| Sidewalls | 30 thick, top Y 60 | One pair per zone, 20 studs above the walking surface |
-| End cap | 360 × 30 | Closes the canyon after the last active zone |
-| Reserved zones ×7 | 360 × 400 footprints | Zones 12–18 (V1.1–V1.7). Transparent, no collision. |
-| Facility placeholders ×4 | 75 × 40 pads | Strip behind the courtyard, labelled "future shop / facility" |
-| World boundaries | 4 thick, to Y 200 | Invisible walls around the full 18-zone footprint |
+| Player courtyard | 360 × 280 | Top at Y 40. Walkways of 10 studs between every row and at the edges; 22.5 between plots across. |
+| Player plots ×6 | 90 × 110 | Plots 01–03 at the back, 04–06 in front of them. 0.5-stud pads. A spawn at each centre. |
+| Facility placeholders ×4 | 75 × 20 | Shop, AI Index, Rewards, Events: one row at the front of the courtyard, nearest the platform |
+| Sniping platform | 360 × 40 | Flush with the courtyard at the same height |
+| Safety barrier | rail 3 tall + invisible wall to Y 200 | Keeps players out of the canyon without blocking the view |
+| Hunting canyon | 300 × 4,400 | 40 studs below the platform |
+| Hunting zones ×11 | 300 × 400 | Empty flat foundations. Each has a start line and a wall-top sign. |
+| Canyon walls | 30 thick, 80 tall from the floor | One modular segment per zone per side, plus an end cap |
+| Future expansion | 2,800 long | Zones 12–18 (V1.1–V1.7), footprint only |
+| World boundaries | invisible, to Y 200 | Around the whole 7,200-stud footprint, split into ≤ 2,048-stud segments |
 
-The whole map is **88 Parts** with 40 SurfaceGui labels. It's cheap for mobile.
+Total map length: 40 (platform) + 4,400 (built) + 2,800 (reserved) = **7,240 studs**.
 
-### Instance tree (`Workspace.SimulatorMap`, Folder, attribute `Generated = true`)
+## How it's built
 
-```
-SimulatorMap
-├── Courtyard/          CourtyardFloor, Plots/Plot_1..6 (Model: Pad, Spawn; attrs PlotId, Row, Column)
-├── SnipingPlatform/    PlatformDeck, EdgeRail, ViewBarrier
-├── Facilities/         FacilityStrip, Facility1..4 (Model: Pad; attr FacilityId)
-├── Canyon/             Zones/Zone_01..11 (Model: Floor, WallLeft, WallRight, StartLine, Sign; attrs ZoneId, ZoneIndex, ZoneName, Release), EndCap
-├── ReservedZones/      Reserved_12..18 (Model: Footprint; attrs ZoneId, ZoneIndex, Release)
-└── Boundaries/         BoundaryLeft, BoundaryRight, BoundaryBack, BoundaryFar
+`src/simulator/shared/Config/MapConfig.luau` is the **only place map numbers live**. One command rebuilds
+everything from it:
+
+```bash
+tools/roblox/build_sim_place.sh            # add --render to refresh the preview images
 ```
 
-Every Part also has a `MapRole` attribute: structural, marker, label, spawn, barrier or reserved. Later systems can
-find zones and plots by attribute instead of by name or position.
+1. **Layout checks:** `lune run tests/simulator/map_layout.spec` (3,534 checks).
+2. **Layout manifest:** the pure Luau `MapLayout` writes `assets/manifests/simulator/SimulatorMap_layout.json`.
+3. **Blender master map:** `tools/blender/build_sim_map.py` builds `SnipeForAI_MasterMap.blend` from that JSON and
+   exports the FBX files.
+4. **Roblox place:** `rojo build` plus the baked greybox produces `assets/roblox/SnipeForAI_Simulator.rbxl`.
 
-## Files
+The Blender map and the Roblox greybox come from the same layout data, so they can't drift apart.
 
-| File | Role |
-|---|---|
-| `src/simulator/shared/Config/MapConfig.luau` | **All map dimensions**, the zone list (active / reserved), the palette and materials |
-| `src/simulator/shared/Map/MapLayout.luau` | Pure layout maths: config → part specs. No Instances, so it's testable outside Studio. |
-| `src/simulator/server/Map/MapBuilder.luau` | Part specs → anchored Parts, folders, models, labels, spawns |
-| `src/simulator/server/init.server.luau` | Server start: rebuilds `Workspace.SimulatorMap` from the config |
-| `src/simulator/client/init.client.luau` | Empty placeholder for later phases |
-| `simulator.project.json` | Rojo project for the **simulator place**. The RPG world keeps `default.project.json`. |
-| `tests/simulator/map_layout.spec.luau` | Layout checks (Lune) |
-| `tools/roblox/export_sim_map.luau` | Builds the map offline; writes the `.rbxm` and bakes the map into the place file |
-| `tools/roblox/build_sim_place.sh` | Checks → Rojo build → bake |
-| `assets/roblox/SnipeForAI_Simulator.rbxl` | Generated place file: scripts plus the baked map |
-| `assets/roblox/SimulatorMap_blockout.rbxm` | Generated map model |
+## Blender master map: `assets/blender/simulator/SnipeForAI_MasterMap.blend`
 
-No existing files were changed or overwritten. The simulator lives under `src/simulator/` with its own Rojo project.
+```
+SnipeForAI_MasterMap
+├── PlayerArea        SM_CourtyardFloor, SM_Facility_{Shop,Index,Rewards,Events}_Pad
+├── PlayerPlots       SM_Plot01..06_Pad, MK_SPAWN_PlayerPlots_01..06 (empties)
+├── SnipingPlatform   SM_SnipingPlatform_PlatformDeck, SM_SnipingPlatform_EdgeRail, COL_SnipingPlatform_ViewBarrier
+├── HuntingCanyon
+│   └── Zone01..Zone11   SM_ZoneNN_Floor, SM_ZoneNN_StartLine, SM_ZoneNN_Sign   (each zone its own collection)
+├── CanyonWalls       SM_ZoneNN_WallLeft / WallRight (×11), SM_Canyon_EndCap
+├── Boundaries        COL_BoundaryLeft_01..04, COL_BoundaryRight_01..04, COL_BoundaryBack, COL_BoundaryFar
+└── FutureExpansion   REF_Reserved_Zone12..18 (reference footprints, never exported)
+```
+
+- **Scale:** 1 Blender unit = 1 stud. Roblox position = (x, z, −y) of the Blender position.
+- **Transforms:** every object has rotation 0 and scale 1; sizes are baked into the mesh.
+- **Origins:** the centre of each piece, so its Roblox CFrame is simply its centre. Spawn markers sit at each
+  plot's spawn point.
+- **Modular meshes:** pieces with the same size share one mesh. 87 objects use 18 unique meshes; all 11 zone
+  floors, for example, are one mesh.
+- **Clean geometry:** faces that can never be seen are removed (bottoms resting on the foundation, faces pressed
+  against a neighbour). There are no coincident faces, no n-gons and no gaps.
+- **Budget:** each mesh is ≤ 2,048 studs on every axis and well under 20,000 triangles. 622 exported triangles in total.
+- **Prefixes:** `SM_` visible geometry, `COL_` invisible collision, `MK_` markers, `REF_` reference only.
+
+### FBX exports: `assets/exports/simulator/`
+One FBX per collection: `PlayerArea`, `PlayerPlots`, `SnipingPlatform`, `CanyonWalls`, `Boundaries` and
+`Zone01`…`Zone11` (16 files). They use the same settings as the RPG world exporter: Y up, −Z forward, triangulated,
+no animation. Every FBX is re-imported into Blender after export and each mesh's size and centre are compared with
+the layout. All 80 exported meshes match at 1 unit = 1 stud.
+
+`assets/manifests/simulator/SimulatorMap_assets.json` lists every mesh with:
+- its FBX file and collection;
+- triangle count;
+- size and centre in Roblox coordinates;
+- colour and material;
+- collision settings.
+
+It also lists the spawn markers.
+
+### Previews: `assets/previews/simulator/`
+- `SimMap_PlayerArea_Top.png`: courtyard, plots and facilities from above.
+- `SimMap_Full_Top.png`: the whole 7,240-stud map.
+- `SimMap_PlatformView.png`: a player's eye view down the canyon.
+- `SimMap_Overview.png`: three-quarter view.
+
+## Roblox greybox (playable now)
+
+The simulator place builds the same layout from Roblox Parts at server start (`MapBuilder`, 93 anchored Parts).
+For flat boxes, Parts are lighter than imported MeshParts and need no uploads. This greybox is what you playtest.
+The FBX meshes are the art foundation: later zone and biome design starts from them in Blender.
+
+```
+Workspace.SimulatorMap (Folder, Generated = true)
+├── Courtyard/        CourtyardFloor, Facilities/{Shop,Index,Rewards,Events} (Pad), Plots/Plot_01..06 (Pad, Spawn)
+├── SnipingPlatform/  PlatformDeck, EdgeRail, ViewBarrier
+├── Canyon/           Zones/Zone_01..11 (Floor, WallLeft, WallRight, StartLine, Sign), EndCap
+├── ReservedZones/    Reserved_12..18 (ghost footprints, no collision)
+└── Boundaries/       BoundaryLeft_01..04, BoundaryRight_01..04, BoundaryBack, BoundaryFar
+```
+Models carry `PlotId`, `FacilityId`, `ZoneId`, `ZoneIndex`, `ZoneName` and `Release` attributes. Every Part has a
+`MapRole` attribute.
 
 ## Roblox Studio setup
 
-**Option A: open the generated place.** This is the quickest.
-1. Open `assets/roblox/SnipeForAI_Simulator.rbxl` in Roblox Studio (File → Open from File).
-2. The map is already in `Workspace.SimulatorMap`, so you can inspect it in edit mode.
-3. Press **Play**. The server replaces the map with a fresh build from `MapConfig`, and the Output window prints
-   `[SFA Sim] Map built: 88 parts, 11 active zones`.
+**Option A: open the place.** This is the quickest way to playtest.
+1. Open `assets/roblox/SnipeForAI_Simulator.rbxl` (File → Open from File). The map is already in `Workspace.SimulatorMap`.
+2. Press **Play**. The server rebuilds the map from `MapConfig`, and Output prints
+   `[SFA Sim] Map built: 93 parts, 11 active zones`.
 
 **Option B: live sync with Rojo.** Use this for development.
-1. Install the Rojo plugin in Studio (Rojo 7.x).
-2. In the repo root, run `rojo serve simulator.project.json`.
-3. Open a new Baseplate. Delete the `Baseplate` Part, then connect from the Rojo plugin.
-4. Press **Play**. The server builds the map. To view it in edit mode, run this in the command bar:
+1. Run `rojo serve simulator.project.json` in the repo root, open a Baseplate, delete `Baseplate` and
+   `SpawnLocation`, and connect with the Rojo plugin.
+2. Press **Play**, or run this in the command bar to view the map in edit mode:
    ```lua
    local RS = game:GetService("ReplicatedStorage"); local SSS = game:GetService("ServerScriptService")
    require(SSS.SimServer.Map.MapBuilder).build(require(RS.SimShared.Map.MapLayout).compute(require(RS.SimShared.Config.MapConfig)), workspace)
    ```
 
-**Option C: map model only.** Drag `assets/roblox/SimulatorMap_blockout.rbxm` into any place.
+**Option C: import the Blender meshes.** Use this to check the art foundation.
+1. Use 3D Importer: File → Import 3D, and choose an FBX from `assets/exports/simulator/`. Keep the scale at
+   **1** (studs), with no rescale.
+2. **Verify scale:** select the imported `SM_SnipingPlatform_PlatformDeck`. Its Size should read 360 × 44 × 40.
+   Then check that `SM_Zone01_Floor` reads 300 × 4 × 400 and sits at position (0, −2, −200). Each mesh's exact
+   size and position are in `SimulatorMap_assets.json`.
+3. Set CollisionFidelity to **Box** on the imported MeshParts, as the manifest specifies.
 
-Notes:
-- Delete the default `Baseplate` and `SpawnLocation` if your template has them. Otherwise players may spawn off the plots.
-- Workspace `StreamingEnabled` is on (mobile first). The far canyon zones stream in as you approach.
-
-## Changing the layout
-
-Edit `MapConfig.luau` only. The builder and layout follow from it. To open a reserved zone in a future update,
-change its `status` from `"reserved"` to `"active"` and give it a name. The end cap moves back 400 studs.
-Nothing else moves, and the boundaries already cover all 18 zones. Active zones must be consecutive; the layout
-asserts this.
+## Changing the map
+Edit `MapConfig.luau` and run `tools/roblox/build_sim_place.sh`. Never hand-edit the `.blend`, the FBX files,
+the manifests or the place file. To open a reserved zone in a future update, set its `status` to `"active"` and
+give it a name. Only the end cap moves; nothing else changes, and the boundaries already cover all 18 zones.
 
 ## Testing
 
-### Checked here, offline (`lune run tests/simulator/map_layout.spec`): 3,015 checks, 0 failed
-
-| Requirement | What the check verifies |
+### Checked offline: all pass
+| Requirement | Check |
 |---|---|
-| 1. Six plots positioned | 6 plots of 90 × 110, two rows of three, inside the courtyard, on the surface, no overlaps; a spawn stands on each plot |
-| 2. Free movement | Every walkway and aisle between plots and around the edges is ≥ 10 studs wide (actual: 22.5 and 20); pads are a 0.5-stud step |
-| 3. Platform access | Platform is 360 × 40, flush with the courtyard at the same height; only the edge rail and barrier stand on it |
-| 4. Zones consecutive | 11 active zones, each the next 400-stud slice; floors 300 × 400 and centred |
-| 5. Canyon dimensions | Canyon floor 4,400 long, 300 wide, 40 studs below the platform; walls span each zone and rise above the platform |
-| 6. Clear view | No visible Part rises off the canyon floor anywhere in the 300 × 4,400 sight volume; rail ≤ 3 studs; barrier invisible |
-| 7. Expandable | Activating zone 12 leaves every existing Part unchanged except the end cap (which moves) and the reserved footprints next to it |
-| 8. Organisation | Every Part is in a named folder or model with a unique name; no solid Parts overlap; everything is inside the boundaries |
+| Six plots positioned | 6 plots of 90 × 110 in the blueprint order, inside the courtyard, no overlaps, a spawn on each |
+| Free movement | Every pad (plots and facilities) keeps ≥ 10-stud walkways to every other pad and to the edges; pads are a 0.5-stud step |
+| Platform access | Platform 360 × 40 is flush with the courtyard at the same height; only the rail and barrier stand on it |
+| Zones consecutive | 11 zones of 300 × 400, each the next 400-stud slice from the platform |
+| Canyon dimensions | 4,400 × 300 floor, 40 below the platform, walls 80 tall from the floor spanning every zone |
+| Clear view | No visible geometry rises off the canyon floor in the whole 300 × 4,400 sight volume (also see `SimMap_PlatformView.png`) |
+| Expandable | Activating zone 12 changes nothing but the end cap and the reserved footprints |
+| Organised and anchored | Named folders and collections, unique names, all 93 Parts anchored, no solid overlaps, everything inside the boundaries, every piece ≤ 2,048 studs |
+| Blender | Prefixes, applied transforms, sizes match the layout, no n-gons, under the triangle and size limits, FBX round trip at 1:1 |
 
-Running the builder under Lune's Roblox API also confirms that all 88 Parts are anchored, that there are 6
-`SpawnLocation`s, and that every property name and type is valid for its Roblox class.
-
-### Still needs a Studio playtest (not done)
-- [ ] Spawn on each of the 6 plots: join several times, or use a local server with 6 players.
-- [ ] Walk the courtyard aisles, all plot edges and the facility strip without snagging.
-- [ ] Walk onto the sniping platform. Confirm you can't jump past the rail into the canyon.
-- [ ] From the platform, confirm the view down the canyon is clear and the zone signs are readable for the first zones.
-- [ ] Confirm you can't leave the map at the sides or the back.
-- [ ] Check label legibility and performance on a phone, or Studio's device emulator.
+### Still needs Studio (not done)
+- [ ] Spawn on each of the 6 plots (a local server with 6 players).
+- [ ] Walk every walkway, the facility row and onto the platform without snagging.
+- [ ] Confirm you can't get past the rail into the canyon, or out of the map at the sides or back.
+- [ ] Check the view down the canyon in-game, and sign readability.
+- [ ] Import one FBX and confirm the sizes in step C.2.
+- [ ] Check frame rate on a phone or the device emulator.
 
 ## Decisions made in this phase
-
-These are the builder's calls; each is easy to change in the config.
-- **Separate simulator place.** The simulator is its own Rojo project (`simulator.project.json`) and source tree,
-  which keeps it apart from the RPG world assets, as the master brief asks.
-- **Runtime-generated map.** `MapConfig` is the single source of truth. The baked copy in the place file is only
-  for viewing, and the server replaces it on start.
-- **Orientation.** The canyon runs toward −Z from the platform edge at Z = 0. Players on the platform face −Z.
-- **Plot arrangement.** Rows run across X, with row 1 (plots 1–3) nearest the platform. Spacing is even across the
-  courtyard.
-- **Facilities.** The four placeholder pads sit in a 60-stud strip behind the courtyard, outside the 360 × 280
-  courtyard, so the courtyard holds only plots.
-- **Players stay out of the canyon.** An invisible barrier above the low rail keeps players on the platform. The
-  canyon belongs to the AI.
-- **Wall height.** Walls stop 20 studs above the walking surface, high enough to frame the canyon without blocking
-  the view.
-- **Labels.** These are SurfaceGuis on the plot pads, zone floors and zone signs. They're map labels, not game UI.
+- **Separate simulator place.** The simulator has its own Rojo project (`simulator.project.json`), apart from the RPG world.
+- **One source of truth.** `MapConfig` feeds both the Roblox greybox and the Blender master map, through the
+  layout manifest.
+- **Playable greybox from Parts; meshes for art.** The playable greybox is built from Parts at runtime; the
+  Blender meshes are the art foundation.
+- **Orientation.** The canyon runs toward −Z in Roblox (+Y in Blender) from the platform edge.
+- **Facility pads.** These are 75 × 20 so plots, facilities and 10-stud walkways all fit the 280-stud courtyard
+  depth. Plots keep the full 90 × 110 for future base upgrades.
+- **Players stay out of the canyon.** The canyon is for AI only.
+- **Labels.** Plots, facilities and zones are labelled with SurfaceGuis in Roblox (map labels, not game UI) and by
+  object names in Blender.
 
 ## Known issues / follow-ups
-- Nothing has been opened, playtested or approved in Studio yet.
-- Spawns are neutral placeholders. Assigning players to plots is a later phase.
-- Reserved-zone ghost footprints are faintly visible past the end cap. Set `Palette.Reserved` transparency or remove
-  the footprints if they distract.
-- Signs further down the canyon are too small to read from the platform. That's fine for a blockout; real zone
-  identity comes with biome art.
-- Lune and Rojo were compiled into this cloud container with `cargo install`; they aren't in the repo.
+- Nothing has been imported, playtested or approved in Studio yet.
+- Spawns are neutral placeholders. Assigning players to plots comes later.
+- Signs past the first few zones are too small to read from the platform. That's fine for a blockout.
+- The 10-stud walkways are comfortable for avatars but snug for future decoration. Widen them by shrinking the
+  facility depth if needed.
+- Lune, Rojo and bpy were installed in a temporary cloud container. Reinstall with
+  `cargo install lune rojo --locked` and `pip install bpy`.

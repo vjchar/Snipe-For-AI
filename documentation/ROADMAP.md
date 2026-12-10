@@ -3,7 +3,7 @@
 ## Simulator track (Snipe for AI, ships first)
 The standalone sniping and AI-collecting simulator is built first, one approved phase at a time. The Singularity
 RPG (the phases below) becomes its biggest later expansion, and the simulator stays playable alongside it.
-- **Simulator Phase 1: map blockout.** Built and checked offline; awaiting a Studio playtest and approval. See [[SIM_PHASE1_MAP]].
+- **Simulator Phase 1: foundational map.** Roblox greybox plus Blender master map, built and checked offline; awaiting a Studio playtest and approval. See [[SIM_PHASE1_MAP]].
 - Next phases only start on an explicit brief. The target prototype is the Scrapyard, one base, 3 AI, the Rusted Sniper,
   range training, one-hit capture, basic resistance, 3 workstations, manual credits, the Energy Core, the Luck Reactor
   and saved data.

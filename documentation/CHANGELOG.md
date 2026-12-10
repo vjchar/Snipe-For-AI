@@ -1,20 +1,26 @@
 # Changelog
 
-## Simulator 0.1.0 (Simulator Phase 1): Map blockout
+## Simulator 0.1.0 (Simulator Phase 1): Foundational map blockout
 ### Added
 - Separate simulator place: `simulator.project.json` with `src/simulator/{shared,server,client}`.
-- `MapConfig` (every map dimension, plus 18 zones: 11 active and 7 reserved), pure `MapLayout`, and `MapBuilder`.
-  The server rebuilds `Workspace.SimulatorMap` on start.
-- The greybox has 88 anchored Parts:
-  - a 360 × 280 courtyard with 6 plots of 90 × 110 and 6 spawns;
-  - a 360 × 40 sniping platform with a rail and an invisible barrier;
-  - a 300 × 4,400 canyon with 11 zones of 300 × 400, sidewalls and an end cap;
-  - 4 facility placeholders, 7 reserved zone footprints, and world boundaries.
-- `tests/simulator/map_layout.spec.luau` (3,015 checks), `tools/roblox/export_sim_map.luau`, `tools/roblox/build_sim_place.sh`,
-  and the generated `assets/roblox/SnipeForAI_Simulator.rbxl` and `SimulatorMap_blockout.rbxm`.
+- `MapConfig` (all map numbers; 18 zones: 11 active and 7 reserved), the pure `MapLayout`, and `MapBuilder`.
+  The server rebuilds `Workspace.SimulatorMap` (93 anchored Parts) on start.
+- Map, following the blueprint:
+  - 360 × 280 courtyard with plots 01–06 (90 × 110) and a front facility row (Shop, AI Index, Rewards, Events);
+  - 360 × 40 sniping platform with a rail and an invisible barrier;
+  - 300 × 4,400 canyon, 40 studs deep, with 80-stud walls and 11 zones of 300 × 400;
+  - an end cap, 2,800 studs reserved for zones 12–18, and boundaries split into ≤ 2,048-stud segments.
+- Blender master map built from the same layout: `tools/blender/build_sim_map.py`.
+  - Output: `assets/blender/simulator/SnipeForAI_MasterMap.blend`.
+  - Collections: PlayerArea, PlayerPlots, SnipingPlatform, HuntingCanyon/Zone01–11, CanyonWalls, Boundaries,
+    FutureExpansion.
+  - 16 FBX files in `assets/exports/simulator/`, checked by an FBX round trip.
+  - Manifests in `assets/manifests/simulator/` and previews in `assets/previews/simulator/`.
+- `tests/simulator/map_layout.spec.luau` (3,534 checks), `tools/roblox/export_sim_map.luau`,
+  `tools/roblox/build_sim_place.sh`, `assets/roblox/SnipeForAI_Simulator.rbxl`, `SimulatorMap_blockout.rbxm`.
 - `documentation/SIM_PHASE1_MAP.md`.
 ### Known gaps
-- Not opened, playtested or approved in Studio. No gameplay of any kind.
+- Not imported, playtested or approved in Studio. No gameplay of any kind.
 
 ## 0.2.0 (Phase 02): Premium AI characters, evolution architecture, character registry
 ### Added

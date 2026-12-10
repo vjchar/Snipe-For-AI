@@ -2,12 +2,13 @@
 -- Builds the simulator map blockout offline with Lune's Roblox API and checks the result.
 --   lune run tools/roblox/export_sim_map
 --   lune run tools/roblox/export_sim_map -- --bake assets/roblox/SnipeForAI_Simulator.rbxl
--- Writes assets/roblox/SimulatorMap_blockout.rbxm (drag into Studio to inspect in edit mode). With --bake it also
+-- Writes assets/manifests/simulator/SimulatorMap_layout.json and assets/roblox/SimulatorMap_blockout.rbxm (drag into Studio to inspect in edit mode). With --bake it also
 -- puts the map into Workspace of a Rojo-built place file. The server rebuilds the map from MapConfig at runtime
 -- anyway, so both are conveniences, never the source of truth.
 local roblox = require("@lune/roblox")
 local fs = require("@lune/fs")
 local process = require("@lune/process")
+local serde = require("@lune/serde")
 
 local MapConfig = require("../../src/simulator/shared/Config/MapConfig")
 local MapLayout = require("../../src/simulator/shared/Map/MapLayout")
@@ -24,6 +25,11 @@ local api = {
 }
 
 local layout = MapLayout.compute(MapConfig)
+
+-- Shared layout manifest: the Blender master map (tools/blender/build_sim_map.py) is built from this file, so the
+-- Roblox greybox and the .blend always agree. Roblox coordinates (Y up), part centres and sizes in studs.
+fs.writeDir("assets/manifests/simulator")
+fs.writeFile("assets/manifests/simulator/SimulatorMap_layout.json", serde.encode("json", layout, true))
 local holder = roblox.Instance.new("Model")
 local root = MapBuilder.build(layout, holder, api)
 

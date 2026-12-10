@@ -111,12 +111,11 @@ function MapLayout.compute(cfg: any): Layout
 	-- Z bands, front (canyon) to back.
 	local platZ0, platZ1 = 0, platD
 	local courtZ0, courtZ1 = platZ1, platZ1 + courtD
-	local facZ0, facZ1 = courtZ1, courtZ1 + cfg.Facilities.StripDepth
 
 	container("Courtyard")
+	container("Courtyard/Facilities")
 	container("Courtyard/Plots")
 	container("SnipingPlatform")
-	container("Facilities")
 	container("Canyon")
 	container("Canyon/Zones")
 	container("ReservedZones")
@@ -148,24 +147,43 @@ function MapLayout.compute(cfg: any): Layout
 		material = mat.Ground,
 	}))
 	local pc = cfg.Plots
+	local fc = cfg.Facilities
 	assert(pc.Columns * pc.Rows == pc.Count, "Plots.Columns * Plots.Rows must equal Plots.Count")
+	assert(#fc.Slots == fc.Count, "Facilities.Slots must list Facilities.Count entries")
+	-- Courtyard stack from the platform edge: facility row, then plot rows from the front (row = Rows) to the back
+	-- (row 1). Equal walkways between every band and at both courtyard edges.
+	local gapZ = (courtD - fc.Depth - pc.Rows * pc.Depth) / (pc.Rows + 2)
 	local gapX = (courtW - pc.Columns * pc.Width) / (pc.Columns + 1)
-	local gapZ = (courtD - pc.Rows * pc.Depth) / (pc.Rows + 1)
-	assert(gapX > 0 and gapZ > 0, "Plots do not fit in the courtyard")
-	local index = 0
+	local fGapX = (courtW - fc.Count * fc.Width) / (fc.Count + 1)
+	assert(gapX > 0 and gapZ > 0 and fGapX > 0, "Plots and facilities do not fit in the courtyard")
+
+	local fz0 = courtZ0 + gapZ
+	for i, slot in fc.Slots do
+		local x0 = -halfW + fGapX + (i - 1) * (fc.Width + fGapX)
+		local path = "Courtyard/Facilities/" .. slot.id
+		container(path, "Model", { FacilityId = slot.id })
+		add(box(path, "Pad", x0, x0 + fc.Width, surfaceY, surfaceY + fc.PadHeight, fz0, fz0 + fc.Depth, {
+			color = pal.Facility,
+			material = mat.Ground,
+			label = { text = slot.label, face = "Top" },
+			attributes = { FacilityId = slot.id },
+		}))
+	end
+
 	for row = 1, pc.Rows do
+		local bandFromFront = pc.Rows - row -- 0 for the front row
+		local z0 = fz0 + fc.Depth + gapZ + bandFromFront * (pc.Depth + gapZ)
 		for col = 1, pc.Columns do
-			index += 1
+			local index = (row - 1) * pc.Columns + col
 			local x0 = -halfW + gapX + (col - 1) * (pc.Width + gapX)
-			local z0 = courtZ0 + gapZ + (row - 1) * (pc.Depth + gapZ)
 			local x1, z1 = x0 + pc.Width, z0 + pc.Depth
-			local path = "Courtyard/Plots/Plot_" .. index
+			local path = "Courtyard/Plots/Plot_" .. pad2(index)
 			container(path, "Model", { PlotId = index, Row = row, Column = col })
 			table.insert(plots, { index = index, row = row, column = col, xMin = x0, xMax = x1, zMin = z0, zMax = z1 })
 			add(box(path, "Pad", x0, x1, surfaceY, surfaceY + pc.PadHeight, z0, z1, {
 				color = pal.Plot,
 				material = mat.Ground,
-				label = { text = "PLOT " .. index, face = "Top" },
+				label = { text = "PLOT " .. pad2(index), face = "Top" },
 				attributes = { PlotId = index },
 			}))
 			local s = pc.Spawn
@@ -179,28 +197,6 @@ function MapLayout.compute(cfg: any): Layout
 				attributes = { PlotId = index },
 			}))
 		end
-	end
-
-	-- Facilities (placeholders) --------------------------------------------------------------------------------
-	local fc = cfg.Facilities
-	assert(#fc.Slots == fc.Count, "Facilities.Slots must list Facilities.Count entries")
-	add(box("Facilities", "FacilityStrip", -halfW, halfW, bottomY, surfaceY, facZ0, facZ1, {
-		color = pal.Ground,
-		material = mat.Ground,
-	}))
-	local fGapX = (courtW - fc.Count * fc.Width) / (fc.Count + 1)
-	assert(fGapX > 0 and fc.Depth < fc.StripDepth, "Facilities do not fit in their strip")
-	local fz0 = facZ0 + (fc.StripDepth - fc.Depth) / 2
-	for i, slot in fc.Slots do
-		local x0 = -halfW + fGapX + (i - 1) * (fc.Width + fGapX)
-		local path = "Facilities/" .. slot.id
-		container(path, "Model", { FacilityId = slot.id })
-		add(box(path, "Pad", x0, x0 + fc.Width, surfaceY, surfaceY + fc.PadHeight, fz0, fz0 + fc.Depth, {
-			color = pal.Facility,
-			material = mat.Ground,
-			label = { text = slot.label, face = "Top" },
-			attributes = { FacilityId = slot.id },
-		}))
 	end
 
 	-- Canyon zones -----------------------------------------------------------------------------------------------
@@ -289,16 +285,28 @@ function MapLayout.compute(cfg: any): Layout
 	end
 
 	-- World boundaries: invisible walls around the full footprint, reserved zones included, so adding zones
-	-- never requires moving them.
+	-- never requires moving them. Long walls are split into equal segments under MaxPartSize.
 	local bt: number = cfg.Boundaries.Thickness
 	local bTop: number = cfg.Boundaries.TopY
 	local farZ = -#cfg.Zones * zoneLen
-	local backZ = facZ1
+	local backZ = courtZ1
+	local maxSize: number = cfg.MaxPartSize
 	local bopts = { color = pal.Boundary, material = mat.Marker, transparency = 1, castShadow = false, canQuery = false, role = "barrier" }
-	add(box("Boundaries", "BoundaryLeft", -halfW - bt, -halfW, bottomY, bTop, farZ - bt, backZ + bt, bopts))
-	add(box("Boundaries", "BoundaryRight", halfW, halfW + bt, bottomY, bTop, farZ - bt, backZ + bt, bopts))
+	local function segmentedZ(name: string, x0: number, x1: number, z0: number, z1: number)
+		local n = math.ceil((z1 - z0) / maxSize)
+		local step = (z1 - z0) / n
+		for k = 1, n do
+			add(box("Boundaries", string.format("%s_%02d", name, k), x0, x1, bottomY, bTop, z0 + (k - 1) * step, z0 + k * step, bopts))
+		end
+	end
+	segmentedZ("BoundaryLeft", -halfW - bt, -halfW, farZ - bt, backZ + bt)
+	segmentedZ("BoundaryRight", halfW, halfW + bt, farZ - bt, backZ + bt)
 	add(box("Boundaries", "BoundaryBack", -halfW, halfW, bottomY, bTop, backZ, backZ + bt, bopts))
 	add(box("Boundaries", "BoundaryFar", -halfW, halfW, bottomY, bTop, farZ - bt, farZ, bopts))
+
+	for _, p in parts do
+		assert(p.size.x <= maxSize and p.size.y <= maxSize and p.size.z <= maxSize, p.name .. " exceeds MaxPartSize")
+	end
 
 	return {
 		rootName = cfg.RootName,

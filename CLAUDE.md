@@ -30,7 +30,7 @@ add them only from a phase brief, and stop at the end of each phase.
 | `src/` | Rojo project (`default.project.json`): `shared`, `server`, `client` |
 | `simulator.project.json`, `src/simulator/` | Simulator place: `shared/Config` (all tunables), `shared/Map/MapLayout` (pure), `server/Map/MapBuilder` |
 | `tests/simulator/` | Lune checks for simulator logic |
-| `tools/roblox/build_sim_place.sh` | Checks → `rojo build` → bake map → `assets/roblox/SnipeForAI_Simulator.rbxl` |
+| `tools/roblox/build_sim_place.sh` | Simulator map pipeline: checks → layout JSON → Blender master map + FBX (`tools/blender/build_sim_map.py`) → `rojo build` + baked map |
 | `documentation/` | World / art / pipeline / cinematic bibles, budget, roadmap, changelog |
 
 ## Commands
@@ -51,7 +51,7 @@ python3 tools/validation/validate_characters.py
 python3 tools/roblox/gen_luau.py
 # simulator (needs lune + rojo: cargo install lune rojo --locked)
 lune run tests/simulator/map_layout.spec
-tools/roblox/build_sim_place.sh
+tools/roblox/build_sim_place.sh [--render]
 ```
 
 Order matters: build → export (writes manifests) → roster → gen_luau. Characters: build_character → validate_characters.
@@ -73,5 +73,5 @@ Order matters: build → export (writes manifests) → roster → gen_luau. Char
 - Never fabricate Roblox asset IDs, and never claim anything was imported / published / playtested unless it was.
 - No real AI-company names, logos or marks. Parody names only. No Toolbox models.
 - Simulator: every tunable number lives in a `src/simulator/shared/Config` module; keep layout and game logic pure
-  (testable under Lune) and keep Instances in thin builders. The simulator map is generated: edit `MapConfig`, never the map.
+  (testable under Lune) and keep Instances in thin builders. The simulator map is generated: edit `MapConfig`, never the map, the master `.blend` or its FBX.
 - Do not use ForgeGUI. Simulator: no size variations without approval; one-hit captures, never health bars.
