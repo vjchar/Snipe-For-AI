@@ -1,0 +1,3 @@
+--!strict
+-- Simulator client bootstrap. Simulator Phase 1 has no client presentation yet; this placeholder keeps the
+-- Rojo tree stable for later phases.

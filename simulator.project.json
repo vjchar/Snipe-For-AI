@@ -1,0 +1,20 @@
+{
+  "name": "SnipeForAI_Simulator",
+  "tree": {
+    "$className": "DataModel",
+    "ReplicatedStorage": {
+      "SimShared": { "$path": "src/simulator/shared" }
+    },
+    "ServerScriptService": {
+      "SimServer": { "$path": "src/simulator/server" }
+    },
+    "StarterPlayer": {
+      "StarterPlayerScripts": {
+        "SimClient": { "$path": "src/simulator/client" }
+      }
+    },
+    "Workspace": {
+      "$properties": { "StreamingEnabled": true }
+    }
+  }
+}
